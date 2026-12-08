@@ -25,6 +25,10 @@
 Listed people: Laura Deal Lacey; Paul Wallace; Ahmed Al Calily; Mike Freno; Jenny Johnson; Tony Minella
 
 
+**Programme context:** How sovereign and institutional investors respond to fragmented capital markets. A useful distinction: geographically diverse sources of funding do not necessarily mean geographically diverse assets.
+
+[Milken panel description](https://milkeninstitute.org/content-hub/event-panels/global-capital-new-centers-gravity)
+
 [Milken replay page](https://milkeninstitute.org/panel/21983) · [Milken / Vimeo player](https://vimeo.com/event/6375898)
 
 People in the atlas: [Laura Deal Lacey](people-g-l.md#speaker-713) · [Paul Wallace](people-m-r.md#speaker-772) · [Ahmed Al Calily](people-a-f.md#speaker-695) · [Mike Freno](people-m-r.md#speaker-044) · [Jenny Johnson](people-g-l.md#speaker-020) · [Tony Minella](people-s-z.md#speaker-743)
@@ -36,6 +40,10 @@ People in the atlas: [Laura Deal Lacey](people-g-l.md#speaker-713) · [Paul Wall
 
 Listed people: Alex Dooler; Bill Bohnsack; Jeff Forlizzi; Drew McKnight; Anne Walsh
 
+
+**Programme context:** Private credit across jurisdictions, with direct lending, asset-backed finance and evergreen vehicles in scope. Watch for where underwriting, covenants and enforcement differ.
+
+[Milken panel description](https://milkeninstitute.org/content-hub/event-panels/private-credit-across-borders-where-discipline-breaks)
 
 [Milken replay page](https://milkeninstitute.org/panel/21978) · [Milken / Vimeo player](https://vimeo.com/event/6379075)
 
@@ -49,6 +57,10 @@ People in the atlas: [Alex Dooler](people-a-f.md#speaker-165) · [Bill Bohnsack]
 Listed people: Zainab Fattah; Marc Ganzi; Goodwin Gaw; Jahed Rahman; David Steinbach
 
 
+**Programme context:** Where lower prices may reflect short-term financing strain rather than long-term demand deterioration. Real estate, data centres and infrastructure share a constraint: access to power.
+
+[Milken panel description](https://milkeninstitute.org/content-hub/event-panels/real-assets-after-repricing-where-capital-finds-durable-demand)
+
 [Milken replay page](https://milkeninstitute.org/panel/21986) · [Milken / Vimeo player](https://vimeo.com/event/6379082)
 
 People in the atlas: [Zainab Fattah](people-s-z.md#speaker-582) · [Marc Ganzi](people-m-r.md#speaker-220) · [Goodwin Gaw](people-g-l.md#speaker-719) · [Jahed Rahman](people-g-l.md#speaker-518) · [David Steinbach](people-a-f.md#speaker-124)
@@ -60,6 +72,10 @@ People in the atlas: [Zainab Fattah](people-s-z.md#speaker-582) · [Marc Ganzi](
 
 Listed people: Dana Khraiche; Sheikh Ahmad Al Sabah; Samia Bouazza; Steven Mnuchin
 
+
+**Programme context:** Regional investment outlook. Treat scenario views as opinions; they do not establish flows, returns or commitments.
+
+[Milken panel description](https://milkeninstitute.org/content-hub/event-panels/middle-east-investment-outlook)
 
 [Milken replay page](https://milkeninstitute.org/panel/22019) · [Milken / Vimeo player](https://vimeo.com/event/6379085)
 
@@ -73,6 +89,10 @@ People in the atlas: [Dana Khraiche](people-a-f.md#speaker-549) · [Sheikh Ahmad
 Listed people: British A. Robinson; Alain Ebobissé; Brian Menell; Ismaël Nabé; Maha Osman
 
 
+**Programme context:** The programme frames mining and processing as a cross-border partnership question. Track who finances extraction, local processing, logistics and long-term purchase agreements separately.
+
+[Milken panel description](https://milkeninstitute.org/content-hub/event-panels/africa-gcc-partnering-minerals-value-chains)
+
 [Milken replay page](https://milkeninstitute.org/panel/21980) · [Milken / Vimeo player](https://vimeo.com/event/6379089)
 
 People in the atlas: [British A. Robinson](people-a-f.md#speaker-757) · [Alain Ebobisse](people-a-f.md#speaker-229) · [Brian Menell](people-a-f.md#speaker-741) · [Ismaël Nabé](people-g-l.md#speaker-750) · [Maha Osman](people-m-r.md#speaker-754)
@@ -84,6 +104,10 @@ People in the atlas: [British A. Robinson](people-a-f.md#speaker-757) · [Alain 
 
 Listed people: Jared Carney; Jonathan Adashek; Matthieu Courtecuisse; Lily Liu; Ghalib Mahmoud; Tareq Muhmood
 
+
+**Programme context:** AI, payment infrastructure and digital-asset rails in one discussion. Ask which institution controls data, approves transfers and bears liability when the systems cross borders.
+
+[Milken panel description](https://milkeninstitute.org/content-hub/event-panels/ai-digital-assets-and-digital-sovereignty-innovation-financial-impact)
 
 [Milken replay page](https://milkeninstitute.org/panel/22001) · [Milken / Vimeo player](https://vimeo.com/event/6379092)
 
@@ -97,6 +121,10 @@ People in the atlas: [Jared Carney](people-g-l.md#speaker-708) · [Jonathan Adas
 Listed people: British A. Robinson; His Excellency Majid Al Suwaidi; Emma Graham
 
 
+**Programme context:** Conversation with ALTÉRRA’s CEO. The replay directory shows 13:10 GST; the standalone panel card shows 13:20–13:40 GST. Neither resolves the actual start time.
+
+[Milken panel description](https://milkeninstitute.org/content-hub/event-panels/part-1-conversation-alterra-ceo-his-excellency-majid-al-suwaidi)
+
 [Milken replay page](https://milkeninstitute.org/panel/22032) · [Milken / Vimeo player](https://vimeo.com/event/6379097)
 
 People in the atlas: [British A. Robinson](people-a-f.md#speaker-757) · [H.E. Majid Al Suwaidi](people-m-r.md#speaker-068) · [Emma Graham](people-a-f.md#speaker-176)
@@ -109,6 +137,10 @@ People in the atlas: [British A. Robinson](people-a-f.md#speaker-757) · [H.E. M
 Listed people: Paula Naoufal
 
 
+**Programme context:** Conversation with UAE Minister of Foreign Trade Thani Al Zeyoudi; Milken identifies Paula Naoufal as moderator. A conversation is not itself a trade agreement.
+
+[Milken panel description](https://milkeninstitute.org/content-hub/event-panels/part-2-conversation-minister-foreign-trade-uae-his-excellency-dr-thani-bin-ahmed-al-zeyoudi)
+
 [Milken replay page](https://milkeninstitute.org/panel/22033) · [Milken / Vimeo player](https://vimeo.com/event/6379101)
 
 People in the atlas: [Paula Naoufal](people-m-r.md#speaker-317) · [H.E. Dr. Thani Al Zeyoudi](people-s-z.md#speaker-005)
@@ -120,6 +152,10 @@ People in the atlas: [Paula Naoufal](people-m-r.md#speaker-317) · [H.E. Dr. Tha
 
 Listed people: Nicole Valentine; Reza Bundy; Nick Ducoff; Parag Khanna; Faryar Shirzad; Suzy Singh
 
+
+**Programme context:** Discussion of investment products designed around macro risks, including green bonds and thematic ETFs. Distinguish product design from return evidence.
+
+[Milken panel description](https://milkeninstitute.org/content-hub/event-panels/asset-classes-tomorrow)
 
 [Milken replay page](https://milkeninstitute.org/panel/21987) · [Milken / Vimeo player](https://vimeo.com/event/6379106)
 

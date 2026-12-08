@@ -25,6 +25,10 @@
 Указанные участники: Laura Deal Lacey; Paul Wallace; Ahmed Al Calily; Mike Freno; Jenny Johnson; Tony Minella
 
 
+**О чём программа:** Как суверенные и институциональные инвесторы действуют на фрагментированных рынках капитала. Важно различать географию источников денег и географию активов.
+
+[Программа панели Milken](https://milkeninstitute.org/content-hub/event-panels/global-capital-new-centers-gravity)
+
 [Карточка Milken](https://milkeninstitute.org/panel/21983) · [Плеер Milken / Vimeo](https://vimeo.com/event/6375898)
 
 Люди в атласе: [Laura Deal Lacey](people-g-l.md#speaker-713) · [Paul Wallace](people-m-r.md#speaker-772) · [Ahmed Al Calily](people-a-f.md#speaker-695) · [Mike Freno](people-m-r.md#speaker-044) · [Jenny Johnson](people-g-l.md#speaker-020) · [Tony Minella](people-s-z.md#speaker-743)
@@ -36,6 +40,10 @@
 
 Указанные участники: Alex Dooler; Bill Bohnsack; Jeff Forlizzi; Drew McKnight; Anne Walsh
 
+
+**О чём программа:** Частный кредит в разных юрисдикциях: прямые займы, финансирование под активы и фонды без заранее заданного срока. Стоит различать андеррайтинг, ковенанты и порядок взыскания.
+
+[Программа панели Milken](https://milkeninstitute.org/content-hub/event-panels/private-credit-across-borders-where-discipline-breaks)
 
 [Карточка Milken](https://milkeninstitute.org/panel/21978) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379075)
 
@@ -49,6 +57,10 @@
 Указанные участники: Zainab Fattah; Marc Ganzi; Goodwin Gaw; Jahed Rahman; David Steinbach
 
 
+**О чём программа:** Где снижение цены связано с временной дороговизной денег, а где — со слабым долгосрочным спросом. Недвижимость, ЦОД и инфраструктура зависят от доступа к электроэнергии.
+
+[Программа панели Milken](https://milkeninstitute.org/content-hub/event-panels/real-assets-after-repricing-where-capital-finds-durable-demand)
+
 [Карточка Milken](https://milkeninstitute.org/panel/21986) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379082)
 
 Люди в атласе: [Zainab Fattah](people-s-z.md#speaker-582) · [Marc Ganzi](people-m-r.md#speaker-220) · [Goodwin Gaw](people-g-l.md#speaker-719) · [Jahed Rahman](people-g-l.md#speaker-518) · [David Steinbach](people-a-f.md#speaker-124)
@@ -60,6 +72,10 @@
 
 Указанные участники: Dana Khraiche; Sheikh Ahmad Al Sabah; Samia Bouazza; Steven Mnuchin
 
+
+**О чём программа:** Инвестиционные перспективы региона. Сценарии — мнения участников, не подтверждение потоков, доходности или обязательств.
+
+[Программа панели Milken](https://milkeninstitute.org/content-hub/event-panels/middle-east-investment-outlook)
 
 [Карточка Milken](https://milkeninstitute.org/panel/22019) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379085)
 
@@ -73,6 +89,10 @@
 Указанные участники: British A. Robinson; Alain Ebobissé; Brian Menell; Ismaël Nabé; Maha Osman
 
 
+**О чём программа:** Программа рассматривает добычу и переработку в контексте международного партнёрства. Отдельно проверяйте финансирование добычи, местной переработки, логистики и долгосрочных контрактов на закупку.
+
+[Программа панели Milken](https://milkeninstitute.org/content-hub/event-panels/africa-gcc-partnering-minerals-value-chains)
+
 [Карточка Milken](https://milkeninstitute.org/panel/21980) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379089)
 
 Люди в атласе: [British A. Robinson](people-a-f.md#speaker-757) · [Alain Ebobisse](people-a-f.md#speaker-229) · [Brian Menell](people-a-f.md#speaker-741) · [Ismaël Nabé](people-g-l.md#speaker-750) · [Maha Osman](people-m-r.md#speaker-754)
@@ -84,6 +104,10 @@
 
 Указанные участники: Jared Carney; Jonathan Adashek; Matthieu Courtecuisse; Lily Liu; Ghalib Mahmoud; Tareq Muhmood
 
+
+**О чём программа:** ИИ, платёжная инфраструктура и цифровые активы в одной дискуссии. Главные вопросы: кто управляет данными, разрешает переводы и несёт ответственность в разных юрисдикциях.
+
+[Программа панели Milken](https://milkeninstitute.org/content-hub/event-panels/ai-digital-assets-and-digital-sovereignty-innovation-financial-impact)
 
 [Карточка Milken](https://milkeninstitute.org/panel/22001) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379092)
 
@@ -97,6 +121,10 @@
 Указанные участники: British A. Robinson; His Excellency Majid Al Suwaidi; Emma Graham
 
 
+**О чём программа:** Беседа с гендиректором ALTÉRRA. Каталог эфиров показывает 13:10 GST, отдельная карточка панели — 13:20–13:40 GST. Фактическое время начала не установлено.
+
+[Программа панели Milken](https://milkeninstitute.org/content-hub/event-panels/part-1-conversation-alterra-ceo-his-excellency-majid-al-suwaidi)
+
 [Карточка Milken](https://milkeninstitute.org/panel/22032) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379097)
 
 Люди в атласе: [British A. Robinson](people-a-f.md#speaker-757) · [H.E. Majid Al Suwaidi](people-m-r.md#speaker-068) · [Emma Graham](people-a-f.md#speaker-176)
@@ -109,6 +137,10 @@
 Указанные участники: Paula Naoufal
 
 
+**О чём программа:** Беседа с министром внешней торговли ОАЭ Тани Аль-Зейюди; модератор по данным Milken — Paula Naoufal. Сам разговор не означает заключения торгового соглашения.
+
+[Программа панели Milken](https://milkeninstitute.org/content-hub/event-panels/part-2-conversation-minister-foreign-trade-uae-his-excellency-dr-thani-bin-ahmed-al-zeyoudi)
+
 [Карточка Milken](https://milkeninstitute.org/panel/22033) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379101)
 
 Люди в атласе: [Paula Naoufal](people-m-r.md#speaker-317) · [H.E. Dr. Thani Al Zeyoudi](people-s-z.md#speaker-005)
@@ -120,6 +152,10 @@
 
 Указанные участники: Nicole Valentine; Reza Bundy; Nick Ducoff; Parag Khanna; Faryar Shirzad; Suzy Singh
 
+
+**О чём программа:** Дискуссия об инвестиционных продуктах, учитывающих макрориски, в том числе о зелёных облигациях и тематических ETF. Устройство продукта не доказывает его доходность.
+
+[Программа панели Milken](https://milkeninstitute.org/content-hub/event-panels/asset-classes-tomorrow)
 
 [Карточка Milken](https://milkeninstitute.org/panel/21987) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379106)
 

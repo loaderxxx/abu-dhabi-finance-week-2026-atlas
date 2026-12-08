@@ -24,6 +24,14 @@ The FSRA published its formal funds-framework update on **16 September**. The De
 
 
 
+
+<a id="family-office"></a>
+### Family office programme: launch scheduled for January 2027
+
+**8 December · ADGM announcement.** Eligible families were offered a 12-month introductory licence-fee waiver, flexible office arrangements and setup support. ADGM reported 27% growth in the number of family offices and foundations in 2026. A fee waiver does not establish eligibility, remove other costs, or establish that enrolment had opened.
+
+[ADGM’s announcement](https://www.adgm.com/media/announcements/adgm-unveils-global-family-office-programme-to-serve-growing-demand-from-family-offices-and-hnwis).
+
 <a id="hub71"></a>
 ### Hub71: $48.5 million across three companies, plus product announcements
 
