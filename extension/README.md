@@ -1,7 +1,17 @@
-# ADFW catalogue extension / Расширение ADFW
+# Данные и покрытие / Data and coverage
 
-- [Official speaker roster / Официальный список спикеров](adfw-official-public-roster.csv): 691 cards; listings are not evidence of attendance.
-- [Official agenda / Официальная программа](adfw-official-public-agenda.csv): 200 sessions, the first 50 exposed for each date tab; published speaker credits are those visible on cards. This is not the full programme or speaker breakdown for every session.
-- [Partner sessions / Сессии партнёров](partner_sessions.csv): 25 separately sourced programme entries; may overlap the official agenda. Use the source URL for conflicts.
+[Атлас RU](../README.ru.md) · [Atlas EN](../README.en.md)
 
-Список: 691 карточка. Программа: первые 50 видимых сессий на каждый из четырёх дней, не вся программа. Указание спикера не доказывает участие. Отдельно: 25 записей от партнёров, возможны пересечения.
+| Dataset | Читать в атласе / Browse in the atlas | CSV |
+| --- | --- | --- |
+| 691 карточка спикеров / speaker cards | [RU](../ru/people.md) · [EN](../en/people.md) | [Official public roster](adfw-official-public-roster.csv) |
+| 200 видимых сессий ADFW / inspected ADFW sessions | [RU](../ru/programme.md) · [EN](../en/programme.md) | [Official public agenda extract](adfw-official-public-agenda.csv) |
+| 25 карточек партнёров / partner entries | [RU](../ru/partners.md) · [EN](../en/partners.md) | [Partner sessions](partner_sessions.csv) |
+| 9 записей Milken / Milken replays | [RU](../ru/media.md) · [EN](../en/media.md) | [Replay records](../data/replays.csv) |
+| Хронология / timeline | [RU](../ru/news.md) · [EN](../en/news.md) | [RU](../data/timeline.csv) · [EN](../data/timeline.en.csv) |
+
+**RU.** Срез на 8 декабря 2026. Программа: первые 50 видимых карточек в каждом из четырёх дневных разделов, а не все сессии. Партнёрские карточки могут дублировать официальные. Роли и названия сохранены в написании источника. Присутствие не выводится из списков; отсутствие карточки в выгрузке тоже ничего не доказывает. Старые CSV сохранены.
+
+**EN.** Cutoff: 8 December 2026. The extract contains the first 50 exposed agenda cards per day tab, not all sessions. Partner entries may overlap. Roles and session names retain source wording. Listing does not prove attendance and absence from the extract does not disprove it. The original CSVs are preserved.
+
+[Указатель источников / Source index](../data/links.csv) · [Подборка 44 карточек / 44 selected ADFW cards](../data/adfw-key-speakers.csv) · [Каталог Milken и отдельные карточки ADFW / Milken and selected ADFW roster](../data/roster.csv)

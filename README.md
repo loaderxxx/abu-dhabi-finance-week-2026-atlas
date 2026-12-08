@@ -1,20 +1,18 @@
-# Abu Dhabi Finance Week 2026 | Event atlas
+# Abu Dhabi Finance Week 2026 | Атлас
 
-**Abu Dhabi, UAE • 7–10 December 2026**
+**Abu Dhabi, UAE • 7–10 December 2026 · Snapshot / Срез: 8 December 2026**
 
 [Русская версия](README.ru.md) · [English edition](README.en.md)
 
-**EN.** An independent, source-linked guide to the people, announcements, sessions and public recordings. The atlas separates verified appearances from announcements and agenda listings.
+| Раздел | Section |
+| --- | --- |
+| [Программа](ru/programme.md) · [Партнёры](ru/partners.md) | [Programme](en/programme.md) · [Partner sessions](en/partners.md) |
+| [Спикеры](ru/people.md) | [Speakers](en/people.md) |
+| [Новости](ru/news.md) · [Видео](ru/media.md) | [News](en/news.md) · [Replays and clips](en/media.md) |
+| [Разбор](ru/briefing.md) · [Сравнение с GITEX](CROSS-ANALYSIS.ru.md) | [Briefing](en/briefing.md) · [Comparison with GITEX](CROSS-ANALYSIS.en.md) |
 
-**RU.** Независимый атлас: участники, новости, расписание и открытые записи. Состоявшиеся выступления отделены от анонсов и позиций в программе.
+[Данные и методика / Data and method](extension/README.md)
 
-**Snapshot / Срез: 8 December 2026.** Times / время: UAE local time (GST, UTC+4).
+Публичные карточки, объявления и подтверждённые выступления размечены отдельно. Не полный архив и не список посетителей.
 
-[English timeline (CSV)](data/timeline.en.csv) · [Хронология по-русски (CSV)](data/timeline.csv) · [Source index / Источники](data/links.csv)
-
-
-## Expanded catalogue / Расширенный каталог
-
-- [Datasets and coverage / Данные и покрытие](extension/README.md)
-- [Cross-event analysis (EN)](CROSS-ANALYSIS.en.md) · [Сравнительный анализ (RU)](CROSS-ANALYSIS.ru.md)
-- [Companion atlas (EN)](https://github.com/loaderxxx/gitex-global-2026-atlas/blob/main/README.en.md) · [Второй атлас (RU)](https://github.com/loaderxxx/gitex-global-2026-atlas/blob/main/README.ru.md)
+Public listings, announcements and documented appearances are labelled separately. This is not a complete archive or attendance list.
