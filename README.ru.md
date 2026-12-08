@@ -54,3 +54,10 @@
 **Higgsfield:** имя Алекса Машрабова есть в двух записях B2DB, но на актуальной странице организатора в «The Fight for Authenticity» указаны Sir Martin Sorrell и Antoine Blondeau. Вторую сессию официальный поиск не нашёл. Не считать его выступление подтверждённым. Маркетинговое название StreamETH может смешивать ролики 2025 и 2026; не использовано для выводов.
 
 В веб-каталоге организатора отображается 691 карточка. [Локальная подборка 44 специалистов](data/adfw-key-speakers.csv) сверена с этим каталогом; [ссылки на организации и источники](data/links.csv).
+
+
+## Expanded catalogue / Расширенный каталог
+
+- [Datasets and coverage / Данные и покрытие](extension/README.md)
+- [Cross-event analysis (EN)](CROSS-ANALYSIS.en.md) · [Сравнительный анализ (RU)](CROSS-ANALYSIS.ru.md)
+- [Companion atlas (EN)](https://github.com/loaderxxx/gitex-global-2026-atlas/blob/main/README.en.md) · [Второй атлас (RU)](https://github.com/loaderxxx/gitex-global-2026-atlas/blob/main/README.ru.md)

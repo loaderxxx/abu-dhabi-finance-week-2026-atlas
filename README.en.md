@@ -59,3 +59,10 @@ No full, open recording of all ADFW stages was verified. The official ADFW page 
 - **10 December · 12:40–13:00 · Women in Finance** — Sonia Ben Jaafar (Abdulla Al Ghurair Foundation). Education, skills and access to opportunity. [Source](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/) · Scheduled.
 
 All names and roles are from published professional sources where available. Publisher video and article content is linked, not reproduced.
+
+
+## Expanded catalogue / Расширенный каталог
+
+- [Datasets and coverage / Данные и покрытие](extension/README.md)
+- [Cross-event analysis (EN)](CROSS-ANALYSIS.en.md) · [Сравнительный анализ (RU)](CROSS-ANALYSIS.ru.md)
+- [Companion atlas (EN)](https://github.com/loaderxxx/gitex-global-2026-atlas/blob/main/README.en.md) · [Второй атлас (RU)](https://github.com/loaderxxx/gitex-global-2026-atlas/blob/main/README.ru.md)
