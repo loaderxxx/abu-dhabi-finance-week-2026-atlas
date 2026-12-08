@@ -788,13 +788,13 @@ CEO, Formula One
 <a id="speaker-196"></a>
 ## Steffen Meister
 
-Executive Chairman, Partners Group
+Исполнительный председатель совета директоров Partners Group. Присоединился к компании в 2000 году, был её гендиректором в 2005–2013 годах и сопредседательствует в комитете по частным инвестициям в инфраструктуру.
 
 Организации: [Partners Group](organisations-m-r.md#org-partners-group)
 
 Связанные события: [Infrastructure Today: The Asset Class in the Artificial Intelligence Age](programme-08.md#session-056) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.partnersgroup.com/en/about-us/our-team)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-666"></a>
@@ -1096,13 +1096,13 @@ Editor-in-Chief, Entrepreneur Middle East
 <a id="speaker-018"></a>
 ## Tan Su Shan
 
-CEO & Director, DBS Group
+Гендиректор и член совета директоров DBS Group с марта 2025 года. Ранее руководила бизнесом обслуживания институциональных клиентов; работала также в розничном банкинге и управлении капиталом.
 
 Организации: [DBS Group](organisations-a-f.md#org-dbs-group)
 
 Связанные события: [ADFW 2026 Boardroom: The State of the Global Economy](programme-07.md#session-022) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.dbs.com/Bod/bod-tan-su-shan) · [Дополнительный первоисточник](https://www.dbs.com/dbs-heritage/ceos.html)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-246"></a>
@@ -1667,13 +1667,13 @@ President, Blockchain Game Alliance
 <a id="speaker-083"></a>
 ## Yat Siu
 
-Co-Founder & Executive Chairman, Animoca Brands
+Сооснователь и исполнительный председатель Animoca Brands. В 1998 году основал Outblaze, а в 2009 году продал её подразделение обмена сообщениями IBM. Сессия ADFW ниже указана во вторичном источнике.
 
 Организации: [Animoca Brands](organisations-a-f.md#org-animoca-brands)
 
 Связанные события: [Learning to Transact](news.md#item-021) (Только вторичный индекс)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.animocabrands.com/leadership) · [Дополнительный первоисточник](https://docs.animocabrands.com/6a59ec2e17ddae99f56e536e_ABCL%202023%20Annual%20Report%20%28Clean%29%20executed.pdf#page=27)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Только вторичный индекс](https://b2db.com/conference/abu-dhabi-finance-week-2026)
 
 <a id="speaker-753"></a>

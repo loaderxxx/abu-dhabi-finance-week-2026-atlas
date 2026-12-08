@@ -506,13 +506,13 @@ Public listing; not evidence of attendance by itself.
 <a id="speaker-106"></a>
 ## Ahmad Ali Alwan
 
-CEO, Hub71
+Appointed chief executive of Hub71 in January 2024. He joined as a founding member in 2019, later serving as deputy CEO, and previously worked in portfolio strategy at Mubadala.
 
 Organisations: [Hub71](organisations-g-l.md#org-hub71)
 
 Related events: [Why Financial Education Needs to Start Early](programme-10.md#session-174) (Scheduled at cutoff)
 
-No individual page verified.  
+[Named career biography or profile](https://www.hub71.com/index.php/latest-news/press-release/hub71-announces-new-leadership-updates)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-592"></a>
@@ -1024,13 +1024,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-035"></a>
 ## Anne Neuberger
 
-General Partner & Head of Global Affairs, A16Z
+General partner and head of global affairs at Andreessen Horowitz. She held senior intelligence and cybersecurity roles at the NSA and was the agency’s first chief risk officer.
 
 Organisations: [Andreessen Horowitz](organisations-a-f.md#org-andreessen-horowitz) · [A16Z](organisations-a-f.md#org-a16z)
 
 Related events: [The World Economy's Next Big Tests](programme-07.md#session-030) (Past listing; attendance unverified) · [Markets, Rewired. Why AI Changes Everything.](programme-08.md#session-058) (Past listing; attendance unverified)
 
-No individual page verified.  
+[Named career biography or profile](https://a16z.com/author/anne-neuberger/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-143"></a>
@@ -1609,13 +1609,13 @@ Role and event evidence: [Selected ADFW cards](https://www.adfw.com/event/2026/s
 <a id="speaker-023"></a>
 ## Brad Garlinghouse
 
-CEO, Ripple
+CEO and board member of Ripple. He joined Ripple Labs as its first COO in 2015, after leading Hightail and holding executive roles at Yahoo.
 
 Organisations: [Ripple](organisations-m-r.md#org-ripple)
 
 Related events: [Crypto, Incorporated: The Institutional Era](programme-09.md#session-104) (Scheduled at cutoff) · [Institutional digital assets](news.md#item-023) (Secondary index only)
 
-No individual page verified.  
+[Named career biography or profile](https://www.fintechfestival.sg/speakers/spkr4005-brad-garlinghouse) · [Additional primary source](https://ripple.com/ripple-press/brad-garlinghouse-joins-ripple-labs-as-companys-first-chief-operating-officer)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [Secondary listing only](https://b2db.com/conference/abu-dhabi-finance-week-2026) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-273"></a>
@@ -2646,13 +2646,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-042"></a>
 ## Emmanuel Givanakis
 
-CEO, ADGM Financial Services Regulatory Authority
+Chief executive of ADGM’s Financial Services Regulatory Authority since April 2021. He joined ADGM in 2014 to lead policy and legal work and helped establish its regulatory framework. The indexed ADFW session link below is secondary evidence only.
 
 Organisations: [ADGM FSRA](organisations-a-f.md#org-adgm-fsra) · [ADGM Financial Services Regulatory Authority](organisations-a-f.md#org-adgm-financial-services-regulatory-authority)
 
 Related events: [Digital-asset regulation](news.md#item-025) (Secondary index only)
 
-No individual page verified.  
+[Named career biography or profile](https://www.adgm.com/media/announcements/adgm-appoints-new-ceo-for-its-fsra) · [Additional primary source](https://www.adgm.com/about/leadership)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [Secondary listing only](https://b2db.com/conference/abu-dhabi-finance-week-2026)
 
 <a id="speaker-151"></a>

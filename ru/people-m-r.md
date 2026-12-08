@@ -1685,13 +1685,13 @@ MD, Real Asset X, PGIM
 <a id="speaker-114"></a>
 ## Naveen Zutshi
 
-CIO, Databricks
+Директор по информационным технологиям Databricks. До этого занимал ту же должность в Palo Alto Networks, где курировал аналитику, ИИ и глобальную инфраструктуру.
 
 Организации: [Databricks](organisations-a-f.md#org-databricks)
 
 Связанные события: [How to Use AI to Hyperscale Your Business](programme-09.md#session-143) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.databricks.com/blog/author/naveen-zutshi)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-567"></a>
@@ -2817,13 +2817,13 @@ Executive Director of Infrastructure, Mubadala Investment Company
 <a id="speaker-164"></a>
 ## Richard Teng
 
-Co-CEO, Binance
+Согендиректор Binance вместе с И Хэ. Ранее возглавлял регулятор FSRA в ADGM и занимал руководящие должности в Сингапурской бирже и Денежно-кредитном управлении Сингапура. Более ранняя биография называет его единственным гендиректором; позднее Binance сообщила о совместном руководстве.
 
 Организации: [Binance](organisations-a-f.md#org-binance)
 
 Связанные события: [Global Liquidity: Rewired](programme-08.md#session-072) (Было в программе; неизвестно, выступал ли) · [How To Scale Between the Lines](programme-09.md#session-101) (В программе на момент среза) · [Scaling the Next Era of Tokenized Markets](programme-09.md#session-131) (В программе на момент среза) · [Приветствие FinTech Abu Dhabi](news.md#item-020) (Только вторичный индекс)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.binance.com/en-NG/blog/leadership/6819833624741779461) · [Дополнительный первоисточник](https://www.binance.com/en-NG/blog/leadership/4951765043144430728)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Только вторичный индекс](https://b2db.com/conference/abu-dhabi-finance-week-2026) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-352"></a>
@@ -2901,13 +2901,13 @@ CEO of Investments, Animoca Brands
 <a id="speaker-115"></a>
 ## Robert Koenigsberger
 
-CIO & Managing Partner, Gramercy Funds Management
+Основал Gramercy в 1998 году; инвестиционный директор и управляющий партнёр. Специализируется на кредитных рынках развивающихся стран; ранее руководил группой реструктуризации суверенного долга Lehman Brothers.
 
 Организации: [Gramercy Funds Management](organisations-g-l.md#org-gramercy-funds-management)
 
 Связанные события: [The New Sources of Alpha Over The Next Decade](partners.md#partner-009) (Было в программе партнёра; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.gramercy.com/capabilities/multi-asset-strategy-leaders/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа партнёра](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html)
 
 <a id="speaker-240"></a>
@@ -2995,13 +2995,13 @@ Founder, XPANCEO
 <a id="speaker-017"></a>
 ## Ronald O’Hanley
 
-Chairman & CEO, State Street
+Председатель, президент и гендиректор State Street. По данным совета директоров, стал гендиректором в 2019 году; ранее руководил управлением активами и корпоративными службами Fidelity.
 
 Организации: [State Street](organisations-s-z.md#org-state-street)
 
 Связанные события: [Why We Are Backing the Falcon Economy](programme-07.md#session-007) (Было в программе; неизвестно, выступал ли) · [ADFW 2026 Boardroom: The State of the Global Economy](programme-07.md#session-022) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://investors.statestreet.com/corporate-governance/board-of-directors/person-details/default.aspx?ItemId=7296b6d8-1dd5-4c65-8ae5-207f098c8698)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-684"></a>

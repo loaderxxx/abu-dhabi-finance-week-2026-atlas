@@ -10,15 +10,19 @@ Find a name in its alphabetical range. Every linked name opens its own card; ali
 
 | Range | Cards | Has individual link |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 35 |
-| [G-L](people-g-l.md) | 167 | 39 |
-| [M-R](people-m-r.md) | 240 | 33 |
-| [S-Z](people-s-z.md) | 141 | 21 |
+| [A-F](people-a-f.md) | 239 | 39 |
+| [G-L](people-g-l.md) | 167 | 41 |
+| [M-R](people-m-r.md) | 240 | 37 |
+| [S-Z](people-s-z.md) | 141 | 24 |
 
 
-**128** cards link to individual pages, including **119** Milken-listed profiles and **21** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
+**141** cards link to individual pages, including **119** Milken-listed profiles and **34** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
 
 [Searchable index CSV](../data/people-search.csv) · [Person–organisation–event relations](../data/entity-relations.csv)
+
+## Newly researched profiles
+
+[Ronald O’Hanley](people-m-r.md#speaker-017) · [Tan Su Shan](people-s-z.md#speaker-018) · [Brad Garlinghouse](people-a-f.md#speaker-023) · [Anne Neuberger](people-a-f.md#speaker-035) · [Emmanuel Givanakis](people-a-f.md#speaker-042) · [Linda Fitz-Alan](people-g-l.md#speaker-064) · [Yat Siu](people-s-z.md#speaker-083) · [Ahmad Ali Alwan](people-a-f.md#speaker-106) · [Naveen Zutshi](people-m-r.md#speaker-114) · [Robert Koenigsberger](people-m-r.md#speaker-115) · [Richard Teng](people-m-r.md#speaker-164) · [Jihad Azour](people-g-l.md#speaker-166) · [Steffen Meister](people-s-z.md#speaker-196)
 
 ## Sources and method
 

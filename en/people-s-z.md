@@ -788,13 +788,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-196"></a>
 ## Steffen Meister
 
-Executive Chairman, Partners Group
+Executive chairman of the board of Partners Group. He joined the firm in 2000, was its CEO from 2005 to 2013, and co-chairs its private infrastructure investment committee.
 
 Organisations: [Partners Group](organisations-m-r.md#org-partners-group)
 
 Related events: [Infrastructure Today: The Asset Class in the Artificial Intelligence Age](programme-08.md#session-056) (Past listing; attendance unverified)
 
-No individual page verified.  
+[Named career biography or profile](https://www.partnersgroup.com/en/about-us/our-team)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-666"></a>
@@ -1096,13 +1096,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-018"></a>
 ## Tan Su Shan
 
-CEO & Director, DBS Group
+CEO and director of DBS Group since March 2025. Previously she headed the group’s institutional banking business; her earlier experience includes consumer banking and wealth management.
 
 Organisations: [DBS Group](organisations-a-f.md#org-dbs-group)
 
 Related events: [ADFW 2026 Boardroom: The State of the Global Economy](programme-07.md#session-022) (Past listing; attendance unverified)
 
-No individual page verified.  
+[Named career biography or profile](https://www.dbs.com/Bod/bod-tan-su-shan) · [Additional primary source](https://www.dbs.com/dbs-heritage/ceos.html)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-246"></a>
@@ -1667,13 +1667,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-083"></a>
 ## Yat Siu
 
-Co-Founder & Executive Chairman, Animoca Brands
+Co-founder and executive chairman of Animoca Brands. He founded Outblaze in 1998 and sold its messaging unit to IBM in 2009. The ADFW session shown below is indexed by a secondary source.
 
 Organisations: [Animoca Brands](organisations-a-f.md#org-animoca-brands)
 
 Related events: [Learning to Transact](news.md#item-021) (Secondary index only)
 
-No individual page verified.  
+[Named career biography or profile](https://www.animocabrands.com/leadership) · [Additional primary source](https://docs.animocabrands.com/6a59ec2e17ddae99f56e536e_ABCL%202023%20Annual%20Report%20%28Clean%29%20executed.pdf#page=27)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [Secondary listing only](https://b2db.com/conference/abu-dhabi-finance-week-2026)
 
 <a id="speaker-753"></a>

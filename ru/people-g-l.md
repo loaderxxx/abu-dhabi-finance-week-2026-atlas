@@ -1253,13 +1253,13 @@ Capricorn
 <a id="speaker-166"></a>
 ## Jihad Azour
 
-Director of the Middle East and Central Asia Department, International Monetary Fund
+Директор департамента МВФ по Ближнему Востоку и Центральной Азии. В 2005–2008 годах был министром финансов Ливана и курировал реформы, включая модернизацию налоговой и таможенной систем.
 
 Организации: [IMF](organisations-g-l.md#org-imf) · [International Monetary Fund](organisations-g-l.md#org-international-monetary-fund)
 
 Связанные события: [The UAE Economy in 2027: Navigating Global and Regional Trends](programme-07.md#session-005) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.imf.org/en/about/senior-officials/bios/jihad-azour) · [Дополнительный первоисточник](https://www.imf.org/en/blogs/authors/jihad%20azour)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-452"></a>
@@ -1957,13 +1957,13 @@ CEO, Chi-X
 <a id="speaker-064"></a>
 ## Linda Fitz-Alan
 
-Registrar & Chief Executive, ADGM Courts
+В сентябре 2015 года стала регистратором и руководителем ADGM Courts. По данным ADGM, возглавляла разработку электронной судебной платформы eCourts, представленной в 2018 году.
 
 Организации: [ADGM Courts](organisations-a-f.md#org-adgm-courts)
 
 Связанные события: [Opening Remarks by ADGM Courts](programme-09.md#session-120) (В программе на момент среза) · [Welcome to Accelerators of Invention](programme-10.md#session-181) (В программе на момент среза) · [Welcome](partners.md#partner-012) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.adgm.com/media/announcements/abu-dhabi-global-market-appoints-registrar-and-chief-executive-of-adgm-courts) · [Дополнительный первоисточник](https://www.adgm.com/about/leadership)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda) · [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/)
 
 <a id="speaker-228"></a>

@@ -1685,13 +1685,13 @@ Public listing; not evidence of attendance by itself.
 <a id="speaker-114"></a>
 ## Naveen Zutshi
 
-CIO, Databricks
+Chief information officer of Databricks. Previously held the CIO role at Palo Alto Networks, where his remit included analytics, AI and global infrastructure.
 
 Organisations: [Databricks](organisations-a-f.md#org-databricks)
 
 Related events: [How to Use AI to Hyperscale Your Business](programme-09.md#session-143) (Scheduled at cutoff)
 
-No individual page verified.  
+[Named career biography or profile](https://www.databricks.com/blog/author/naveen-zutshi)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-567"></a>
@@ -2817,13 +2817,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-164"></a>
 ## Richard Teng
 
-Co-CEO, Binance
+Binance co-CEO alongside Yi He. Previously led ADGM’s FSRA and held senior regulatory roles at Singapore Exchange and the Monetary Authority of Singapore. An older biography names him sole CEO; Binance’s later announcement identifies the shared role.
 
 Organisations: [Binance](organisations-a-f.md#org-binance)
 
 Related events: [Global Liquidity: Rewired](programme-08.md#session-072) (Past listing; attendance unverified) · [How To Scale Between the Lines](programme-09.md#session-101) (Scheduled at cutoff) · [Scaling the Next Era of Tokenized Markets](programme-09.md#session-131) (Scheduled at cutoff) · [FinTech Abu Dhabi welcome](news.md#item-020) (Secondary index only)
 
-No individual page verified.  
+[Named career biography or profile](https://www.binance.com/en-NG/blog/leadership/6819833624741779461) · [Additional primary source](https://www.binance.com/en-NG/blog/leadership/4951765043144430728)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [Secondary listing only](https://b2db.com/conference/abu-dhabi-finance-week-2026) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-352"></a>
@@ -2901,13 +2901,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-115"></a>
 ## Robert Koenigsberger
 
-CIO & Managing Partner, Gramercy Funds Management
+Founded Gramercy in 1998 and serves as CIO and managing partner. He specialises in emerging-market credit; before Gramercy he managed a sovereign-debt restructuring group at Lehman Brothers.
 
 Organisations: [Gramercy Funds Management](organisations-g-l.md#org-gramercy-funds-management)
 
 Related events: [The New Sources of Alpha Over The Next Decade](partners.md#partner-009) (Past partner listing; attendance unverified)
 
-No individual page verified.  
+[Named career biography or profile](https://www.gramercy.com/capabilities/multi-asset-strategy-leaders/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [Partner programme](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html)
 
 <a id="speaker-240"></a>
@@ -2995,13 +2995,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-017"></a>
 ## Ronald O’Hanley
 
-Chairman & CEO, State Street
+Chair, president and CEO of State Street. Its board biography records that he became CEO in 2019 and previously led asset management and corporate services at Fidelity.
 
 Organisations: [State Street](organisations-s-z.md#org-state-street)
 
 Related events: [Why We Are Backing the Falcon Economy](programme-07.md#session-007) (Past listing; attendance unverified) · [ADFW 2026 Boardroom: The State of the Global Economy](programme-07.md#session-022) (Past listing; attendance unverified)
 
-No individual page verified.  
+[Named career biography or profile](https://investors.statestreet.com/corporate-governance/board-of-directors/person-details/default.aspx?ItemId=7296b6d8-1dd5-4c65-8ae5-207f098c8698)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-684"></a>

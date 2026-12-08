@@ -506,13 +506,13 @@ Executive Director and Head of Global Policy & Regulation, Global Digital Financ
 <a id="speaker-106"></a>
 ## Ahmad Ali Alwan
 
-CEO, Hub71
+Назначен гендиректором Hub71 в январе 2024 года. Вошёл в команду основателей в 2019 году, затем занимал должность заместителя гендиректора; ранее работал над портфельной стратегией Mubadala.
 
 Организации: [Hub71](organisations-g-l.md#org-hub71)
 
 Связанные события: [Why Financial Education Needs to Start Early](programme-10.md#session-174) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.hub71.com/index.php/latest-news/press-release/hub71-announces-new-leadership-updates)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-592"></a>
@@ -1024,13 +1024,13 @@ Principal Investigator, Cities of Finance Benchmark
 <a id="speaker-035"></a>
 ## Anne Neuberger
 
-General Partner & Head of Global Affairs, A16Z
+Генеральный партнёр и руководитель международного направления Andreessen Horowitz. Занимала руководящие посты по разведке и кибербезопасности в АНБ США и стала его первым директором по рискам.
 
 Организации: [Andreessen Horowitz](organisations-a-f.md#org-andreessen-horowitz) · [A16Z](organisations-a-f.md#org-a16z)
 
 Связанные события: [The World Economy's Next Big Tests](programme-07.md#session-030) (Было в программе; неизвестно, выступал ли) · [Markets, Rewired. Why AI Changes Everything.](programme-08.md#session-058) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://a16z.com/author/anne-neuberger/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-143"></a>
@@ -1609,13 +1609,13 @@ MD, Galaxy Digital
 <a id="speaker-023"></a>
 ## Brad Garlinghouse
 
-CEO, Ripple
+Гендиректор и член совета директоров Ripple. Пришёл в Ripple Labs в 2015 году первым операционным директором; до этого возглавлял Hightail и работал на руководящих должностях в Yahoo.
 
 Организации: [Ripple](organisations-m-r.md#org-ripple)
 
 Связанные события: [Crypto, Incorporated: The Institutional Era](programme-09.md#session-104) (В программе на момент среза) · [Институциональные цифровые активы](news.md#item-023) (Только вторичный индекс)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.fintechfestival.sg/speakers/spkr4005-brad-garlinghouse) · [Дополнительный первоисточник](https://ripple.com/ripple-press/brad-garlinghouse-joins-ripple-labs-as-companys-first-chief-operating-officer)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Только вторичный индекс](https://b2db.com/conference/abu-dhabi-finance-week-2026) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-273"></a>
@@ -2646,13 +2646,13 @@ CRO, GBBC
 <a id="speaker-042"></a>
 ## Emmanuel Givanakis
 
-CEO, ADGM Financial Services Regulatory Authority
+Гендиректор Управления по регулированию финансовых услуг ADGM с апреля 2021 года. Пришёл в ADGM в 2014 году, возглавил нормативно-правовое направление и участвовал в создании регуляторной базы. Ссылка на сессию ниже ведёт во вторичный индекс.
 
 Организации: [ADGM FSRA](organisations-a-f.md#org-adgm-fsra) · [ADGM Financial Services Regulatory Authority](organisations-a-f.md#org-adgm-financial-services-regulatory-authority)
 
 Связанные события: [Регулирование цифровых активов](news.md#item-025) (Только вторичный индекс)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.adgm.com/media/announcements/adgm-appoints-new-ceo-for-its-fsra) · [Дополнительный первоисточник](https://www.adgm.com/about/leadership)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Только вторичный индекс](https://b2db.com/conference/abu-dhabi-finance-week-2026)
 
 <a id="speaker-151"></a>
