@@ -8,6 +8,7 @@
 | --- | --- |
 | [Программа](ru/programme.md) · [Партнёры](ru/partners.md) | [Programme](en/programme.md) · [Partner sessions](en/partners.md) |
 | [Спикеры](ru/people.md) | [Speakers](en/people.md) |
+| [Организации](ru/organisations.md) | [Organisations](en/organisations.md) |
 | [Новости](ru/news.md) · [Видео](ru/media.md) | [News](en/news.md) · [Replays and clips](en/media.md) |
 | [Разбор](ru/briefing.md) · [Сравнение с GITEX](CROSS-ANALYSIS.ru.md) | [Briefing](en/briefing.md) · [Comparison with GITEX](CROSS-ANALYSIS.en.md) |
 

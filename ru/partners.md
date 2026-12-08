@@ -46,9 +46,10 @@
 
 Тема: Финансирование и распределение риска в энергетической инфраструктуре
 
-Карточки в атласе: [Vincent Lucas](people-s-z.md#speaker-170) · [Paula Naoufal](people-m-r.md#speaker-317) · [Gido Van Graas](people-g-l.md#speaker-362) · [Neil McMahon](people-m-r.md#speaker-541)
 
 [Программа партнёра](https://www.xrg.com/en/adfw-2026).
+
+Люди в атласе: [Gido Van Graas](people-g-l.md#speaker-362) · [Neil McMahon](people-m-r.md#speaker-541) · [Vincent Lucas](people-s-z.md#speaker-170) · [Paula Naoufal](people-m-r.md#speaker-317)
 
 <a id="partner-002"></a>
 ## Financing the energy investment opportunity
@@ -61,9 +62,10 @@
 
 Тема: Условия, на которых частный и государственный капитал финансируют энергетику
 
-Карточки в атласе: [Hendrik du Toit](people-g-l.md#speaker-034) · [Simon Oxley](people-s-z.md#speaker-214) · [Alain Ebobisse](people-a-f.md#speaker-229) · [Paula Naoufal](people-m-r.md#speaker-317)
 
 [Программа партнёра](https://www.xrg.com/en/adfw-2026).
+
+Люди в атласе: [Simon Oxley](people-s-z.md#speaker-214) · [Mohamed Al Ramahi](people-m-r.md#speaker-783) · [Alain Ebobisse](people-a-f.md#speaker-229) · [Hendrik du Toit](people-g-l.md#speaker-034) · [Paula Naoufal](people-m-r.md#speaker-317)
 
 <a id="partner-003"></a>
 ## Investing in the energy systems behind global growth
@@ -76,9 +78,10 @@
 
 Тема: Долгосрочные вложения в энергетику, сети, хранение и цифровую инфраструктуру
 
-Карточки в атласе: [Olivia Wassenaar](people-m-r.md#speaker-269) · [Guy Hacking](people-g-l.md#speaker-296) · [Dr. Michele Fiorentino](people-m-r.md#speaker-503) · [Torbjorn Caesar](people-s-z.md#speaker-545)
 
 [Программа партнёра](https://www.xrg.com/en/adfw-2026).
+
+Люди в атласе: [Dr. Michele Fiorentino](people-m-r.md#speaker-503) · [Torbjorn Caesar](people-s-z.md#speaker-545) · [Olivia Wassenaar](people-m-r.md#speaker-269) · [Maximilian Biagosch](people-m-r.md#speaker-133) · [Guy Hacking](people-g-l.md#speaker-296)
 
 <a id="partner-004"></a>
 ## The Power Behind AI: Closing the Electricity Gap
@@ -91,9 +94,10 @@
 
 Тема: ИИ и энергетика: обеспечение надёжного питания ЦОД, контракты и распределение риска
 
-Карточки в атласе: [Marc Ganzi](people-m-r.md#speaker-220) · [James Munce](people-g-l.md#speaker-557)
 
 [Программа партнёра](https://www.xrg.com/en/adfw-2026).
+
+Люди в атласе: [Peter van Driel](people-m-r.md#speaker-784) · [Marc Ganzi](people-m-r.md#speaker-220) · [Li Dun](people-g-l.md#speaker-144) · [James Munce](people-g-l.md#speaker-557)
 
 <a id="partner-005"></a>
 ## Building the infrastructure the world needs
@@ -106,9 +110,10 @@
 
 Тема: Инфраструктурные проекты и партнёрства для долгосрочного финансирования
 
-Карточки в атласе: [Kim-See Lim](people-g-l.md#speaker-201) · [Youssef Salem](people-s-z.md#speaker-239) · [Jon De Jager](people-g-l.md#speaker-454) · [Toddington Harper](people-s-z.md#speaker-543)
 
 [Программа партнёра](https://www.xrg.com/en/adfw-2026).
+
+Люди в атласе: [Youssef Salem](people-s-z.md#speaker-239) · [Kim-See Lim](people-g-l.md#speaker-201) · [Toddington Harper](people-s-z.md#speaker-543) · [Jon De Jager](people-g-l.md#speaker-454)
 
 <a id="partner-006"></a>
 ## Opening remarks
@@ -121,9 +126,10 @@
 
 Тема: Вступление организатора
 
-Карточки в атласе: [Ryan Taylor](people-m-r.md#speaker-648)
 
 [Программа партнёра](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html).
+
+Люди в атласе: [Ryan Taylor](people-m-r.md#speaker-648)
 
 <a id="partner-007"></a>
 ## Building the Gulf's Next Chapter for Hedge Funds
@@ -136,9 +142,10 @@
 
 Тема: Регуляторы, государство и хедж-фонды как драйвер финансового хаба
 
-Карточки в атласе: [Salem Mohammed Al Darei](people-s-z.md#speaker-053)
 
 [Программа партнёра](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html).
+
+Люди в атласе: [Salem Mohammed Al Darei](people-s-z.md#speaker-053)
 
 <a id="partner-008"></a>
 ## From Headlines to Holdings
@@ -151,9 +158,10 @@
 
 Тема: Геополитический риск в портфелях и аллокации капитала
 
-Карточки в атласе: [Seth Fischer](people-s-z.md#speaker-087) · [Boaz Weinstein](people-a-f.md#speaker-108) · [Shiv Srinivasan](people-s-z.md#speaker-125) · [William Nash](people-s-z.md#speaker-579)
 
 [Программа партнёра](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html).
+
+Люди в атласе: [Seth Fischer](people-s-z.md#speaker-087) · [Joseph Mauro](people-g-l.md#speaker-785) · [Shiv Srinivasan](people-s-z.md#speaker-125) · [Boaz Weinstein](people-a-f.md#speaker-108) · [William Nash](people-s-z.md#speaker-579)
 
 <a id="partner-009"></a>
 ## The New Sources of Alpha Over The Next Decade
@@ -166,9 +174,10 @@
 
 Тема: Где управляющие ищут устойчивые источники инвестиционного преимущества
 
-Карточки в атласе: [Robert Koenigsberger](people-m-r.md#speaker-115) · [Loic Fery](people-g-l.md#speaker-120) · [Maurice Gravier](people-m-r.md#speaker-264) · [Jack Inglis](people-g-l.md#speaker-311) · [Suhaimi Zainul-Abidin](people-s-z.md#speaker-351)
 
 [Программа партнёра](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html).
+
+Люди в атласе: [Loic Fery](people-g-l.md#speaker-120) · [Suhaimi Zainul-Abidin](people-s-z.md#speaker-351) · [Maurice Gravier](people-m-r.md#speaker-264) · [Jack Inglis](people-g-l.md#speaker-311) · [Robert Koenigsberger](people-m-r.md#speaker-115)
 
 <a id="partner-010"></a>
 ## Building the alternative investment ecosystem
@@ -181,9 +190,10 @@
 
 Тема: Рыночная инфраструктура, регулирование и привлечение управляющих
 
-Карточки в атласе: [Michelle Bedwin](people-m-r.md#speaker-096) · [Roald Smeets](people-m-r.md#speaker-138) · [Slawomir Rzeszotko](people-s-z.md#speaker-349) · [Will Tovey](people-s-z.md#speaker-468) · [Laura Merlini](people-g-l.md#speaker-679)
 
 [Программа партнёра](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html).
+
+Люди в атласе: [Michelle Bedwin](people-m-r.md#speaker-096) · [Slawomir Rzeszotko](people-s-z.md#speaker-349) · [Roald Smeets](people-m-r.md#speaker-138) · [Will Tovey](people-s-z.md#speaker-468) · [Laura Merlini](people-g-l.md#speaker-679)
 
 <a id="partner-011"></a>
 ## The AI Enabled Hedge Fund
@@ -196,9 +206,10 @@
 
 Тема: ИИ в исследовании, построении портфеля, операциях и соблюдении требований
 
-Карточки в атласе: [Steven Desmyter](people-s-z.md#speaker-069) · [Fraz Siddiqui](people-a-f.md#speaker-134) · [Tom Kehoe](people-s-z.md#speaker-466)
 
 [Программа партнёра](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html).
+
+Люди в атласе: [Steven Desmyter](people-s-z.md#speaker-069) · [Fraz Siddiqui](people-a-f.md#speaker-134) · [Tom Kehoe](people-s-z.md#speaker-466)
 
 <a id="partner-012"></a>
 ## Welcome
@@ -211,9 +222,10 @@
 
 Тема: Вступление и роль женщин в распределении капитала
 
-Карточки в атласе: [Linda Fitz-Alan](people-g-l.md#speaker-064)
 
 [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/).
+
+Люди в атласе: [Linda Fitz-Alan](people-g-l.md#speaker-064)
 
 <a id="partner-013"></a>
 ## Opening address
@@ -226,9 +238,10 @@
 
 Тема: Роль предпринимательства и человеческого капитала
 
-Карточки в атласе: [Khalid Azim](people-g-l.md#speaker-626)
 
 [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/).
+
+Люди в атласе: [Khalid Azim](people-g-l.md#speaker-626)
 
 <a id="partner-014"></a>
 ## The allocators: Who decides what gets built?
@@ -241,9 +254,10 @@
 
 Тема: Инвестиционные решения и распределение капитала
 
-Карточки в атласе: [Anne Walsh](people-a-f.md#speaker-143) · [Michele Joyeux](people-m-r.md#speaker-529)
 
 [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/).
+
+Люди в атласе: [Michele Joyeux](people-m-r.md#speaker-529) · [Anne Walsh](people-a-f.md#speaker-143) · [Tehseen Majid](people-s-z.md#speaker-786)
 
 <a id="partner-015"></a>
 ## From influence to impact
@@ -256,9 +270,10 @@
 
 Тема: Лидерство в бизнесе, финансах и регулировании
 
-Карточки в атласе: [Wedad Almarzooqi](people-s-z.md#speaker-179) · [Jennifer Gavito](people-g-l.md#speaker-519) · [Mona Ataya](people-m-r.md#speaker-639) · [Sabrin Rahman](people-s-z.md#speaker-685)
 
 [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/).
+
+Люди в атласе: [Wedad Almarzooqi](people-s-z.md#speaker-179) · [Mona Ataya](people-m-r.md#speaker-639) · [Jennifer Gavito](people-g-l.md#speaker-519) · [Sabrin Rahman](people-s-z.md#speaker-685)
 
 <a id="partner-016"></a>
 ## Leadership and impact award
@@ -271,9 +286,10 @@
 
 Тема: Запланированное вручение; награда ещё не вручена на дату среза
 
-Карточки в атласе: [May Nasrallah](people-m-r.md#speaker-206) · [Khalid Azim](people-g-l.md#speaker-626)
 
 [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/).
+
+Люди в атласе: [Khalid Azim](people-g-l.md#speaker-626) · [May Nasrallah](people-m-r.md#speaker-206)
 
 <a id="partner-017"></a>
 ## Leadership and legacy
@@ -286,9 +302,10 @@
 
 Тема: Лидерские решения в условиях неопределённости
 
-Карточки в атласе: [May Nasrallah](people-m-r.md#speaker-206) · [Dana Khraiche](people-a-f.md#speaker-549)
 
 [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/).
+
+Люди в атласе: [May Nasrallah](people-m-r.md#speaker-206) · [Dana Khraiche](people-a-f.md#speaker-549)
 
 <a id="partner-018"></a>
 ## Power in motion: The changing geography of global finance
@@ -301,9 +318,10 @@
 
 Тема: Капитал стран Залива, банки и торговля
 
-Карточки в атласе: [Alison Livesey](people-a-f.md#speaker-429) · [Claude Stephanie Ngningha](people-a-f.md#speaker-605) · [Mina Al Oraibi](people-m-r.md#speaker-681)
 
 [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/).
+
+Люди в атласе: [Metha Al Hashmi](people-m-r.md#speaker-476) · [Andrée Chaktoura](people-a-f.md#speaker-506) · [Alison Livesey](people-a-f.md#speaker-429) · [Claude Stephanie Ngningha](people-a-f.md#speaker-605) · [Mina Al Oraibi](people-m-r.md#speaker-681)
 
 <a id="partner-019"></a>
 ## Investing in invention
@@ -316,9 +334,10 @@
 
 Тема: Отбор инвестиций в перспективные технологии
 
-Карточки в атласе: [Aalia Mehreen Ahmed](people-a-f.md#speaker-185) · [Nadine Mezher](people-m-r.md#speaker-288) · [Stephanie Nour Prince](people-s-z.md#speaker-320) · [Stephanie Sirota](people-s-z.md#speaker-322)
 
 [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/).
+
+Люди в атласе: [Nadine Mezher](people-m-r.md#speaker-288) · [Stephanie Nour Prince](people-s-z.md#speaker-320) · [Stephanie Sirota](people-s-z.md#speaker-322) · [Aalia Mehreen Ahmed](people-a-f.md#speaker-185)
 
 <a id="partner-020"></a>
 ## Money rewritten: The new architecture of finance
@@ -331,9 +350,10 @@
 
 Тема: Токенизация, платежи и банковские модели
 
-Карточки в атласе: [Bouchra Darwazah](people-a-f.md#speaker-255) · [Lina Hediah](people-g-l.md#speaker-522) · [Bilal Baloch](people-a-f.md#speaker-601) · [Sunidhi Pasan](people-s-z.md#speaker-654)
 
 [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/).
+
+Люди в атласе: [Bouchra Darwazah](people-a-f.md#speaker-255) · [Lina Hediah](people-g-l.md#speaker-522) · [Sunidhi Pasan](people-s-z.md#speaker-654) · [Bilal Baloch](people-a-f.md#speaker-601)
 
 <a id="partner-021"></a>
 ## The vision conversation
@@ -346,9 +366,10 @@
 
 Тема: Финансовое лидерство за пределами банков
 
-Карточки в атласе: [Dr. Sonia Ben Jaafar](people-s-z.md#speaker-537)
 
 [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/).
+
+Люди в атласе: [Dr. Sonia Ben Jaafar](people-s-z.md#speaker-537) · [Nour Dabboussi](people-m-r.md#speaker-787)
 
 <a id="partner-022"></a>
 ## The final word
@@ -361,9 +382,10 @@
 
 Тема: Закрытие программы
 
-Карточки в атласе: [Khalid Azim](people-g-l.md#speaker-626)
 
 [Программа партнёра](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/).
+
+Люди в атласе: [Khalid Azim](people-g-l.md#speaker-626)
 
 <a id="partner-023"></a>
 ## Longevity investment keynote
@@ -376,9 +398,10 @@
 
 Тема: Закрытая сессия; в открытом релизе заявлено выступление об инвестициях в исследования и медицинские инновации
 
-Карточки в атласе: [Rod Wong](people-m-r.md#speaker-211)
 
 [Программа партнёра](https://www.adgm.com/media/announcements/rtw-investments-expands-international-footprint-with-new-abu-dhabi-office).
+
+Люди в атласе: [Rod Wong](people-m-r.md#speaker-211)
 
 <a id="partner-024"></a>
 ## The Capital Behind the Capital
@@ -391,9 +414,10 @@
 
 Тема: Доступ частного капитала к альтернативным управляющим через институциональных инвесторов и evergreen-фонды
 
-Карточки в атласе: [Stephanie Sirota](people-s-z.md#speaker-322)
 
 [Программа партнёра](https://www.adgm.com/media/announcements/rtw-investments-expands-international-footprint-with-new-abu-dhabi-office).
+
+Люди в атласе: [Stephanie Sirota](people-s-z.md#speaker-322)
 
 <a id="partner-025"></a>
 ## Inside Growth Investing
@@ -406,6 +430,8 @@
 
 Тема: Инвестиции в рост и опыт финансирования биотехнологических компаний
 
-Карточки в атласе: [Rod Wong](people-m-r.md#speaker-211)
 
 [Программа партнёра](https://www.adgm.com/media/announcements/rtw-investments-expands-international-footprint-with-new-abu-dhabi-office).
+
+Люди в атласе: [Rod Wong](people-m-r.md#speaker-211)
+

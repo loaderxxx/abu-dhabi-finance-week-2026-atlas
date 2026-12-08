@@ -24,9 +24,10 @@
 
 Указанные участники: Laura Deal Lacey; Paul Wallace; Ahmed Al Calily; Mike Freno; Jenny Johnson; Tony Minella
 
-Карточки в атласе: [Jenny Johnson](people-g-l.md#speaker-020) · [Mike Freno](people-m-r.md#speaker-044)
 
 [Карточка Milken](https://milkeninstitute.org/panel/21983) · [Плеер Milken / Vimeo](https://vimeo.com/event/6375898)
+
+Люди в атласе: [Laura Deal Lacey](people-g-l.md#speaker-713) · [Paul Wallace](people-m-r.md#speaker-772) · [Ahmed Al Calily](people-a-f.md#speaker-695) · [Mike Freno](people-m-r.md#speaker-044) · [Jenny Johnson](people-g-l.md#speaker-020) · [Tony Minella](people-s-z.md#speaker-743)
 
 <a id="replay-002"></a>
 ## Private Credit Across Borders: Where Discipline Breaks
@@ -35,9 +36,10 @@
 
 Указанные участники: Alex Dooler; Bill Bohnsack; Jeff Forlizzi; Drew McKnight; Anne Walsh
 
-Карточки в атласе: [Anne Walsh](people-a-f.md#speaker-143) · [Alex Dooler](people-a-f.md#speaker-165)
 
 [Карточка Milken](https://milkeninstitute.org/panel/21978) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379075)
+
+Люди в атласе: [Alex Dooler](people-a-f.md#speaker-165) · [Bill Bohnsack](people-a-f.md#speaker-705) · [Jeff Forlizzi](people-g-l.md#speaker-718) · [Drew McKnight](people-a-f.md#speaker-739) · [Anne Walsh](people-a-f.md#speaker-143)
 
 <a id="replay-003"></a>
 ## Real Assets After Repricing: Where Capital Finds Durable Demand
@@ -46,9 +48,10 @@
 
 Указанные участники: Zainab Fattah; Marc Ganzi; Goodwin Gaw; Jahed Rahman; David Steinbach
 
-Карточки в атласе: [David Steinbach](people-a-f.md#speaker-124) · [Marc Ganzi](people-m-r.md#speaker-220) · [Jahed Rahman](people-g-l.md#speaker-518) · [Zainab Fattah](people-s-z.md#speaker-582)
 
 [Карточка Milken](https://milkeninstitute.org/panel/21986) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379082)
+
+Люди в атласе: [Zainab Fattah](people-s-z.md#speaker-582) · [Marc Ganzi](people-m-r.md#speaker-220) · [Goodwin Gaw](people-g-l.md#speaker-719) · [Jahed Rahman](people-g-l.md#speaker-518) · [David Steinbach](people-a-f.md#speaker-124)
 
 <a id="replay-004"></a>
 ## The Middle East Investment Outlook
@@ -57,9 +60,10 @@
 
 Указанные участники: Dana Khraiche; Sheikh Ahmad Al Sabah; Samia Bouazza; Steven Mnuchin
 
-Карточки в атласе: [Samia Bouazza](people-s-z.md#speaker-090) · [Dana Khraiche](people-a-f.md#speaker-549)
 
 [Карточка Milken](https://milkeninstitute.org/panel/22019) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379085)
+
+Люди в атласе: [Dana Khraiche](people-a-f.md#speaker-549) · [Sheikh Ahmad Al Sabah](people-s-z.md#speaker-700) · [Samia Bouazza](people-s-z.md#speaker-090) · [Steven Mnuchin](people-s-z.md#speaker-745)
 
 <a id="replay-005"></a>
 ## Africa-GCC: Partnering on Minerals Value Chains
@@ -68,9 +72,10 @@
 
 Указанные участники: British A. Robinson; Alain Ebobissé; Brian Menell; Ismaël Nabé; Maha Osman
 
-Карточки в атласе: [Alain Ebobisse](people-a-f.md#speaker-229)
 
 [Карточка Milken](https://milkeninstitute.org/panel/21980) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379089)
+
+Люди в атласе: [British A. Robinson](people-a-f.md#speaker-757) · [Alain Ebobisse](people-a-f.md#speaker-229) · [Brian Menell](people-a-f.md#speaker-741) · [Ismaël Nabé](people-g-l.md#speaker-750) · [Maha Osman](people-m-r.md#speaker-754)
 
 <a id="replay-006"></a>
 ## AI, Digital Assets, and Digital Sovereignty: From Innovation to Financial Impact
@@ -79,9 +84,10 @@
 
 Указанные участники: Jared Carney; Jonathan Adashek; Matthieu Courtecuisse; Lily Liu; Ghalib Mahmoud; Tareq Muhmood
 
-Карточки в атласе: [Lily Liu](people-g-l.md#speaker-029)
 
 [Карточка Milken](https://milkeninstitute.org/panel/22001) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379092)
+
+Люди в атласе: [Jared Carney](people-g-l.md#speaker-708) · [Jonathan Adashek](people-g-l.md#speaker-693) · [Matthieu Courtecuisse](people-m-r.md#speaker-709) · [Lily Liu](people-g-l.md#speaker-029) · [Ghalib Mahmoud](people-g-l.md#speaker-737) · [Tareq Muhmood](people-s-z.md#speaker-747)
 
 <a id="replay-007"></a>
 ## Part 1: A Conversation with Altérra CEO His Excellency Majid Al Suwaidi
@@ -90,9 +96,10 @@
 
 Указанные участники: British A. Robinson; His Excellency Majid Al Suwaidi; Emma Graham
 
-Карточки в атласе: [H.E. Majid Al Suwaidi](people-m-r.md#speaker-068) · [Emma Graham](people-a-f.md#speaker-176)
 
 [Карточка Milken](https://milkeninstitute.org/panel/22032) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379097)
+
+Люди в атласе: [British A. Robinson](people-a-f.md#speaker-757) · [H.E. Majid Al Suwaidi](people-m-r.md#speaker-068) · [Emma Graham](people-a-f.md#speaker-176)
 
 <a id="replay-008"></a>
 ## Part 2: A Conversation with Minister of Foreign Trade, UAE, His Excellency Dr. Thani bin Ahmed Al Zeyoudi
@@ -101,9 +108,10 @@
 
 Указанные участники: Paula Naoufal
 
-Карточки в атласе: [Paula Naoufal](people-m-r.md#speaker-317)
 
 [Карточка Milken](https://milkeninstitute.org/panel/22033) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379101)
+
+Люди в атласе: [Paula Naoufal](people-m-r.md#speaker-317) · [H.E. Dr. Thani Al Zeyoudi](people-s-z.md#speaker-005)
 
 <a id="replay-009"></a>
 ## The Asset Classes of Tomorrow
@@ -112,9 +120,10 @@
 
 Указанные участники: Nicole Valentine; Reza Bundy; Nick Ducoff; Parag Khanna; Faryar Shirzad; Suzy Singh
 
-Карточки в атласе: [Reza Bundy](people-m-r.md#speaker-226) · [Parag Khanna](people-m-r.md#speaker-245) · [Nicole Valentine](people-m-r.md#speaker-292)
 
 [Карточка Milken](https://milkeninstitute.org/panel/21987) · [Плеер Milken / Vimeo](https://vimeo.com/event/6379106)
+
+Люди в атласе: [Nicole Valentine](people-m-r.md#speaker-292) · [Reza Bundy](people-m-r.md#speaker-226) · [Nick Ducoff](people-m-r.md#speaker-715) · [Parag Khanna](people-m-r.md#speaker-245) · [Faryar Shirzad](people-a-f.md#speaker-761) · [Suzy Singh](people-s-z.md#speaker-762)
 
 <a id="adfw-media"></a>
 ## Прочие медиа ADFW

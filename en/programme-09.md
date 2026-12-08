@@ -71,9 +71,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Richard Teng / Co-CEO / Binance \| Mohammed Sergie / Semafor
 
-People in the atlas: [Richard Teng](people-m-r.md#speaker-164) · [Mohammed Sergie](people-m-r.md#speaker-682)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Richard Teng](people-m-r.md#speaker-164) · [Mohammed Sergie](people-m-r.md#speaker-682)
 
 <a id="session-102"></a>
 ### The UAE Fintech Economy: Ready for What’s Next
@@ -84,9 +85,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Paul Kayrouz / Chief Fintech Officer / Central Bank of the UAE
 
-People in the atlas: [Paul Kayrouz](people-m-r.md#speaker-459)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Paul Kayrouz](people-m-r.md#speaker-459)
 
 <a id="session-103"></a>
 ### From Idea to Icon: Building a Global Brand
@@ -97,9 +99,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Jo Malone / Founder & Creative Director / Jo Loves \| Tania Bryer OBE / Broadcaster
 
-People in the atlas: [Tania Bryer OBE](people-s-z.md#speaker-246) · [Jo Malone](people-g-l.md#speaker-481)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Jo Malone](people-g-l.md#speaker-481) · [Tania Bryer OBE](people-s-z.md#speaker-246)
 
 <a id="session-104"></a>
 ### Crypto, Incorporated: The Institutional Era
@@ -110,9 +113,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Brad Garlinghouse / CEO / Ripple \| Paula Naoufal / Senior Reporter / CNN Business Arabic
 
-People in the atlas: [Brad Garlinghouse](people-a-f.md#speaker-023) · [Paula Naoufal](people-m-r.md#speaker-317)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Brad Garlinghouse](people-a-f.md#speaker-023) · [Paula Naoufal](people-m-r.md#speaker-317)
 
 <a id="session-105"></a>
 ### Connected Power: Technology in a Fragmented World
@@ -123,9 +127,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Michael R. Pompeo / Member of the Board of Directors / Veon \| Kaan Terzioglu / Group CEO / VEON \| Nasser Saidi
 
-People in the atlas: [Michael R. Pompeo](people-m-r.md#speaker-021) · [Kaan Terzioglu](people-g-l.md#speaker-230) · [Nasser Saidi](people-m-r.md#speaker-640)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Michael R. Pompeo](people-m-r.md#speaker-021) · [Kaan Terzioglu](people-g-l.md#speaker-230) · [Nasser Saidi](people-m-r.md#speaker-640)
 
 <a id="session-106"></a>
 ### The Next Trillion Onchain
@@ -136,9 +141,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Lily Liu / President / Solana Foundation
 
-People in the atlas: [Lily Liu](people-g-l.md#speaker-029)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Lily Liu](people-g-l.md#speaker-029)
 
 <a id="session-107"></a>
 ### How to Build An On-Chain Ecosystem in 364 Days
@@ -149,9 +155,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Ajay Bhatia / CEO / Sirius Holdings
 
-People in the atlas: [Ajay Bhatia](people-a-f.md#speaker-504)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Ajay Bhatia](people-a-f.md#speaker-504)
 
 <a id="session-108"></a>
 ### Markets Without Bells: When Wall Street Goes 24/7
@@ -162,9 +169,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Nicholas Cary / Co-founder and Vice Chairman / Blockchain.com \| Anna Tutova
 
-People in the atlas: [Nicholas Cary](people-m-r.md#speaker-531) · [Anna Tutova](people-a-f.md#speaker-670)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Nicholas Cary](people-m-r.md#speaker-531) · [Anna Tutova](people-a-f.md#speaker-670)
 
 <a id="session-109"></a>
 ### The Power of Many: Evolving an Ecosystem
@@ -175,9 +183,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Joseph Lubin / Co-Founder of Ethereum, CEO of MetaMask and Executive Chairman of Consensys / Consensys and Ethereum \| Martina Fuchs / Business Journalist / Xinhua News Agency
 
-People in the atlas: [Martina Fuchs](people-m-r.md#speaker-236) · [Joseph Lubin](people-g-l.md#speaker-475)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Joseph Lubin](people-g-l.md#speaker-475) · [Martina Fuchs](people-m-r.md#speaker-236)
 
 <a id="session-110"></a>
 ### What Even Is a Bank Now?
@@ -188,9 +197,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: T.K. Raman / CEO / Finance House \| Ferdinand Dabitz / Co-Founder and CEO / Augustus \| Jamal Al Awadhi / CEO / Al Hilal Bank
 
-People in the atlas: [Jamal Al Awadhi](people-g-l.md#speaker-111) · [T.K. Raman](people-s-z.md#speaker-464) · [Ferdinand Dabitz](people-a-f.md#speaker-512)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [T.K. Raman](people-s-z.md#speaker-464) · [Ferdinand Dabitz](people-a-f.md#speaker-512) · [Jamal Al Awadhi](people-g-l.md#speaker-111)
 
 <a id="session-111"></a>
 ### Money Never Sleeps: Treasury in Motion
@@ -201,9 +211,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Lori Schwartz / CFO – Payments / J.P. Morgan \| Henrik Raber / Global Head of Global Banking / Standard Chartered \| Jonathan Chait / Executive Vice President and Chief Operating Officer / Interactive Brokers
 
-People in the atlas: [Lori Schwartz](people-g-l.md#speaker-247) · [Jonathan Chait](people-g-l.md#speaker-474) · [Henrik Raber](people-g-l.md#speaker-589)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Lori Schwartz](people-g-l.md#speaker-247) · [Henrik Raber](people-g-l.md#speaker-589) · [Jonathan Chait](people-g-l.md#speaker-474)
 
 <a id="session-112"></a>
 ### Bank 3.0: The Next Chapter of Banking
@@ -214,9 +225,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Dong-wook Kim / Chief Global Business Officer / Hanwha Life
 
-People in the atlas: [Dong-wook Kim](people-a-f.md#speaker-110)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Dong-wook Kim](people-a-f.md#speaker-110)
 
 <a id="session-113"></a>
 ### From the Court to Capital
@@ -227,9 +239,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Tristan Thompson / Former Basketball Player / NBA
 
-People in the atlas: [Tristan Thompson](people-s-z.md#speaker-075)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Tristan Thompson](people-s-z.md#speaker-075)
 
 <a id="session-114"></a>
 ### Investing in What's Next
@@ -240,9 +253,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Adrian Grenier / Actor, Entrepreneur & Investor \| Kyle Chasse / Founder & Chairman / Master Ventures - WLTH \| Gina Clarke / ADFW
 
-People in the atlas: [Adrian Grenier](people-a-f.md#speaker-024) · [Kyle Chasse](people-g-l.md#speaker-325) · [Gina Clarke](people-g-l.md#speaker-676)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Adrian Grenier](people-a-f.md#speaker-024) · [Kyle Chasse](people-g-l.md#speaker-325) · [Gina Clarke](people-g-l.md#speaker-676)
 
 <a id="session-115"></a>
 ### The New Geography of Money
@@ -253,9 +267,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Marco Dal Lago / CEO / Tether \| Aaron Lu / Co-Founder / PingPong \| Amir Nagammy / CEO / Wizz Financial
 
-People in the atlas: [Aaron Lu](people-a-f.md#speaker-248) · [Amir Nagammy](people-a-f.md#speaker-261) · [Marco Dal Lago](people-m-r.md#speaker-587)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Marco Dal Lago](people-m-r.md#speaker-587) · [Aaron Lu](people-a-f.md#speaker-248) · [Amir Nagammy](people-a-f.md#speaker-261)
 
 <a id="session-116"></a>
 ### Building Beyond Boundaries
@@ -266,9 +281,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Adeeb Ahamed / MD / LuLu Financial Holdings \| Leiming Chen / SVP & Chief Sustainability Officer / Ant International \| Murat Cagri Suzer / CEO / Network International
 
-People in the atlas: [Murat Cagri Suzer](people-m-r.md#speaker-128) · [Leiming Chen](people-g-l.md#speaker-147) · [Adeeb Ahamed](people-a-f.md#speaker-426)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Adeeb Ahamed](people-a-f.md#speaker-426) · [Leiming Chen](people-g-l.md#speaker-147) · [Murat Cagri Suzer](people-m-r.md#speaker-128)
 
 <a id="session-117"></a>
 ### The Great Financial Rebundling
@@ -279,9 +295,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Clarisse Hagège / Co-Founder & CEO / Dfns \| Mark Chahwan / Co-Founder & Group CEO / Sarwa \| Edwin Cheung / Executive Director / Gate
 
-People in the atlas: [Mark Chahwan](people-m-r.md#speaker-252) · [Edwin Cheung](people-a-f.md#speaker-361) · [Clarisse Hagège](people-a-f.md#speaker-508)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Clarisse Hagège](people-a-f.md#speaker-508) · [Mark Chahwan](people-m-r.md#speaker-252) · [Edwin Cheung](people-a-f.md#speaker-361)
 
 <a id="session-118"></a>
 ### MENA Fintech Awards Ceremony
@@ -292,9 +309,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Nameer Khan / Chairman / MENA Fintech Association
 
-People in the atlas: [Nameer Khan](people-m-r.md#speaker-282)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Nameer Khan](people-m-r.md#speaker-282)
 
 <a id="session-119"></a>
 ### Welcome to RESOLVE 2026
@@ -316,9 +334,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Linda Fitz-Alan / Registrar & Chief Executive / ADGM Courts
 
-People in the atlas: [Linda Fitz-Alan](people-g-l.md#speaker-064)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Linda Fitz-Alan](people-g-l.md#speaker-064)
 
 <a id="session-121"></a>
 ### Justice Accelerated: Leading What Comes Next
@@ -329,9 +348,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: H.E. Abdullah bin Sultan bin Al Nuaimi / Minister of Justice / Govt. of U.A.E.
 
-People in the atlas: [H.E. Abdullah bin Sultan bin Al Nuaimi](people-a-f.md#speaker-004)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [H.E. Abdullah bin Sultan bin Al Nuaimi](people-a-f.md#speaker-004)
 
 <a id="session-122"></a>
 ### Who Owns the Gold Bar
@@ -342,9 +362,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: David Tait / CEO / World Gold Council
 
-People in the atlas: [David Tait](people-a-f.md#speaker-242)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [David Tait](people-a-f.md#speaker-242)
 
 <a id="session-123"></a>
 ### Tokenisation on Trial
@@ -355,9 +376,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Max Davis / Legal Director / Al Tamimi & Co \| Rene Michau / Global Head, Digital Asset Advisory / Standard Chartered \| Victoria Ferres / Partner / Morgan Lewis
 
-People in the atlas: [Max Davis](people-m-r.md#speaker-409) · [Rene Michau](people-m-r.md#speaker-461) · [Victoria Ferres](people-s-z.md#speaker-467)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Max Davis](people-m-r.md#speaker-409) · [Rene Michau](people-m-r.md#speaker-461) · [Victoria Ferres](people-s-z.md#speaker-467)
 
 <a id="session-124"></a>
 ### Coffee & Networking
@@ -379,9 +401,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Metodi Dimitrov / Co-Founder / RB Labs
 
-People in the atlas: [Metodi Dimitrov](people-m-r.md#speaker-347)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Metodi Dimitrov](people-m-r.md#speaker-347)
 
 <a id="session-126"></a>
 ### The Robotics Reckoning
@@ -392,9 +415,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Daniil Shuleyko / CEO / Yango \| Paul Brumpton / Partner / White & Case LLP \| Metodi Dimitrov / Co-Founder / RB Labs
 
-People in the atlas: [Daniil Shuleyko](people-a-f.md#speaker-080) · [Metodi Dimitrov](people-m-r.md#speaker-347) · [Paul Brumpton](people-m-r.md#speaker-374)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Daniil Shuleyko](people-a-f.md#speaker-080) · [Paul Brumpton](people-m-r.md#speaker-374) · [Metodi Dimitrov](people-m-r.md#speaker-347)
 
 <a id="session-127"></a>
 ### Lunch & Networking
@@ -416,9 +440,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Prof. Peter Zemsky / Professor of Strategy and Innovation / INSEAD
 
-People in the atlas: [Prof. Peter Zemsky](people-m-r.md#speaker-241)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Prof. Peter Zemsky](people-m-r.md#speaker-241)
 
 <a id="session-129"></a>
 ### The Future of Trust
@@ -429,9 +454,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Dr. Horst Simon / Director / ADIA Lab \| Renato Leite Monteiro / Etisalat \| Sara Molina Pérez-Tomé / Partner / Pérez-Llorca
 
-People in the atlas: [Dr. Horst Simon](people-g-l.md#speaker-212) · [Sara Molina Pérez-Tomé](people-s-z.md#speaker-462) · [Renato Leite Monteiro](people-m-r.md#speaker-646)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Dr. Horst Simon](people-g-l.md#speaker-212) · [Renato Leite Monteiro](people-m-r.md#speaker-646) · [Sara Molina Pérez-Tomé](people-s-z.md#speaker-462)
 
 <a id="session-130"></a>
 ### Hub71: Opening
@@ -442,9 +468,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Rania Saadi / Morning Majlis
 
-People in the atlas: [Rania Saadi](people-m-r.md#speaker-572)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Rania Saadi](people-m-r.md#speaker-572)
 
 <a id="session-131"></a>
 ### Scaling the Next Era of Tokenized Markets
@@ -455,9 +482,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Tony Ashraf / Blackrock \| Richard Teng / Co-CEO / Binance \| Karl Mohan / Binance
 
-People in the atlas: [Richard Teng](people-m-r.md#speaker-164) · [Karl Mohan](people-g-l.md#speaker-623) · [Tony Ashraf](people-s-z.md#speaker-656)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Tony Ashraf](people-s-z.md#speaker-656) · [Richard Teng](people-m-r.md#speaker-164) · [Karl Mohan](people-g-l.md#speaker-623)
 
 <a id="session-132"></a>
 ### The Business of Tokenisation
@@ -468,9 +496,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Marius Smith / Ethereum Institutional \| Brian Oliver / VP / RippleX Partnerships \| Jake Moilanen / Founder & CTO / Ironlight
 
-People in the atlas: [Jake Moilanen](people-g-l.md#speaker-313) · [Brian Oliver](people-a-f.md#speaker-436) · [Marius Smith](people-m-r.md#speaker-633)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Marius Smith](people-m-r.md#speaker-633) · [Brian Oliver](people-a-f.md#speaker-436) · [Jake Moilanen](people-g-l.md#speaker-313)
 
 <a id="session-133"></a>
 ### The Entrepreneurial Instinct: A Conversation with Jo Malone CBE
@@ -481,9 +510,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Jo Malone / Founder & Creative Director / Jo Loves \| Tamara Pupic / Editor-in-Chief / Entrepreneur Middle East
 
-People in the atlas: [Tamara Pupic](people-s-z.md#speaker-383) · [Jo Malone](people-g-l.md#speaker-481)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Jo Malone](people-g-l.md#speaker-481) · [Tamara Pupic](people-s-z.md#speaker-383)
 
 <a id="session-134"></a>
 ### Culture, Commerce and the New Luxury Economy
@@ -494,9 +524,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Snow Feinan Li / Chair & Principal / SABA Investments \| Dr. Marsha Lipton / Co-Founder & CEO / Numeraire Future Trends \| Adam Sadiq / Founder & CEO / New World Group
 
-People in the atlas: [Snow Feinan Li](people-s-z.md#speaker-235) · [Adam Sadiq](people-a-f.md#speaker-259) · [Dr. Marsha Lipton](people-m-r.md#speaker-382)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Snow Feinan Li](people-s-z.md#speaker-235) · [Dr. Marsha Lipton](people-m-r.md#speaker-382) · [Adam Sadiq](people-a-f.md#speaker-259)
 
 <a id="session-135"></a>
 ### Sovereign Capital, Sovereign Technology: Building Strategic Industries for the Next Decade
@@ -507,9 +538,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Dr. Svyatoslav Senyuta / Chief Business Officer / ADI Foundation \| Reda Nidhakou / CEO / VentureOne \| Karim Sabbagh / MD / Space42
 
-People in the atlas: [Reda Nidhakou](people-m-r.md#speaker-150) · [Dr. Svyatoslav Senyuta](people-s-z.md#speaker-302) · [Karim Sabbagh](people-g-l.md#speaker-393)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Dr. Svyatoslav Senyuta](people-s-z.md#speaker-302) · [Reda Nidhakou](people-m-r.md#speaker-150) · [Karim Sabbagh](people-g-l.md#speaker-393)
 
 <a id="session-136"></a>
 ### What Business Can Learn from Culture
@@ -520,9 +552,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Adrian Grenier / Actor, Entrepreneur & Investor \| Tristan Thompson / Former Basketball Player / NBA \| Nicole Valentine / Senior Director / Milken Institute
 
-People in the atlas: [Adrian Grenier](people-a-f.md#speaker-024) · [Tristan Thompson](people-s-z.md#speaker-075) · [Nicole Valentine](people-m-r.md#speaker-292)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Adrian Grenier](people-a-f.md#speaker-024) · [Tristan Thompson](people-s-z.md#speaker-075) · [Nicole Valentine](people-m-r.md#speaker-292)
 
 <a id="session-137"></a>
 ### What Are the Business Opportunities in Digital Assets?
@@ -533,9 +566,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Robbie Nakarmi / Further Ventures \| Mo Ali Yusuf / Fuze \| Simon Kim / CEO & Managing Partner / Hashed
 
-People in the atlas: [Simon Kim](people-s-z.md#speaker-209) · [Mo Ali Yusuf](people-m-r.md#speaker-584) · [Robbie Nakarmi](people-m-r.md#speaker-647)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Robbie Nakarmi](people-m-r.md#speaker-647) · [Mo Ali Yusuf](people-m-r.md#speaker-584) · [Simon Kim](people-s-z.md#speaker-209)
 
 <a id="session-138"></a>
 ### Hub71 Fundraising Roadshow
@@ -557,9 +591,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Sheikh Dr. Majid Al Qassimi / Founding Partner / Soma Mater \| Sonia Weymuller / Co-Founder & General Partner / VentureSouq \| Robert Salomon / Dean, Stern School of Business / NYU Abu Dhabi
 
-People in the atlas: [Sheikh Dr. Majid Al Qassimi](people-s-z.md#speaker-163) · [Robert Salomon](people-m-r.md#speaker-240) · [Sonia Weymuller](people-s-z.md#speaker-463)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Sheikh Dr. Majid Al Qassimi](people-s-z.md#speaker-163) · [Sonia Weymuller](people-s-z.md#speaker-463) · [Robert Salomon](people-m-r.md#speaker-240)
 
 <a id="session-140"></a>
 ### TradFi vs DeFi
@@ -570,9 +605,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Tony Ashraf / Blackrock \| Robby Yung / CEO of Investments / Animoca Brands \| Rahul Kumar / Head of Digital Assets / Capital.com
 
-People in the atlas: [Robby Yung](people-m-r.md#speaker-344) · [Rahul Kumar](people-m-r.md#speaker-496) · [Tony Ashraf](people-s-z.md#speaker-656)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Tony Ashraf](people-s-z.md#speaker-656) · [Robby Yung](people-m-r.md#speaker-344) · [Rahul Kumar](people-m-r.md#speaker-496)
 
 <a id="session-141"></a>
 ### From Lab to Market: Scaling Life Sciences
@@ -583,9 +619,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Dr Shaikha Al Mazrouei / Emirates Drug Establishment \| Khatija Ali / BioSapien \| Michael Lints / Founding Partner MENA / Golden Gate Ventures
 
-People in the atlas: [Michael Lints](people-m-r.md#speaker-370) · [Khatija Ali](people-g-l.md#speaker-627) · [Dr Shaikha Al Mazrouei](people-s-z.md#speaker-651)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Dr Shaikha Al Mazrouei](people-s-z.md#speaker-651) · [Khatija Ali](people-g-l.md#speaker-627) · [Michael Lints](people-m-r.md#speaker-370)
 
 <a id="session-142"></a>
 ### Building Innovation Ecosystems: Public Private Partnerships
@@ -596,9 +633,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Noor Sweid / Founder & Managing Partner / Global Ventures \| Bilal Baloch / Shorooq \| Annelie Ajami / Founder & General Partner / Anamcara
 
-People in the atlas: [Noor Sweid](people-m-r.md#speaker-199) · [Annelie Ajami](people-a-f.md#speaker-326) · [Bilal Baloch](people-a-f.md#speaker-601)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Noor Sweid](people-m-r.md#speaker-199) · [Bilal Baloch](people-a-f.md#speaker-601) · [Annelie Ajami](people-a-f.md#speaker-326)
 
 <a id="session-143"></a>
 ### How to Use AI to Hyperscale Your Business
@@ -609,9 +647,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Chris Arsenault / CEO / Innovia Capital \| Hamza Derbas / Maven Robotics \| Naveen Zutshi / CIO / Databricks
 
-People in the atlas: [Naveen Zutshi](people-m-r.md#speaker-114) · [Chris Arsenault](people-a-f.md#speaker-440) · [Hamza Derbas](people-g-l.md#speaker-614)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Chris Arsenault](people-a-f.md#speaker-440) · [Hamza Derbas](people-g-l.md#speaker-614) · [Naveen Zutshi](people-m-r.md#speaker-114)
 
 <a id="session-144"></a>
 ### Stablecoins and the Business of Moving Money
@@ -622,9 +661,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Omar Abbas / Founder / BurjX \| Miriam Kiwan / CEO, MEA & APAC / Confirmo \| Paul Faecks / Plasma
 
-People in the atlas: [Omar Abbas](people-m-r.md#speaker-338) · [Miriam Kiwan](people-m-r.md#speaker-457) · [Paul Faecks](people-m-r.md#speaker-642)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Omar Abbas](people-m-r.md#speaker-338) · [Miriam Kiwan](people-m-r.md#speaker-457) · [Paul Faecks](people-m-r.md#speaker-642)
 
 <a id="session-145"></a>
 ### Cybersecurity and Privacy in the Tokenized and AI Era
@@ -635,9 +675,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: John Andrews / CFO / Ledger \| Paula Naoufal / Senior Reporter / CNN Business Arabic
 
-People in the atlas: [Paula Naoufal](people-m-r.md#speaker-317) · [John Andrews](people-g-l.md#speaker-363)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [John Andrews](people-g-l.md#speaker-363) · [Paula Naoufal](people-m-r.md#speaker-317)
 
 <a id="session-146"></a>
 ### Welcome to Trust Inc.
@@ -648,9 +689,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Pascal Podvin / Co-Founder & Chief Revenue Officer / nSureAI \| Esteban Gómez Nadal / Group CEO / e7 Group \| Evin McMullen / Co-founder & CEO / AmanTrue
 
-People in the atlas: [Pascal Podvin](people-m-r.md#speaker-341) · [Evin McMullen](people-a-f.md#speaker-445) · [Esteban Gómez Nadal](people-a-f.md#speaker-471)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Pascal Podvin](people-m-r.md#speaker-341) · [Esteban Gómez Nadal](people-a-f.md#speaker-471) · [Evin McMullen](people-a-f.md#speaker-445)
 
 <a id="session-147"></a>
 ### The New Financial Giants. How Digital Operators Are Reshaping Finance
@@ -661,9 +703,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Roberto Mancone / CEO / du Pay \| Ahmet Kayhan / Chief Payments & Digital Assets Officer / VEON \| Vibhor Mundhada / CEO / NEOPAY
 
-People in the atlas: [Vibhor Mundhada](people-s-z.md#speaker-356) · [Ahmet Kayhan](people-a-f.md#speaker-390) · [Roberto Mancone](people-m-r.md#speaker-423)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Roberto Mancone](people-m-r.md#speaker-423) · [Ahmet Kayhan](people-a-f.md#speaker-390) · [Vibhor Mundhada](people-s-z.md#speaker-356)
 
 <a id="session-148"></a>
 ### AI at Work: From Manual Process to Measurable Return
@@ -674,9 +717,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Bhavin Shah / Founder & CEO / Sherlocq \| Gaurav Modgill / Sokin \| Colin Gagich / Co-Founder / Inference Labs
 
-People in the atlas: [Colin Gagich](people-a-f.md#speaker-281) · [Bhavin Shah](people-a-f.md#speaker-434) · [Gaurav Modgill](people-g-l.md#speaker-613)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Bhavin Shah](people-a-f.md#speaker-434) · [Gaurav Modgill](people-g-l.md#speaker-613) · [Colin Gagich](people-a-f.md#speaker-281)
 
 <a id="session-149"></a>
 ### The Opportunities in Powering the AI Economy
@@ -687,9 +731,10 @@ Status: Scheduled at the cutoff.
 
 Published credits: Bilal Abu-Ghazaleh / Founder & CEO / 1001 AI \| Charles-Edouard Bouée / Co-Founder / AIQ \| Brooks Entwistle / Head of International / iCapital
 
-People in the atlas: [Charles-Edouard Bouée](people-a-f.md#speaker-275) · [Bilal Abu-Ghazaleh](people-a-f.md#speaker-435) · [Brooks Entwistle](people-a-f.md#speaker-453)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Bilal Abu-Ghazaleh](people-a-f.md#speaker-435) · [Charles-Edouard Bouée](people-a-f.md#speaker-275) · [Brooks Entwistle](people-a-f.md#speaker-453)
 
 <a id="session-150"></a>
 ### From Infrastructure to Application: Where Blockchain Is Delivering Value
@@ -700,6 +745,8 @@ Status: Scheduled at the cutoff.
 
 Published credits: Yuji Kumagai / Head of Soneium Protocol / Startale \| Eugene Mak / CEO & Founder / HODLife \| Charles Lu / Co-founder & COO / Espresso Systems
 
-People in the atlas: [Charles Lu](people-a-f.md#speaker-439) · [Eugene Mak](people-a-f.md#speaker-444) · [Yuji Kumagai](people-s-z.md#speaker-469)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Yuji Kumagai](people-s-z.md#speaker-469) · [Eugene Mak](people-a-f.md#speaker-444) · [Charles Lu](people-a-f.md#speaker-439)
+

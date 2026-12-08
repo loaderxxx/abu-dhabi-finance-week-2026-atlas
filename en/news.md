@@ -23,7 +23,16 @@ Cutoff: 8 December 2026. Announcements, evidenced appearances, published intervi
 The FSRA published its formal funds-framework update on **16 September**. The December Asset Abu Dhabi item is the regulator’s conference presentation about changes, not grounds to date the rules to the conference. Check the actual instruments and effective dates before relying on them. [FSRA regulatory update](https://www.adgm.com/media/announcements/regulatory-update-adgm-fsra-finalises-enhancements-to-its-funds-framework).
 
 
-<a id="chronology"></a>
+
+<a id="hub71"></a>
+### Hub71: $48.5 million across three companies, plus product announcements
+
+**7 December · Ecosystem announcement.** [Sarwa](organisations-s-z.md#org-sarwa) announced a **$40M Series C** led by Portage; [Electrogenos](organisations-a-f.md#org-electrogenos) announced a **$7.3M seed round** to advance electrolysis technology and plans for Abu Dhabi manufacturing; [RetailHub](organisations-m-r.md#org-retailhub) announced a **$1.2M seed round** led by 21 Ventures to expand grocery shelf analytics. The three rounds add up to $48.5M; they are not a single Hub71 fund.
+
+**Separate product announcements:** [Craftt](organisations-a-f.md#org-craftt) announced a tokenised asset-based finance platform; [droplinked](organisations-a-f.md#org-droplinked) announced trade-finance infrastructure on Avalanche; [eVoost AI](organisations-a-f.md#org-evoost-ai) unveiled Land Intelligence for real-estate decisions. No capital raised is assigned to these three announcements, and the releases do not measure market adoption.
+
+[Hub71 release](https://www.hub71.com/latest-news/press-release/hub71-startups-secure-usd-485-million-in-new-funding-as-global-investors-back-growth-from-abu-dhabi) · [Separate droplinked announcement](https://www.hub71.com/latest-news/press-release/droplinked-launches-onchain-trade-finance-infrastructure-on-avalanche-to-advance-cross-border-financing).
+\n<a id="chronology"></a>
 ## Timeline
 
 | Date | Item | Status |
@@ -69,9 +78,10 @@ The ADGM chairman discussed the financial centre's growth and ambitions.
 
 Ahmed Jasim Al Zaabi · ADGM
 
-People in the atlas: [H.E. Ahmed Jasim Al Zaabi](people-a-f.md#speaker-001)
 
 [Evidence for this item](https://cms.fintech.tv/adgm-chairman-h-e-ahmed-jasim-al-zaabi-on-a-record-year-for-abu-dhabi/)
+
+People in the atlas: [H.E. Ahmed Jasim Al Zaabi](people-a-f.md#speaker-001)
 
 <a id="item-002"></a>
 ### Wise multi-currency account launch
@@ -84,6 +94,8 @@ Mohamed Mansour · Wise
 
 [Evidence for this item](https://newsroom.wise.com/en-CAS/277826-wise-expands-in-the-middle-east-launches-multi-currency-account-in-the-uae/)
 
+People in the atlas: [Mohamed Mansour](people-m-r.md#speaker-776)
+
 <a id="item-003"></a>
 ### Global headquarters and venture licence
 
@@ -93,9 +105,10 @@ ADGM headquarters and a Category 3C venture management licence, with a focus on 
 
 Dillon Lawson-Johnston; Criswell Fiordalis · Guggenheim Brothers Media
 
-People in the atlas: [Dillon Lawson-Johnston](people-a-f.md#speaker-293)
 
 [Evidence for this item](https://www.adgm.com/media/announcements/guggenheim-brothers-media-establishes-global-headquarters-in-adgm)
+
+People in the atlas: [Dillon Lawson-Johnston](people-a-f.md#speaker-293) · [Criswell Fiordalis](people-a-f.md#speaker-777)
 
 <a id="item-004"></a>
 ### Digital-asset custody security
@@ -108,6 +121,8 @@ Chris Perkins · Franklin Crypto / Franklin Templeton
 
 [Evidence for this item](https://cms.fintech.tv/crypto-security-and-institutional-demand-ft-chris-perkins/)
 
+People in the atlas: [Chris Perkins](people-a-f.md#speaker-778)
+
 <a id="item-005"></a>
 ### Digital-asset insurance
 
@@ -117,9 +132,10 @@ Orser discussed insurance coverage denominated in BTC and ETH.
 
 Henson Orser · Soter Insure
 
-People in the atlas: [Henson Orser](people-g-l.md#speaker-306)
 
 [Evidence for this item](https://cms.fintech.tv/soter-insures-henson-orser-on-insuring-the-digital-asset-industry/)
+
+People in the atlas: [Henson Orser](people-g-l.md#speaker-306)
 
 <a id="item-006"></a>
 ### The global economy
@@ -132,6 +148,8 @@ Ray Dalio · Bridgewater Associates
 
 [Evidence for this item](https://www.adfw.com/event/2026/full-agenda)
 
+People in the atlas: [Raymond Dalio](people-m-r.md#speaker-013)
+
 <a id="item-007"></a>
 ### The future of global commerce
 
@@ -141,9 +159,10 @@ The official agenda lists a pre-recorded contribution, not an in-person appearan
 
 Jane Fraser · Citi
 
-People in the atlas: [Jane Fraser](people-g-l.md#speaker-011)
 
 [Evidence for this item](https://www.adfw.com/event/2026/full-agenda)
+
+People in the atlas: [Jane Fraser](people-g-l.md#speaker-011)
 
 <a id="item-008"></a>
 ### JPMorgan's outlook
@@ -154,9 +173,10 @@ The official agenda lists a pre-recorded contribution.
 
 Jamie Dimon · JPMorgan Chase
 
-People in the atlas: [Jamie Dimon](people-g-l.md#speaker-617)
 
 [Evidence for this item](https://www.adfw.com/event/2026/full-agenda)
+
+People in the atlas: [Jamie Dimon](people-g-l.md#speaker-617)
 
 <a id="item-009"></a>
 ### AI and Abu Dhabi's economy
@@ -167,9 +187,10 @@ The agenda lists a video segment; no public replay was confirmed.
 
 Larry Fink · BlackRock
 
-People in the atlas: [Larry Fink](people-g-l.md#speaker-520)
 
 [Evidence for this item](https://www.adfw.com/event/2026/full-agenda)
+
+People in the atlas: [Larry Fink](people-g-l.md#speaker-520)
 
 <a id="item-010"></a>
 ### Abu Dhabi as a potential AI hub
@@ -180,9 +201,10 @@ An early-stage venture investor's view of AI opportunities in Abu Dhabi.
 
 Tala Al Jabri · Wyld VC
 
-People in the atlas: [Tala al Jabri](people-s-z.md#speaker-538)
 
 [Evidence for this item](https://cms.fintech.tv/wyld-vcs-tala-al-jabri-on-abu-dhabis-rise-as-an-ai-hub/)
+
+People in the atlas: [Tala al Jabri](people-s-z.md#speaker-538)
 
 <a id="item-011"></a>
 ### Start-up partnerships
@@ -193,9 +215,10 @@ Turning introductions into commercial partnerships with large organisations.
 
 Saeed Amidi · Plug and Play
 
-People in the atlas: [Saeed Amidi](people-s-z.md#speaker-145)
 
 [Evidence for this item](https://cms.fintech.tv/adfw-2026/)
+
+People in the atlas: [Saeed Amidi](people-s-z.md#speaker-145)
 
 <a id="item-012"></a>
 ### Global Family Office Programme
@@ -239,9 +262,10 @@ An investor-needs panel; a first-party YouTube clip is available.
 
 Iskandar Najjar · Equiti
 
-People in the atlas: [Iskandar Najjar](people-g-l.md#speaker-171)
 
 [Evidence for this item](https://www.youtube.com/watch?v=Cd_yURnR8M0)
+
+People in the atlas: [Iskandar Najjar](people-g-l.md#speaker-171)
 
 <a id="item-016"></a>
 ### Global Hedge Fund Leadership Platform
@@ -263,9 +287,10 @@ The replay covers AI, payments, stablecoins, tokenisation and control of financi
 
 Jared Carney; Jonathan Adashek; Matthieu Courtecuisse; Lily Liu; Ghalib Mahmoud; Tareq Muhmood · Lightdale; IBM; Sia; Solana Foundation; Quinn Emanuel; Visa
 
-People in the atlas: [Lily Liu](people-g-l.md#speaker-029)
 
 [Evidence for this item](https://milkeninstitute.org/content-hub/event-panels/ai-digital-assets-and-digital-sovereignty-innovation-financial-impact)
+
+People in the atlas: [Jared Carney](people-g-l.md#speaker-708) · [Jonathan Adashek](people-g-l.md#speaker-693) · [Matthieu Courtecuisse](people-m-r.md#speaker-709) · [Lily Liu](people-g-l.md#speaker-029) · [Ghalib Mahmoud](people-g-l.md#speaker-737) · [Tareq Muhmood](people-s-z.md#speaker-747)
 
 <a id="item-018"></a>
 ### FinTech Abu Dhabi, AI Abu Dhabi and Blockchain Abu Dhabi
@@ -287,9 +312,10 @@ AI-generated content, creative economics and trust. The organiser's current list
 
 Sir Martin Sorrell; Antoine Blondeau · S4 Capital; Alpha Intelligence Capital / Crypto.com
 
-People in the atlas: [Sir Martin Sorrell](people-m-r.md#speaker-041) · [Antoine Blondeau](people-a-f.md#speaker-262)
 
 [Evidence for this item](https://www.adfw.com/event/2026/full-agenda)
+
+People in the atlas: [Sir Martin Sorrell](people-m-r.md#speaker-041) · [Antoine Blondeau](people-a-f.md#speaker-262)
 
 <a id="item-020"></a>
 ### FinTech Abu Dhabi welcome
@@ -300,9 +326,10 @@ Speaker and time are from a secondary index; check the current agenda.
 
 Richard Teng · Binance
 
-People in the atlas: [Richard Teng](people-m-r.md#speaker-164)
 
 [Secondary index](https://b2db.com/conference/abu-dhabi-finance-week-2026)
+
+People in the atlas: [Richard Teng](people-m-r.md#speaker-164)
 
 <a id="item-021"></a>
 ### Learning to Transact
@@ -313,9 +340,10 @@ A listed discussion about digital transactions.
 
 Yat Siu; Sandeep Nailwal · Animoca Brands; Polygon
 
-People in the atlas: [Yat Siu](people-s-z.md#speaker-083)
 
 [Secondary index](https://b2db.com/conference/abu-dhabi-finance-week-2026)
+
+People in the atlas: [Yat Siu](people-s-z.md#speaker-083) · [Sandeep Nailwal](people-s-z.md#speaker-780)
 
 <a id="item-022"></a>
 ### Convergence
@@ -326,9 +354,10 @@ Secondary schedule listing; check the live programme for timing and speakers.
 
 Ben Zhou; Michael Chan · Bybit
 
-People in the atlas: [Ben Zhou](people-a-f.md#speaker-232) · [Michael Chan](people-m-r.md#speaker-303)
 
 [Secondary index](https://b2db.com/conference/abu-dhabi-finance-week-2026)
+
+People in the atlas: [Ben Zhou](people-a-f.md#speaker-232) · [Michael Chan](people-m-r.md#speaker-303)
 
 <a id="item-023"></a>
 ### Institutional digital assets
@@ -339,9 +368,10 @@ Topic and speakers are from a secondary schedule listing.
 
 Brad Garlinghouse; Dan Murphy · Ripple; CNBC
 
-People in the atlas: [Brad Garlinghouse](people-a-f.md#speaker-023) · [Dan Murphy](people-a-f.md#speaker-168)
 
 [Secondary index](https://b2db.com/conference/abu-dhabi-finance-week-2026)
+
+People in the atlas: [Brad Garlinghouse](people-a-f.md#speaker-023) · [Dan Murphy](people-a-f.md#speaker-168)
 
 <a id="item-024"></a>
 ### From Viral Clips to Paying Customers
@@ -354,6 +384,8 @@ Alex Mashrabov · Higgsfield
 
 [Secondary index](https://b2db.com/conference/abu-dhabi-finance-week-2026/from-viral-clips-to-paying-customers)
 
+People in the atlas: [Alex Mashrabov](people-a-f.md#speaker-779)
+
 <a id="item-025"></a>
 ### Digital-asset regulation
 
@@ -363,9 +395,10 @@ Regulatory discussion listed by a secondary schedule index; timing is not indepe
 
 Claude Marx; Emmanuel Givanakis; Michael Piwowar · CSSF; ADGM FSRA; Milken Institute
 
-People in the atlas: [Emmanuel Givanakis](people-a-f.md#speaker-042) · [Michael Piwowar](people-m-r.md#speaker-371) · [Claude Marx](people-a-f.md#speaker-509)
 
 [Secondary index](https://b2db.com/conference/abu-dhabi-finance-week-2026)
+
+People in the atlas: [Claude Marx](people-a-f.md#speaker-509) · [Emmanuel Givanakis](people-a-f.md#speaker-042) · [Michael Piwowar](people-m-r.md#speaker-371)
 
 <a id="item-026"></a>
 ### Abu Dhabi Sustainable Finance Forum
@@ -387,9 +420,10 @@ Capital allocation through the lens of private and institutional investors; time
 
 Michele Joyeux; Anne Walsh · Golub Capital; Guggenheim Partners
 
-People in the atlas: [Anne Walsh](people-a-f.md#speaker-143) · [Michele Joyeux](people-m-r.md#speaker-529)
 
 [Evidence for this item](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/)
+
+People in the atlas: [Michele Joyeux](people-m-r.md#speaker-529) · [Anne Walsh](people-a-f.md#speaker-143)
 
 <a id="item-028"></a>
 ### Women in Finance: investing
@@ -400,9 +434,10 @@ Venture and specialist investment; time from the co-organiser.
 
 Stephanie Nour Prince; Stephanie Sirota · Nuwa Capital; RTW Investments
 
-People in the atlas: [Stephanie Nour Prince](people-s-z.md#speaker-320) · [Stephanie Sirota](people-s-z.md#speaker-322)
 
 [Evidence for this item](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/)
+
+People in the atlas: [Stephanie Nour Prince](people-s-z.md#speaker-320) · [Stephanie Sirota](people-s-z.md#speaker-322)
 
 <a id="item-029"></a>
 ### Money Rewritten
@@ -413,9 +448,10 @@ Tokenisation and digital payments.
 
 Bouchra Darwazah; Lina Hediah; Sunidhi Pasan; Bilal Baloch · Galaxy Digital MENA; CXDA Markets; Finstreet; Shorooq
 
-People in the atlas: [Bouchra Darwazah](people-a-f.md#speaker-255) · [Lina Hediah](people-g-l.md#speaker-522) · [Bilal Baloch](people-a-f.md#speaker-601) · [Sunidhi Pasan](people-s-z.md#speaker-654)
 
 [Evidence for this item](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/)
+
+People in the atlas: [Bouchra Darwazah](people-a-f.md#speaker-255) · [Lina Hediah](people-g-l.md#speaker-522) · [Sunidhi Pasan](people-s-z.md#speaker-654) · [Bilal Baloch](people-a-f.md#speaker-601)
 
 <a id="item-030"></a>
 ### Women in Finance
@@ -426,10 +462,12 @@ Education, skills and access to opportunity.
 
 Sonia Ben Jaafar · Abdulla Al Ghurair Foundation
 
-People in the atlas: [Dr. Sonia Ben Jaafar](people-s-z.md#speaker-537)
 
 [Evidence for this item](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/)
 
 ## Sources
 
 [Source timeline CSV](../data/timeline.en.csv) · [Link index](../data/links.csv)
+
+People in the atlas: [Dr. Sonia Ben Jaafar](people-s-z.md#speaker-537)
+

@@ -71,9 +71,10 @@
 
 Указано в карточке: Richard Teng / Co-CEO / Binance \| Mohammed Sergie / Semafor
 
-Карточки в атласе: [Richard Teng](people-m-r.md#speaker-164) · [Mohammed Sergie](people-m-r.md#speaker-682)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Richard Teng](people-m-r.md#speaker-164) · [Mohammed Sergie](people-m-r.md#speaker-682)
 
 <a id="session-102"></a>
 ### The UAE Fintech Economy: Ready for What’s Next
@@ -84,9 +85,10 @@
 
 Указано в карточке: Paul Kayrouz / Chief Fintech Officer / Central Bank of the UAE
 
-Карточки в атласе: [Paul Kayrouz](people-m-r.md#speaker-459)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Paul Kayrouz](people-m-r.md#speaker-459)
 
 <a id="session-103"></a>
 ### From Idea to Icon: Building a Global Brand
@@ -97,9 +99,10 @@
 
 Указано в карточке: Jo Malone / Founder & Creative Director / Jo Loves \| Tania Bryer OBE / Broadcaster
 
-Карточки в атласе: [Tania Bryer OBE](people-s-z.md#speaker-246) · [Jo Malone](people-g-l.md#speaker-481)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Jo Malone](people-g-l.md#speaker-481) · [Tania Bryer OBE](people-s-z.md#speaker-246)
 
 <a id="session-104"></a>
 ### Crypto, Incorporated: The Institutional Era
@@ -110,9 +113,10 @@
 
 Указано в карточке: Brad Garlinghouse / CEO / Ripple \| Paula Naoufal / Senior Reporter / CNN Business Arabic
 
-Карточки в атласе: [Brad Garlinghouse](people-a-f.md#speaker-023) · [Paula Naoufal](people-m-r.md#speaker-317)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Brad Garlinghouse](people-a-f.md#speaker-023) · [Paula Naoufal](people-m-r.md#speaker-317)
 
 <a id="session-105"></a>
 ### Connected Power: Technology in a Fragmented World
@@ -123,9 +127,10 @@
 
 Указано в карточке: Michael R. Pompeo / Member of the Board of Directors / Veon \| Kaan Terzioglu / Group CEO / VEON \| Nasser Saidi
 
-Карточки в атласе: [Michael R. Pompeo](people-m-r.md#speaker-021) · [Kaan Terzioglu](people-g-l.md#speaker-230) · [Nasser Saidi](people-m-r.md#speaker-640)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Michael R. Pompeo](people-m-r.md#speaker-021) · [Kaan Terzioglu](people-g-l.md#speaker-230) · [Nasser Saidi](people-m-r.md#speaker-640)
 
 <a id="session-106"></a>
 ### The Next Trillion Onchain
@@ -136,9 +141,10 @@
 
 Указано в карточке: Lily Liu / President / Solana Foundation
 
-Карточки в атласе: [Lily Liu](people-g-l.md#speaker-029)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Lily Liu](people-g-l.md#speaker-029)
 
 <a id="session-107"></a>
 ### How to Build An On-Chain Ecosystem in 364 Days
@@ -149,9 +155,10 @@
 
 Указано в карточке: Ajay Bhatia / CEO / Sirius Holdings
 
-Карточки в атласе: [Ajay Bhatia](people-a-f.md#speaker-504)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Ajay Bhatia](people-a-f.md#speaker-504)
 
 <a id="session-108"></a>
 ### Markets Without Bells: When Wall Street Goes 24/7
@@ -162,9 +169,10 @@
 
 Указано в карточке: Nicholas Cary / Co-founder and Vice Chairman / Blockchain.com \| Anna Tutova
 
-Карточки в атласе: [Nicholas Cary](people-m-r.md#speaker-531) · [Anna Tutova](people-a-f.md#speaker-670)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Nicholas Cary](people-m-r.md#speaker-531) · [Anna Tutova](people-a-f.md#speaker-670)
 
 <a id="session-109"></a>
 ### The Power of Many: Evolving an Ecosystem
@@ -175,9 +183,10 @@
 
 Указано в карточке: Joseph Lubin / Co-Founder of Ethereum, CEO of MetaMask and Executive Chairman of Consensys / Consensys and Ethereum \| Martina Fuchs / Business Journalist / Xinhua News Agency
 
-Карточки в атласе: [Martina Fuchs](people-m-r.md#speaker-236) · [Joseph Lubin](people-g-l.md#speaker-475)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Joseph Lubin](people-g-l.md#speaker-475) · [Martina Fuchs](people-m-r.md#speaker-236)
 
 <a id="session-110"></a>
 ### What Even Is a Bank Now?
@@ -188,9 +197,10 @@
 
 Указано в карточке: T.K. Raman / CEO / Finance House \| Ferdinand Dabitz / Co-Founder and CEO / Augustus \| Jamal Al Awadhi / CEO / Al Hilal Bank
 
-Карточки в атласе: [Jamal Al Awadhi](people-g-l.md#speaker-111) · [T.K. Raman](people-s-z.md#speaker-464) · [Ferdinand Dabitz](people-a-f.md#speaker-512)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [T.K. Raman](people-s-z.md#speaker-464) · [Ferdinand Dabitz](people-a-f.md#speaker-512) · [Jamal Al Awadhi](people-g-l.md#speaker-111)
 
 <a id="session-111"></a>
 ### Money Never Sleeps: Treasury in Motion
@@ -201,9 +211,10 @@
 
 Указано в карточке: Lori Schwartz / CFO – Payments / J.P. Morgan \| Henrik Raber / Global Head of Global Banking / Standard Chartered \| Jonathan Chait / Executive Vice President and Chief Operating Officer / Interactive Brokers
 
-Карточки в атласе: [Lori Schwartz](people-g-l.md#speaker-247) · [Jonathan Chait](people-g-l.md#speaker-474) · [Henrik Raber](people-g-l.md#speaker-589)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Lori Schwartz](people-g-l.md#speaker-247) · [Henrik Raber](people-g-l.md#speaker-589) · [Jonathan Chait](people-g-l.md#speaker-474)
 
 <a id="session-112"></a>
 ### Bank 3.0: The Next Chapter of Banking
@@ -214,9 +225,10 @@
 
 Указано в карточке: Dong-wook Kim / Chief Global Business Officer / Hanwha Life
 
-Карточки в атласе: [Dong-wook Kim](people-a-f.md#speaker-110)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Dong-wook Kim](people-a-f.md#speaker-110)
 
 <a id="session-113"></a>
 ### From the Court to Capital
@@ -227,9 +239,10 @@
 
 Указано в карточке: Tristan Thompson / Former Basketball Player / NBA
 
-Карточки в атласе: [Tristan Thompson](people-s-z.md#speaker-075)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Tristan Thompson](people-s-z.md#speaker-075)
 
 <a id="session-114"></a>
 ### Investing in What's Next
@@ -240,9 +253,10 @@
 
 Указано в карточке: Adrian Grenier / Actor, Entrepreneur & Investor \| Kyle Chasse / Founder & Chairman / Master Ventures - WLTH \| Gina Clarke / ADFW
 
-Карточки в атласе: [Adrian Grenier](people-a-f.md#speaker-024) · [Kyle Chasse](people-g-l.md#speaker-325) · [Gina Clarke](people-g-l.md#speaker-676)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Adrian Grenier](people-a-f.md#speaker-024) · [Kyle Chasse](people-g-l.md#speaker-325) · [Gina Clarke](people-g-l.md#speaker-676)
 
 <a id="session-115"></a>
 ### The New Geography of Money
@@ -253,9 +267,10 @@
 
 Указано в карточке: Marco Dal Lago / CEO / Tether \| Aaron Lu / Co-Founder / PingPong \| Amir Nagammy / CEO / Wizz Financial
 
-Карточки в атласе: [Aaron Lu](people-a-f.md#speaker-248) · [Amir Nagammy](people-a-f.md#speaker-261) · [Marco Dal Lago](people-m-r.md#speaker-587)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Marco Dal Lago](people-m-r.md#speaker-587) · [Aaron Lu](people-a-f.md#speaker-248) · [Amir Nagammy](people-a-f.md#speaker-261)
 
 <a id="session-116"></a>
 ### Building Beyond Boundaries
@@ -266,9 +281,10 @@
 
 Указано в карточке: Adeeb Ahamed / MD / LuLu Financial Holdings \| Leiming Chen / SVP & Chief Sustainability Officer / Ant International \| Murat Cagri Suzer / CEO / Network International
 
-Карточки в атласе: [Murat Cagri Suzer](people-m-r.md#speaker-128) · [Leiming Chen](people-g-l.md#speaker-147) · [Adeeb Ahamed](people-a-f.md#speaker-426)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Adeeb Ahamed](people-a-f.md#speaker-426) · [Leiming Chen](people-g-l.md#speaker-147) · [Murat Cagri Suzer](people-m-r.md#speaker-128)
 
 <a id="session-117"></a>
 ### The Great Financial Rebundling
@@ -279,9 +295,10 @@
 
 Указано в карточке: Clarisse Hagège / Co-Founder & CEO / Dfns \| Mark Chahwan / Co-Founder & Group CEO / Sarwa \| Edwin Cheung / Executive Director / Gate
 
-Карточки в атласе: [Mark Chahwan](people-m-r.md#speaker-252) · [Edwin Cheung](people-a-f.md#speaker-361) · [Clarisse Hagège](people-a-f.md#speaker-508)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Clarisse Hagège](people-a-f.md#speaker-508) · [Mark Chahwan](people-m-r.md#speaker-252) · [Edwin Cheung](people-a-f.md#speaker-361)
 
 <a id="session-118"></a>
 ### MENA Fintech Awards Ceremony
@@ -292,9 +309,10 @@
 
 Указано в карточке: Nameer Khan / Chairman / MENA Fintech Association
 
-Карточки в атласе: [Nameer Khan](people-m-r.md#speaker-282)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Nameer Khan](people-m-r.md#speaker-282)
 
 <a id="session-119"></a>
 ### Welcome to RESOLVE 2026
@@ -316,9 +334,10 @@
 
 Указано в карточке: Linda Fitz-Alan / Registrar & Chief Executive / ADGM Courts
 
-Карточки в атласе: [Linda Fitz-Alan](people-g-l.md#speaker-064)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Linda Fitz-Alan](people-g-l.md#speaker-064)
 
 <a id="session-121"></a>
 ### Justice Accelerated: Leading What Comes Next
@@ -329,9 +348,10 @@
 
 Указано в карточке: H.E. Abdullah bin Sultan bin Al Nuaimi / Minister of Justice / Govt. of U.A.E.
 
-Карточки в атласе: [H.E. Abdullah bin Sultan bin Al Nuaimi](people-a-f.md#speaker-004)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [H.E. Abdullah bin Sultan bin Al Nuaimi](people-a-f.md#speaker-004)
 
 <a id="session-122"></a>
 ### Who Owns the Gold Bar
@@ -342,9 +362,10 @@
 
 Указано в карточке: David Tait / CEO / World Gold Council
 
-Карточки в атласе: [David Tait](people-a-f.md#speaker-242)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [David Tait](people-a-f.md#speaker-242)
 
 <a id="session-123"></a>
 ### Tokenisation on Trial
@@ -355,9 +376,10 @@
 
 Указано в карточке: Max Davis / Legal Director / Al Tamimi & Co \| Rene Michau / Global Head, Digital Asset Advisory / Standard Chartered \| Victoria Ferres / Partner / Morgan Lewis
 
-Карточки в атласе: [Max Davis](people-m-r.md#speaker-409) · [Rene Michau](people-m-r.md#speaker-461) · [Victoria Ferres](people-s-z.md#speaker-467)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Max Davis](people-m-r.md#speaker-409) · [Rene Michau](people-m-r.md#speaker-461) · [Victoria Ferres](people-s-z.md#speaker-467)
 
 <a id="session-124"></a>
 ### Coffee & Networking
@@ -379,9 +401,10 @@
 
 Указано в карточке: Metodi Dimitrov / Co-Founder / RB Labs
 
-Карточки в атласе: [Metodi Dimitrov](people-m-r.md#speaker-347)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Metodi Dimitrov](people-m-r.md#speaker-347)
 
 <a id="session-126"></a>
 ### The Robotics Reckoning
@@ -392,9 +415,10 @@
 
 Указано в карточке: Daniil Shuleyko / CEO / Yango \| Paul Brumpton / Partner / White & Case LLP \| Metodi Dimitrov / Co-Founder / RB Labs
 
-Карточки в атласе: [Daniil Shuleyko](people-a-f.md#speaker-080) · [Metodi Dimitrov](people-m-r.md#speaker-347) · [Paul Brumpton](people-m-r.md#speaker-374)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Daniil Shuleyko](people-a-f.md#speaker-080) · [Paul Brumpton](people-m-r.md#speaker-374) · [Metodi Dimitrov](people-m-r.md#speaker-347)
 
 <a id="session-127"></a>
 ### Lunch & Networking
@@ -416,9 +440,10 @@
 
 Указано в карточке: Prof. Peter Zemsky / Professor of Strategy and Innovation / INSEAD
 
-Карточки в атласе: [Prof. Peter Zemsky](people-m-r.md#speaker-241)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Prof. Peter Zemsky](people-m-r.md#speaker-241)
 
 <a id="session-129"></a>
 ### The Future of Trust
@@ -429,9 +454,10 @@
 
 Указано в карточке: Dr. Horst Simon / Director / ADIA Lab \| Renato Leite Monteiro / Etisalat \| Sara Molina Pérez-Tomé / Partner / Pérez-Llorca
 
-Карточки в атласе: [Dr. Horst Simon](people-g-l.md#speaker-212) · [Sara Molina Pérez-Tomé](people-s-z.md#speaker-462) · [Renato Leite Monteiro](people-m-r.md#speaker-646)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Dr. Horst Simon](people-g-l.md#speaker-212) · [Renato Leite Monteiro](people-m-r.md#speaker-646) · [Sara Molina Pérez-Tomé](people-s-z.md#speaker-462)
 
 <a id="session-130"></a>
 ### Hub71: Opening
@@ -442,9 +468,10 @@
 
 Указано в карточке: Rania Saadi / Morning Majlis
 
-Карточки в атласе: [Rania Saadi](people-m-r.md#speaker-572)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Rania Saadi](people-m-r.md#speaker-572)
 
 <a id="session-131"></a>
 ### Scaling the Next Era of Tokenized Markets
@@ -455,9 +482,10 @@
 
 Указано в карточке: Tony Ashraf / Blackrock \| Richard Teng / Co-CEO / Binance \| Karl Mohan / Binance
 
-Карточки в атласе: [Richard Teng](people-m-r.md#speaker-164) · [Karl Mohan](people-g-l.md#speaker-623) · [Tony Ashraf](people-s-z.md#speaker-656)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Tony Ashraf](people-s-z.md#speaker-656) · [Richard Teng](people-m-r.md#speaker-164) · [Karl Mohan](people-g-l.md#speaker-623)
 
 <a id="session-132"></a>
 ### The Business of Tokenisation
@@ -468,9 +496,10 @@
 
 Указано в карточке: Marius Smith / Ethereum Institutional \| Brian Oliver / VP / RippleX Partnerships \| Jake Moilanen / Founder & CTO / Ironlight
 
-Карточки в атласе: [Jake Moilanen](people-g-l.md#speaker-313) · [Brian Oliver](people-a-f.md#speaker-436) · [Marius Smith](people-m-r.md#speaker-633)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Marius Smith](people-m-r.md#speaker-633) · [Brian Oliver](people-a-f.md#speaker-436) · [Jake Moilanen](people-g-l.md#speaker-313)
 
 <a id="session-133"></a>
 ### The Entrepreneurial Instinct: A Conversation with Jo Malone CBE
@@ -481,9 +510,10 @@
 
 Указано в карточке: Jo Malone / Founder & Creative Director / Jo Loves \| Tamara Pupic / Editor-in-Chief / Entrepreneur Middle East
 
-Карточки в атласе: [Tamara Pupic](people-s-z.md#speaker-383) · [Jo Malone](people-g-l.md#speaker-481)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Jo Malone](people-g-l.md#speaker-481) · [Tamara Pupic](people-s-z.md#speaker-383)
 
 <a id="session-134"></a>
 ### Culture, Commerce and the New Luxury Economy
@@ -494,9 +524,10 @@
 
 Указано в карточке: Snow Feinan Li / Chair & Principal / SABA Investments \| Dr. Marsha Lipton / Co-Founder & CEO / Numeraire Future Trends \| Adam Sadiq / Founder & CEO / New World Group
 
-Карточки в атласе: [Snow Feinan Li](people-s-z.md#speaker-235) · [Adam Sadiq](people-a-f.md#speaker-259) · [Dr. Marsha Lipton](people-m-r.md#speaker-382)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Snow Feinan Li](people-s-z.md#speaker-235) · [Dr. Marsha Lipton](people-m-r.md#speaker-382) · [Adam Sadiq](people-a-f.md#speaker-259)
 
 <a id="session-135"></a>
 ### Sovereign Capital, Sovereign Technology: Building Strategic Industries for the Next Decade
@@ -507,9 +538,10 @@
 
 Указано в карточке: Dr. Svyatoslav Senyuta / Chief Business Officer / ADI Foundation \| Reda Nidhakou / CEO / VentureOne \| Karim Sabbagh / MD / Space42
 
-Карточки в атласе: [Reda Nidhakou](people-m-r.md#speaker-150) · [Dr. Svyatoslav Senyuta](people-s-z.md#speaker-302) · [Karim Sabbagh](people-g-l.md#speaker-393)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Dr. Svyatoslav Senyuta](people-s-z.md#speaker-302) · [Reda Nidhakou](people-m-r.md#speaker-150) · [Karim Sabbagh](people-g-l.md#speaker-393)
 
 <a id="session-136"></a>
 ### What Business Can Learn from Culture
@@ -520,9 +552,10 @@
 
 Указано в карточке: Adrian Grenier / Actor, Entrepreneur & Investor \| Tristan Thompson / Former Basketball Player / NBA \| Nicole Valentine / Senior Director / Milken Institute
 
-Карточки в атласе: [Adrian Grenier](people-a-f.md#speaker-024) · [Tristan Thompson](people-s-z.md#speaker-075) · [Nicole Valentine](people-m-r.md#speaker-292)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Adrian Grenier](people-a-f.md#speaker-024) · [Tristan Thompson](people-s-z.md#speaker-075) · [Nicole Valentine](people-m-r.md#speaker-292)
 
 <a id="session-137"></a>
 ### What Are the Business Opportunities in Digital Assets?
@@ -533,9 +566,10 @@
 
 Указано в карточке: Robbie Nakarmi / Further Ventures \| Mo Ali Yusuf / Fuze \| Simon Kim / CEO & Managing Partner / Hashed
 
-Карточки в атласе: [Simon Kim](people-s-z.md#speaker-209) · [Mo Ali Yusuf](people-m-r.md#speaker-584) · [Robbie Nakarmi](people-m-r.md#speaker-647)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Robbie Nakarmi](people-m-r.md#speaker-647) · [Mo Ali Yusuf](people-m-r.md#speaker-584) · [Simon Kim](people-s-z.md#speaker-209)
 
 <a id="session-138"></a>
 ### Hub71 Fundraising Roadshow
@@ -557,9 +591,10 @@
 
 Указано в карточке: Sheikh Dr. Majid Al Qassimi / Founding Partner / Soma Mater \| Sonia Weymuller / Co-Founder & General Partner / VentureSouq \| Robert Salomon / Dean, Stern School of Business / NYU Abu Dhabi
 
-Карточки в атласе: [Sheikh Dr. Majid Al Qassimi](people-s-z.md#speaker-163) · [Robert Salomon](people-m-r.md#speaker-240) · [Sonia Weymuller](people-s-z.md#speaker-463)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Sheikh Dr. Majid Al Qassimi](people-s-z.md#speaker-163) · [Sonia Weymuller](people-s-z.md#speaker-463) · [Robert Salomon](people-m-r.md#speaker-240)
 
 <a id="session-140"></a>
 ### TradFi vs DeFi
@@ -570,9 +605,10 @@
 
 Указано в карточке: Tony Ashraf / Blackrock \| Robby Yung / CEO of Investments / Animoca Brands \| Rahul Kumar / Head of Digital Assets / Capital.com
 
-Карточки в атласе: [Robby Yung](people-m-r.md#speaker-344) · [Rahul Kumar](people-m-r.md#speaker-496) · [Tony Ashraf](people-s-z.md#speaker-656)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Tony Ashraf](people-s-z.md#speaker-656) · [Robby Yung](people-m-r.md#speaker-344) · [Rahul Kumar](people-m-r.md#speaker-496)
 
 <a id="session-141"></a>
 ### From Lab to Market: Scaling Life Sciences
@@ -583,9 +619,10 @@
 
 Указано в карточке: Dr Shaikha Al Mazrouei / Emirates Drug Establishment \| Khatija Ali / BioSapien \| Michael Lints / Founding Partner MENA / Golden Gate Ventures
 
-Карточки в атласе: [Michael Lints](people-m-r.md#speaker-370) · [Khatija Ali](people-g-l.md#speaker-627) · [Dr Shaikha Al Mazrouei](people-s-z.md#speaker-651)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Dr Shaikha Al Mazrouei](people-s-z.md#speaker-651) · [Khatija Ali](people-g-l.md#speaker-627) · [Michael Lints](people-m-r.md#speaker-370)
 
 <a id="session-142"></a>
 ### Building Innovation Ecosystems: Public Private Partnerships
@@ -596,9 +633,10 @@
 
 Указано в карточке: Noor Sweid / Founder & Managing Partner / Global Ventures \| Bilal Baloch / Shorooq \| Annelie Ajami / Founder & General Partner / Anamcara
 
-Карточки в атласе: [Noor Sweid](people-m-r.md#speaker-199) · [Annelie Ajami](people-a-f.md#speaker-326) · [Bilal Baloch](people-a-f.md#speaker-601)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Noor Sweid](people-m-r.md#speaker-199) · [Bilal Baloch](people-a-f.md#speaker-601) · [Annelie Ajami](people-a-f.md#speaker-326)
 
 <a id="session-143"></a>
 ### How to Use AI to Hyperscale Your Business
@@ -609,9 +647,10 @@
 
 Указано в карточке: Chris Arsenault / CEO / Innovia Capital \| Hamza Derbas / Maven Robotics \| Naveen Zutshi / CIO / Databricks
 
-Карточки в атласе: [Naveen Zutshi](people-m-r.md#speaker-114) · [Chris Arsenault](people-a-f.md#speaker-440) · [Hamza Derbas](people-g-l.md#speaker-614)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Chris Arsenault](people-a-f.md#speaker-440) · [Hamza Derbas](people-g-l.md#speaker-614) · [Naveen Zutshi](people-m-r.md#speaker-114)
 
 <a id="session-144"></a>
 ### Stablecoins and the Business of Moving Money
@@ -622,9 +661,10 @@
 
 Указано в карточке: Omar Abbas / Founder / BurjX \| Miriam Kiwan / CEO, MEA & APAC / Confirmo \| Paul Faecks / Plasma
 
-Карточки в атласе: [Omar Abbas](people-m-r.md#speaker-338) · [Miriam Kiwan](people-m-r.md#speaker-457) · [Paul Faecks](people-m-r.md#speaker-642)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Omar Abbas](people-m-r.md#speaker-338) · [Miriam Kiwan](people-m-r.md#speaker-457) · [Paul Faecks](people-m-r.md#speaker-642)
 
 <a id="session-145"></a>
 ### Cybersecurity and Privacy in the Tokenized and AI Era
@@ -635,9 +675,10 @@
 
 Указано в карточке: John Andrews / CFO / Ledger \| Paula Naoufal / Senior Reporter / CNN Business Arabic
 
-Карточки в атласе: [Paula Naoufal](people-m-r.md#speaker-317) · [John Andrews](people-g-l.md#speaker-363)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [John Andrews](people-g-l.md#speaker-363) · [Paula Naoufal](people-m-r.md#speaker-317)
 
 <a id="session-146"></a>
 ### Welcome to Trust Inc.
@@ -648,9 +689,10 @@
 
 Указано в карточке: Pascal Podvin / Co-Founder & Chief Revenue Officer / nSureAI \| Esteban Gómez Nadal / Group CEO / e7 Group \| Evin McMullen / Co-founder & CEO / AmanTrue
 
-Карточки в атласе: [Pascal Podvin](people-m-r.md#speaker-341) · [Evin McMullen](people-a-f.md#speaker-445) · [Esteban Gómez Nadal](people-a-f.md#speaker-471)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Pascal Podvin](people-m-r.md#speaker-341) · [Esteban Gómez Nadal](people-a-f.md#speaker-471) · [Evin McMullen](people-a-f.md#speaker-445)
 
 <a id="session-147"></a>
 ### The New Financial Giants. How Digital Operators Are Reshaping Finance
@@ -661,9 +703,10 @@
 
 Указано в карточке: Roberto Mancone / CEO / du Pay \| Ahmet Kayhan / Chief Payments & Digital Assets Officer / VEON \| Vibhor Mundhada / CEO / NEOPAY
 
-Карточки в атласе: [Vibhor Mundhada](people-s-z.md#speaker-356) · [Ahmet Kayhan](people-a-f.md#speaker-390) · [Roberto Mancone](people-m-r.md#speaker-423)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Roberto Mancone](people-m-r.md#speaker-423) · [Ahmet Kayhan](people-a-f.md#speaker-390) · [Vibhor Mundhada](people-s-z.md#speaker-356)
 
 <a id="session-148"></a>
 ### AI at Work: From Manual Process to Measurable Return
@@ -674,9 +717,10 @@
 
 Указано в карточке: Bhavin Shah / Founder & CEO / Sherlocq \| Gaurav Modgill / Sokin \| Colin Gagich / Co-Founder / Inference Labs
 
-Карточки в атласе: [Colin Gagich](people-a-f.md#speaker-281) · [Bhavin Shah](people-a-f.md#speaker-434) · [Gaurav Modgill](people-g-l.md#speaker-613)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Bhavin Shah](people-a-f.md#speaker-434) · [Gaurav Modgill](people-g-l.md#speaker-613) · [Colin Gagich](people-a-f.md#speaker-281)
 
 <a id="session-149"></a>
 ### The Opportunities in Powering the AI Economy
@@ -687,9 +731,10 @@
 
 Указано в карточке: Bilal Abu-Ghazaleh / Founder & CEO / 1001 AI \| Charles-Edouard Bouée / Co-Founder / AIQ \| Brooks Entwistle / Head of International / iCapital
 
-Карточки в атласе: [Charles-Edouard Bouée](people-a-f.md#speaker-275) · [Bilal Abu-Ghazaleh](people-a-f.md#speaker-435) · [Brooks Entwistle](people-a-f.md#speaker-453)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Bilal Abu-Ghazaleh](people-a-f.md#speaker-435) · [Charles-Edouard Bouée](people-a-f.md#speaker-275) · [Brooks Entwistle](people-a-f.md#speaker-453)
 
 <a id="session-150"></a>
 ### From Infrastructure to Application: Where Blockchain Is Delivering Value
@@ -700,6 +745,8 @@
 
 Указано в карточке: Yuji Kumagai / Head of Soneium Protocol / Startale \| Eugene Mak / CEO & Founder / HODLife \| Charles Lu / Co-founder & COO / Espresso Systems
 
-Карточки в атласе: [Charles Lu](people-a-f.md#speaker-439) · [Eugene Mak](people-a-f.md#speaker-444) · [Yuji Kumagai](people-s-z.md#speaker-469)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Yuji Kumagai](people-s-z.md#speaker-469) · [Eugene Mak](people-a-f.md#speaker-444) · [Charles Lu](people-a-f.md#speaker-439)
+

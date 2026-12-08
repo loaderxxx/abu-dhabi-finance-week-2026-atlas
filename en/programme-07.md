@@ -82,9 +82,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: H.E. Ahmed Jasim Al Zaabi / Chairman / ADGM & ADDED
 
-People in the atlas: [H.E. Ahmed Jasim Al Zaabi](people-a-f.md#speaker-001)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [H.E. Ahmed Jasim Al Zaabi](people-a-f.md#speaker-001)
 
 <a id="session-003"></a>
 ### Inside the Abu Dhabi Securities Exchange
@@ -95,9 +96,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Matthias Büchler / Chief Strategy and Transformation Officer / Abu Dhabi Securities Exchange (ADX)
 
-People in the atlas: [Matthias Büchler](people-m-r.md#speaker-367)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Matthias Büchler](people-m-r.md#speaker-367)
 
 <a id="session-004"></a>
 ### The Rise of an Abu Dhabi Industrial Giant
@@ -108,9 +110,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Roger Kearns / CEO of Borouge International AG / Borouge International
 
-People in the atlas: [Roger Kearns](people-m-r.md#speaker-497)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Roger Kearns](people-m-r.md#speaker-497)
 
 <a id="session-005"></a>
 ### The UAE Economy in 2027: Navigating Global and Regional Trends
@@ -121,9 +124,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Jihad Azour / Director of the Middle East and Central Asia Department / International Monetary Fund
 
-People in the atlas: [Jihad Azour](people-g-l.md#speaker-166)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Jihad Azour](people-g-l.md#speaker-166)
 
 <a id="session-006"></a>
 ### Remarks from Abu Dhabi's Department of Economic Development
@@ -134,9 +138,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: H.E. Hamad Al Mazrouei / Undersecretary / ADDED
 
-People in the atlas: [H.E. Hamad Al Mazrouei](people-g-l.md#speaker-494)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [H.E. Hamad Al Mazrouei](people-g-l.md#speaker-494)
 
 <a id="session-007"></a>
 ### Why We Are Backing the Falcon Economy
@@ -147,9 +152,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Ronald O’Hanley / Chairman & CEO / State Street \| Dhaen Al Hameli / Executive Director / ADIA
 
-People in the atlas: [Ronald O’Hanley](people-m-r.md#speaker-017) · [Dhaen Al Hameli](people-a-f.md#speaker-088)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Ronald O’Hanley](people-m-r.md#speaker-017) · [Dhaen Al Hameli](people-a-f.md#speaker-088)
 
 <a id="session-008"></a>
 ### Sectors Redefining Abu Dhabi's Growth Story
@@ -160,9 +166,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Bill O'Regan / GCEO / Modon Holding \| Yusuff Ali M.A. / Chairman / Lulu Group International \| Mohamed Abdelbary / Group CEO / Abu Dhabi Islamic Bank
 
-People in the atlas: [Mohamed Abdelbary](people-m-r.md#speaker-122) · [Yusuff Ali M.A.](people-s-z.md#speaker-174) · [Bill O'Regan](people-a-f.md#speaker-486)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Bill O'Regan](people-a-f.md#speaker-486) · [Yusuff Ali M.A.](people-s-z.md#speaker-174) · [Mohamed Abdelbary](people-m-r.md#speaker-122)
 
 <a id="session-009"></a>
 ### Banking on Growth
@@ -173,9 +180,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Abdulla Al Shamsi / Group CBO / ADCB
 
-People in the atlas: [Abdulla Al Shamsi](people-a-f.md#speaker-223)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Abdulla Al Shamsi](people-a-f.md#speaker-223)
 
 <a id="session-010"></a>
 ### Building Trust in Global Capital: Partnerships for Financial Integrity
@@ -186,9 +194,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: H.E. Hamid Alzaabi
 
-People in the atlas: [H.E. Hamid Alzaabi](people-g-l.md#speaker-544)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [H.E. Hamid Alzaabi](people-g-l.md#speaker-544)
 
 <a id="session-011"></a>
 ### Building Capitals of Cultural Capital
@@ -199,9 +208,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Gerry Cardinale / Founder & CIO / Redbird Capital Partners \| H.E. Mohamed Khalifa Al Mubarak / DCT \| Stefano Domenicali / CEO / Formula One
 
-People in the atlas: [Gerry Cardinale](people-g-l.md#speaker-446) · [Stefano Domenicali](people-s-z.md#speaker-479) · [H.E. Mohamed Khalifa Al Mubarak](people-m-r.md#speaker-638)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Gerry Cardinale](people-g-l.md#speaker-446) · [H.E. Mohamed Khalifa Al Mubarak](people-m-r.md#speaker-638) · [Stefano Domenicali](people-s-z.md#speaker-479)
 
 <a id="session-012"></a>
 ### The Capital Community, Powered by Partnerships
@@ -212,9 +222,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: H.E. Mohammed Alsuwaidi / Minister of Investment / Govt. of U.A.E. \| Hadley Gamble / Chief International Anchor / IMI
 
-People in the atlas: [H.E. Mohammed Alsuwaidi](people-m-r.md#speaker-002) · [Hadley Gamble](people-g-l.md#speaker-190)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [H.E. Mohammed Alsuwaidi](people-m-r.md#speaker-002) · [Hadley Gamble](people-g-l.md#speaker-190)
 
 <a id="session-013"></a>
 ### The Falcon Economy: The Policy Perspective
@@ -225,9 +236,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: H.E. Shamis Ali Al Dhaheri / Chairman of Department of Community Development, Second Vice Chairman of Abu Dhabi Chamber \| H.E. Mansoor Ibrahim Al Mansoori / Chairman / Department of Health, Abu Dhabi \| H.E. Mohamed Ali Al Shorafa / ‫‪Chairman‬‬ / ‫‪Department‬‬ ‫‪of‬‬ ‫‪Municipalities‬‬ ‫‪and‬‬ ‫‪Transport‬‬
 
-People in the atlas: [H.E. Mohamed Ali Al Shorafa](people-m-r.md#speaker-007) · [H.E. Mansoor Ibrahim Al Mansoori](people-m-r.md#speaker-008) · [H.E. Shamis Ali Al Dhaheri](people-s-z.md#speaker-009)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [H.E. Shamis Ali Al Dhaheri](people-s-z.md#speaker-009) · [H.E. Mansoor Ibrahim Al Mansoori](people-m-r.md#speaker-008) · [H.E. Mohamed Ali Al Shorafa](people-m-r.md#speaker-007)
 
 <a id="session-014"></a>
 ### The New Architecture of Trade
@@ -238,9 +250,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: H.E. Dr. Thani Al Zeyoudi / Minister for Foreign Trade / Govt. of U.A.E.
 
-People in the atlas: [H.E. Dr. Thani Al Zeyoudi](people-s-z.md#speaker-005)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [H.E. Dr. Thani Al Zeyoudi](people-s-z.md#speaker-005)
 
 <a id="session-015"></a>
 ### Welcome to the 2026 Global Markets Summit
@@ -251,9 +264,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: H.E. Rashed Abdulkarim Al Blooshi / CEO / ADGM Registration Authority
 
-People in the atlas: [H.E. Rashed Abdulkarim Al Blooshi](people-m-r.md#speaker-031)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [H.E. Rashed Abdulkarim Al Blooshi](people-m-r.md#speaker-031)
 
 <a id="session-016"></a>
 ### Global Markets: Re-Engineered
@@ -264,9 +278,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Michael Roberts / CEO, Corporate & Institutional Banking / HSBC
 
-People in the atlas: [Michael Roberts](people-m-r.md#speaker-047)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Michael Roberts](people-m-r.md#speaker-047)
 
 <a id="session-017"></a>
 ### Announcement of the 2026 Cities of Finance Benchmark, with Stern at NYUAD
@@ -277,9 +292,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Anisa Shyti / Principal Investigator / Cities of Finance Benchmark \| Robert Salomon / Dean, Stern School of Business / NYU Abu Dhabi
 
-People in the atlas: [Robert Salomon](people-m-r.md#speaker-240) · [Anisa Shyti](people-a-f.md#speaker-659)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Anisa Shyti](people-a-f.md#speaker-659) · [Robert Salomon](people-m-r.md#speaker-240)
 
 <a id="session-018"></a>
 ### Ray Dalio: In Interview
@@ -290,9 +306,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Raymond Dalio / Founder and Mentor / Bridgewater Associates \| Manus Cranny / the National
 
-People in the atlas: [Raymond Dalio](people-m-r.md#speaker-013) · [Manus Cranny](people-m-r.md#speaker-680)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Raymond Dalio](people-m-r.md#speaker-013) · [Manus Cranny](people-m-r.md#speaker-680)
 
 <a id="session-019"></a>
 ### Uncovering The Next Growth Map
@@ -303,9 +320,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: H.E. Mariam AlMheiri / TwoPointZero \| Michael Roberts / CEO, Corporate & Institutional Banking / HSBC \| Steven T. Mnuchin / 77th US Secretary of Treasury & Founder / Liberty Strategic Capital
 
-People in the atlas: [Steven T. Mnuchin](people-s-z.md#speaker-033) · [Michael Roberts](people-m-r.md#speaker-047) · [H.E. Mariam AlMheiri](people-m-r.md#speaker-662)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [H.E. Mariam AlMheiri](people-m-r.md#speaker-662) · [Michael Roberts](people-m-r.md#speaker-047) · [Steven T. Mnuchin](people-s-z.md#speaker-033)
 
 <a id="session-020"></a>
 ### (UN Water Conference 2026) Water: Where Global Capital Markets Moves Next
@@ -316,9 +334,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: H.E. Abdulla Balala / Assistant Minister of Foreign Affairs for Energy & Sustainability / Ministry of Foreign Affairs
 
-People in the atlas: [H.E. Abdulla Balala](people-a-f.md#speaker-591)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [H.E. Abdulla Balala](people-a-f.md#speaker-591)
 
 <a id="session-021"></a>
 ### (UN Water Conference 2026) Water: Where Global Capital Markets Moves Next
@@ -329,9 +348,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Gary White / Co-Founder / Water.org \| Prakash Govindan / Co-Founder and CEO / Gradiant \| Rami Ghandour / CEO / Metito Utilities
 
-People in the atlas: [Rami Ghandour](people-m-r.md#speaker-109) · [Gary White](people-g-l.md#speaker-197) · [Prakash Govindan](people-m-r.md#speaker-449)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Gary White](people-g-l.md#speaker-197) · [Prakash Govindan](people-m-r.md#speaker-449) · [Rami Ghandour](people-m-r.md#speaker-109)
 
 <a id="session-022"></a>
 ### ADFW 2026 Boardroom: The State of the Global Economy
@@ -342,9 +362,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Tan Su Shan / CEO & Director / DBS Group \| Ronald O’Hanley / Chairman & CEO / State Street \| Martin Gilbert / Chairman / Revolut
 
-People in the atlas: [Martin Gilbert](people-m-r.md#speaker-015) · [Ronald O’Hanley](people-m-r.md#speaker-017) · [Tan Su Shan](people-s-z.md#speaker-018)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Tan Su Shan](people-s-z.md#speaker-018) · [Ronald O’Hanley](people-m-r.md#speaker-017) · [Martin Gilbert](people-m-r.md#speaker-015)
 
 <a id="session-023"></a>
 ### The World Today, and Tomorrow: In Conversation with Citi's Dame Jane Fraser
@@ -355,9 +376,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Jane Fraser / Chair & CEO / Citigroup \| Chris Hughes / ADFW
 
-People in the atlas: [Jane Fraser](people-g-l.md#speaker-011) · [Chris Hughes](people-a-f.md#speaker-673)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Jane Fraser](people-g-l.md#speaker-011) · [Chris Hughes](people-a-f.md#speaker-673)
 
 <a id="session-024"></a>
 ### Responding to an Era of Growing Complexity
@@ -368,9 +390,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Mohamed Kande / Global Chairman / PwC \| Michael O’Grady / Chairman, President & CEO / Northern Trust \| Hani Kablawi / Executive Vice Chair / BNY
 
-People in the atlas: [Michael O’Grady](people-m-r.md#speaker-016) · [Hani Kablawi](people-g-l.md#speaker-063) · [Mohamed Kande](people-m-r.md#speaker-066)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Mohamed Kande](people-m-r.md#speaker-066) · [Michael O’Grady](people-m-r.md#speaker-016) · [Hani Kablawi](people-g-l.md#speaker-063)
 
 <a id="session-025"></a>
 ### How Will AI Affect the Global Economy in the Next Three Years?
@@ -381,9 +404,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Robert Smith / Founder / Chairman & CEO of Vista Equity Partners \| Sriram Krishnan / Former Advisor on Artificial Intelligence / The White House \| Abeer Abu Omar / Anchor / Bloomberg TV
 
-People in the atlas: [Robert Smith](people-m-r.md#speaker-025) · [Sriram Krishnan](people-s-z.md#speaker-059) · [Abeer Abu Omar](people-a-f.md#speaker-167)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Robert Smith](people-m-r.md#speaker-025) · [Sriram Krishnan](people-s-z.md#speaker-059) · [Abeer Abu Omar](people-a-f.md#speaker-167)
 
 <a id="session-026"></a>
 ### 2027: Which Assumptions Break First?
@@ -394,9 +418,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Mohamed A. El-Erian / Economist & Chair / Gramercy Funds Management \| Becky Anderson / Anchor / CNN
 
-People in the atlas: [Mohamed A. El-Erian](people-m-r.md#speaker-030) · [Becky Anderson](people-a-f.md#speaker-100)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Mohamed A. El-Erian](people-m-r.md#speaker-030) · [Becky Anderson](people-a-f.md#speaker-100)
 
 <a id="session-027"></a>
 ### The Perspective of J.P. Morgan's Jamie Dimon
@@ -407,9 +432,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Jamie Dimon / Chairman & CEO / J.P. Morgan Chase
 
-People in the atlas: [Jamie Dimon](people-g-l.md#speaker-617)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Jamie Dimon](people-g-l.md#speaker-617)
 
 <a id="session-028"></a>
 ### Strategies to Tackle the Worlds Biggest Geo-Economic Risks
@@ -420,9 +446,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Admiral James Stavridis (USN, Ret) / Vice Chairman / Carlyle \| Karen Ward / EMEA Chief Market Strategist / J.P. Morgan \| Clare Woodman / CEO / Morgan Stanley & Co. International
 
-People in the atlas: [Clare Woodman](people-a-f.md#speaker-055) · [Karen Ward](people-g-l.md#speaker-219) · [Admiral James Stavridis (USN, Ret)](people-a-f.md#speaker-234)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Admiral James Stavridis (USN, Ret)](people-a-f.md#speaker-234) · [Karen Ward](people-g-l.md#speaker-219) · [Clare Woodman](people-a-f.md#speaker-055)
 
 <a id="session-029"></a>
 ### Larry Fink on AI & the Falcon Economy
@@ -433,9 +460,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Larry Fink / Chairman & CEO / Blackrock \| Chris Hughes / ADFW
 
-People in the atlas: [Larry Fink](people-g-l.md#speaker-520) · [Chris Hughes](people-a-f.md#speaker-673)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Larry Fink](people-g-l.md#speaker-520) · [Chris Hughes](people-a-f.md#speaker-673)
 
 <a id="session-030"></a>
 ### The World Economy's Next Big Tests
@@ -446,9 +474,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Anne Neuberger / General Partner & Head of Global Affairs / A16Z \| H.E. Burak Daglioglu / President, Investment & Finance Office, Presidency of Turkey, Board Member / Türkiye Wealth Fund \| Maninder Sidhu / Minister of International Trade / Govt. of Canada
 
-People in the atlas: [Anne Neuberger](people-a-f.md#speaker-035) · [H.E. Burak Daglioglu](people-a-f.md#speaker-073) · [Maninder Sidhu](people-m-r.md#speaker-540)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Anne Neuberger](people-a-f.md#speaker-035) · [H.E. Burak Daglioglu](people-a-f.md#speaker-073) · [Maninder Sidhu](people-m-r.md#speaker-540)
 
 <a id="session-031"></a>
 ### What Will the Global Economy Look Like in 2050?
@@ -459,9 +488,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Joseph Lubin / Co-Founder of Ethereum, CEO of MetaMask and Executive Chairman of Consensys / Consensys and Ethereum \| Bader Al Lamki / CEO / ADNOC Distribution \| Gregory Peters / Co-CIO, PGIM Credit / PGIM
 
-People in the atlas: [Gregory Peters](people-g-l.md#speaker-130) · [Joseph Lubin](people-g-l.md#speaker-475) · [Bader Al Lamki](people-a-f.md#speaker-539)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Joseph Lubin](people-g-l.md#speaker-475) · [Bader Al Lamki](people-a-f.md#speaker-539) · [Gregory Peters](people-g-l.md#speaker-130)
 
 <a id="session-032"></a>
 ### A Short Film on Partnerships That Define the Future of Energy
@@ -483,9 +513,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Nameer Siddiqui / CIO / XRG \| Georgia Tolley
 
-People in the atlas: [Nameer Siddiqui](people-m-r.md#speaker-169) · [Georgia Tolley](people-g-l.md#speaker-554)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Nameer Siddiqui](people-m-r.md#speaker-169) · [Georgia Tolley](people-g-l.md#speaker-554)
 
 <a id="session-034"></a>
 ### Argentina LNG: The Financing Anatomy of a $50bn Partnership
@@ -496,9 +527,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Gido Van Graas / Global Head of Natural Resources & Energy / FAB \| Vincent Lucas / CFO / XRG \| Neil McMahon / Co-founder and Vice Chairman / Kimmeridge
 
-People in the atlas: [Vincent Lucas](people-s-z.md#speaker-170) · [Gido Van Graas](people-g-l.md#speaker-362) · [Neil McMahon](people-m-r.md#speaker-541)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Gido Van Graas](people-g-l.md#speaker-362) · [Vincent Lucas](people-s-z.md#speaker-170) · [Neil McMahon](people-m-r.md#speaker-541)
 
 <a id="session-035"></a>
 ### What Will Make Energy Capital Move? Global Perspectives on the Energy Investment Opportunity
@@ -509,9 +541,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Alain Ebobisse / Group CEO / Africa50 \| Mohamed Jameel Al Ramahi / CEO / Masdar \| Simon Oxley / CFO / International Gas, XRG
 
-People in the atlas: [Mohamed Jameel Al Ramahi](people-m-r.md#speaker-127) · [Simon Oxley](people-s-z.md#speaker-214) · [Alain Ebobisse](people-a-f.md#speaker-229)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Alain Ebobisse](people-a-f.md#speaker-229) · [Mohamed Jameel Al Ramahi](people-m-r.md#speaker-127) · [Simon Oxley](people-s-z.md#speaker-214)
 
 <a id="session-036"></a>
 ### Investing in the Energy Systems Behind Global Growth
@@ -522,9 +555,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Maximilian Biagosch / Global Head of Real Assets & Head of Europe / CPP Investments \| Dr. Michele Fiorentino / President / Energy Solutions, XRG \| Olivia Wassenaar / Global Head of Infrastructure / Apollo Global Management
 
-People in the atlas: [Maximilian Biagosch](people-m-r.md#speaker-133) · [Olivia Wassenaar](people-m-r.md#speaker-269) · [Dr. Michele Fiorentino](people-m-r.md#speaker-503)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Maximilian Biagosch](people-m-r.md#speaker-133) · [Dr. Michele Fiorentino](people-m-r.md#speaker-503) · [Olivia Wassenaar](people-m-r.md#speaker-269)
 
 <a id="session-037"></a>
 ### The Power Behind AI: Closing the Electricity Gap
@@ -535,9 +569,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Fatema Al Nuaimi / Chief Executive Officer / ADNOC Gas \| Li Dun / Executive Director & CFO / Wison Group \| Marc Ganzi / CEO / DigitalBridge
 
-People in the atlas: [Marc Ganzi](people-m-r.md#speaker-220) · [Fatema Al Nuaimi](people-a-f.md#speaker-448)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Fatema Al Nuaimi](people-a-f.md#speaker-448) · [Li Dun](people-g-l.md#speaker-144) · [Marc Ganzi](people-m-r.md#speaker-220)
 
 <a id="session-038"></a>
 ### Who Will Build the Infrastructure the World Needs?
@@ -548,9 +583,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Torsten Lodberg Smed / Co-Founder & Senior Partner / Copenhagen Infrastructure Partners \| Youssef Salem / CFO / ADNOC Drilling \| Kim-See Lim / CIO / Asian Investment Infrastructure Bank
 
-People in the atlas: [Torsten Lodberg Smed](people-s-z.md#speaker-043) · [Kim-See Lim](people-g-l.md#speaker-201) · [Youssef Salem](people-s-z.md#speaker-239)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Torsten Lodberg Smed](people-s-z.md#speaker-043) · [Youssef Salem](people-s-z.md#speaker-239) · [Kim-See Lim](people-g-l.md#speaker-201)
 
 <a id="session-039"></a>
 ### Closing Remarks
@@ -561,9 +597,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Wedad Al Hassan / Director of Strategic Relations / XRG \| Georgia Tolley
 
-People in the atlas: [Wedad Al Hassan](people-s-z.md#speaker-418) · [Georgia Tolley](people-g-l.md#speaker-554)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Wedad Al Hassan](people-s-z.md#speaker-418) · [Georgia Tolley](people-g-l.md#speaker-554)
 
 <a id="session-040"></a>
 ### Opening Keynote: Infrastructure Summit 2026
@@ -574,9 +611,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Mohamed Al Marzooqi / HSBC UAE
 
-People in the atlas: [Mohamed Al Marzooqi](people-m-r.md#speaker-637)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Mohamed Al Marzooqi](people-m-r.md#speaker-637)
 
 <a id="session-041"></a>
 ### Plugged In - A conversation with KKR
@@ -587,9 +625,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Raj Agrawal / Partner, Global Head of Real Assets / KKR \| Mohammed Sergie / Semafor
 
-People in the atlas: [Raj Agrawal](people-m-r.md#speaker-198) · [Mohammed Sergie](people-m-r.md#speaker-682)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Raj Agrawal](people-m-r.md#speaker-198) · [Mohammed Sergie](people-m-r.md#speaker-682)
 
 <a id="session-042"></a>
 ### The New Investment Economics of Intelligent Society
@@ -600,9 +639,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Naqash Tahir / MD, Real Asset X / PGIM \| Marc Milosevic / Modon Infrastructure \| Yasmin Mostehy / Managing Director / Beacon Hills Abu Dhabi
 
-People in the atlas: [Naqash Tahir](people-m-r.md#speaker-397) · [Marc Milosevic](people-m-r.md#speaker-661) · [Yasmin Mostehy](people-s-z.md#speaker-690)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Naqash Tahir](people-m-r.md#speaker-397) · [Marc Milosevic](people-m-r.md#speaker-661) · [Yasmin Mostehy](people-s-z.md#speaker-690)
 
 <a id="session-043"></a>
 ### Global Forces - Trade, Security & AI
@@ -613,9 +653,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Michael Dorrell / Co-Founder, Chairman, & CEO / Stonepeak
 
-People in the atlas: [Michael Dorrell](people-m-r.md#speaker-027)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Michael Dorrell](people-m-r.md#speaker-027)
 
 <a id="session-044"></a>
 ### Re-building the Framework of Global Trade
@@ -626,9 +667,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Tarek Sultan / Chairman / Agility \| Michael Gale / Group CEO / Al Liwan Group
 
-People in the atlas: [Tarek Sultan](people-s-z.md#speaker-061) · [Michael Gale](people-m-r.md#speaker-253)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Tarek Sultan](people-s-z.md#speaker-061) · [Michael Gale](people-m-r.md#speaker-253)
 
 <a id="session-045"></a>
 ### To Build or Not to Build?
@@ -639,9 +681,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Gautam Bhandari / Co-Founder & Global CIO / I Squared Capital \| Edward Winter / CIO / Abu Dhabi Investment Council \| Neil McMahon / Co-founder and Vice Chairman / Kimmeridge
 
-People in the atlas: [Edward Winter](people-a-f.md#speaker-040) · [Gautam Bhandari](people-g-l.md#speaker-062) · [Neil McMahon](people-m-r.md#speaker-541)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Gautam Bhandari](people-g-l.md#speaker-062) · [Edward Winter](people-a-f.md#speaker-040) · [Neil McMahon](people-m-r.md#speaker-541)
 
 <a id="session-046"></a>
 ### More for Less
@@ -652,9 +695,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Bishoy Azmy / CEO / Innovo \| Selim Kervanci / HSBC \| Yasmin Mostehy / Managing Director / Beacon Hills Abu Dhabi
 
-People in the atlas: [Bishoy Azmy](people-a-f.md#speaker-089) · [Selim Kervanci](people-s-z.md#speaker-665) · [Yasmin Mostehy](people-s-z.md#speaker-690)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Bishoy Azmy](people-a-f.md#speaker-089) · [Selim Kervanci](people-s-z.md#speaker-665) · [Yasmin Mostehy](people-s-z.md#speaker-690)
 
 <a id="session-047"></a>
 ### Infrastructure: Financing the Global Economy’s Transformation
@@ -665,9 +709,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Tobias Pross / CEO / Allianz Global Investors
 
-People in the atlas: [Tobias Pross](people-s-z.md#speaker-051)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Tobias Pross](people-s-z.md#speaker-051)
 
 <a id="session-048"></a>
 ### Made Here, Sold Everywhere
@@ -678,9 +723,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Fatima Mohammed Al Hammadi / Chief Commercial Officer / KEZAD Group \| Kim Fejfer / Managing Partner & CEO / A.P. Moller Capital \| Nicolas Sibuet / Chief Financial and Corporate Development Officer / Aramex
 
-People in the atlas: [Kim Fejfer](people-g-l.md#speaker-187) · [Nicolas Sibuet](people-m-r.md#speaker-191) · [Fatima Mohammed Al Hammadi](people-a-f.md#speaker-283)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Fatima Mohammed Al Hammadi](people-a-f.md#speaker-283) · [Kim Fejfer](people-g-l.md#speaker-187) · [Nicolas Sibuet](people-m-r.md#speaker-191)
 
 <a id="session-049"></a>
 ### Financing the Global Economy’s Transformation
@@ -691,9 +737,10 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Randy Boissonnault / Founder & President / Superbia Group \| Rami Ghandour / CEO / Metito Utilities \| Johannes Hummer / CEO / Freedom Telecom International
 
-People in the atlas: [Rami Ghandour](people-m-r.md#speaker-109) · [Johannes Hummer](people-g-l.md#speaker-318) · [Randy Boissonnault](people-m-r.md#speaker-417)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Randy Boissonnault](people-m-r.md#speaker-417) · [Rami Ghandour](people-m-r.md#speaker-109) · [Johannes Hummer](people-g-l.md#speaker-318)
 
 <a id="session-050"></a>
 ### Orbit to Compute: Making Space and AI Infrastructure Bankable
@@ -704,6 +751,8 @@ Status: Past programme listing; attendance unverified.
 
 Published credits: Andrew Cole / CFO / Space42 \| Bilal Abu-Ghazaleh / Founder & CEO / 1001 AI \| Jon De Jager / CEO / Consello
 
-People in the atlas: [Andrew Cole](people-a-f.md#speaker-359) · [Bilal Abu-Ghazaleh](people-a-f.md#speaker-435) · [Jon De Jager](people-g-l.md#speaker-454)
 
 [ADFW programme](https://www.adfw.com/event/2026/full-agenda).
+
+People in the atlas: [Andrew Cole](people-a-f.md#speaker-359) · [Bilal Abu-Ghazaleh](people-a-f.md#speaker-435) · [Jon De Jager](people-g-l.md#speaker-454)
+

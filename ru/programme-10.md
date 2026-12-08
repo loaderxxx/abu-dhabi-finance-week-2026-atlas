@@ -82,9 +82,10 @@
 
 Указано в карточке: H.H. Sheikha Shamma bint Sultan bin Khalifa Al Nahyan / Chairperson / Frontier25
 
-Карточки в атласе: [H.H. Sheikha Shamma bint Sultan bin Khalifa Al Nahyan](people-g-l.md#speaker-484)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [H.H. Sheikha Shamma bint Sultan bin Khalifa Al Nahyan](people-g-l.md#speaker-484)
 
 <a id="session-153"></a>
 ### The UAE: A Global Hub for Climate Finance
@@ -95,9 +96,10 @@
 
 Указано в карточке: H.E. Rashed Abdulkarim Al Blooshi / CEO / ADGM Registration Authority
 
-Карточки в атласе: [H.E. Rashed Abdulkarim Al Blooshi](people-m-r.md#speaker-031)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [H.E. Rashed Abdulkarim Al Blooshi](people-m-r.md#speaker-031)
 
 <a id="session-154"></a>
 ### Making Water Investable
@@ -108,9 +110,10 @@
 
 Указано в карточке: Gary White / Co-Founder / Water.org \| Bella Tonkonogy / CPI
 
-Карточки в атласе: [Gary White](people-g-l.md#speaker-197) · [Bella Tonkonogy](people-a-f.md#speaker-671)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Gary White](people-g-l.md#speaker-197) · [Bella Tonkonogy](people-a-f.md#speaker-671)
 
 <a id="session-155"></a>
 ### Nature on the Balance Sheet
@@ -121,9 +124,10 @@
 
 Указано в карточке: H.E. Dr Shaikha Salem Al Dhaheri / Environment Agency Abu Dhabi
 
-Карточки в атласе: [H.E. Dr Shaikha Salem Al Dhaheri](people-s-z.md#speaker-652)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [H.E. Dr Shaikha Salem Al Dhaheri](people-s-z.md#speaker-652)
 
 <a id="session-156"></a>
 ### Putting Capital Behind Nature
@@ -134,9 +138,10 @@
 
 Указано в карточке: Constance Chalchat / Chief Sustainability Officer / BNP Paribas \| Melanie Aimer / CCO / Finance in Motion \| Jerome de Bontin / Capricorn
 
-Карточки в атласе: [Constance Chalchat](people-a-f.md#speaker-160) · [Melanie Aimer](people-m-r.md#speaker-528) · [Jerome de Bontin](people-g-l.md#speaker-622)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Constance Chalchat](people-a-f.md#speaker-160) · [Melanie Aimer](people-m-r.md#speaker-528) · [Jerome de Bontin](people-g-l.md#speaker-622)
 
 <a id="session-157"></a>
 ### In Conversation - Deploying Capital at Scale
@@ -147,9 +152,10 @@
 
 Указано в карточке: H.E. Majid Al Suwaidi / CEO / Alterra \| Mafalda Duarte / Executive Director / Green Climate Fund
 
-Карточки в атласе: [H.E. Majid Al Suwaidi](people-m-r.md#speaker-068) · [Mafalda Duarte](people-m-r.md#speaker-523)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [H.E. Majid Al Suwaidi](people-m-r.md#speaker-068) · [Mafalda Duarte](people-m-r.md#speaker-523)
 
 <a id="session-158"></a>
 ### Capital for African infrastructure
@@ -160,9 +166,10 @@
 
 Указано в карточке: Alain Ebobisse / Group CEO / Africa50 \| Aminu Umar-Sadiq / CEO / Nigeria Sovereign Investment \| Hussein Matar / AMEA Power
 
-Карточки в атласе: [Aminu Umar-Sadiq](people-a-f.md#speaker-057) · [Alain Ebobisse](people-a-f.md#speaker-229) · [Hussein Matar](people-g-l.md#speaker-516)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Alain Ebobisse](people-a-f.md#speaker-229) · [Aminu Umar-Sadiq](people-a-f.md#speaker-057) · [Hussein Matar](people-g-l.md#speaker-516)
 
 <a id="session-159"></a>
 ### Energy Security and Resilience: A UAE View
@@ -173,9 +180,10 @@
 
 Указано в карточке: Mazin Khan / CFO / Masdar \| Ibrahim N. Al Zubi / SVP Sustainability and Climate / ADNOC \| H.E. Dr Nawal Al Hosany / Permanent Representative of the UAE to IRENA
 
-Карточки в атласе: [Ibrahim N. Al Zubi](people-g-l.md#speaker-180) · [Mazin Khan](people-m-r.md#speaker-289) · [Nawal Al Hosany](people-m-r.md#speaker-567)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Mazin Khan](people-m-r.md#speaker-289) · [Ibrahim N. Al Zubi](people-g-l.md#speaker-180) · [Nawal Al Hosany](people-m-r.md#speaker-567)
 
 <a id="session-160"></a>
 ### Growing Resilience: Industry, Regulation and the Future of Food
@@ -186,9 +194,10 @@
 
 Указано в карточке: Majed Sultan Alzaabi / Acting Director of the Investment Office / ADAFSA \| Haroon Rahmathulla / Chief Commercial & Growth Officer / Fertiglobe
 
-Карточки в атласе: [Haroon Rahmathulla](people-g-l.md#speaker-480) · [Majed Sultan Alzaabi](people-m-r.md#speaker-525)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Majed Sultan Alzaabi](people-m-r.md#speaker-525) · [Haroon Rahmathulla](people-g-l.md#speaker-480)
 
 <a id="session-161"></a>
 ### Purpose on the Balance Sheet
@@ -199,9 +208,10 @@
 
 Указано в карточке: Fabrice Dumonteil / Eiffel IG \| Dr. Nicholas Howarth / Director of Strategy / Frontier25 \| Saker Nusseibeh / CEO / Federated Hermes – International
 
-Карточки в атласе: [Saker Nusseibeh](people-s-z.md#speaker-072) · [Nicholas Howarth](people-m-r.md#speaker-416) · [Fabrice Dumonteil](people-a-f.md#speaker-610)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Fabrice Dumonteil](people-a-f.md#speaker-610) · [Nicholas Howarth](people-m-r.md#speaker-416) · [Saker Nusseibeh](people-s-z.md#speaker-072)
 
 <a id="session-162"></a>
 ### The Final Frontier: An Astronauts Journey
@@ -212,9 +222,10 @@
 
 Указано в карточке: Tim Kopra / Astronaut & Chief Human Exploration Officer / Voyager Technologies \| Nadia Humphreys / Global Head of Sustainable Finance Data Solutions
 
-Карточки в атласе: [Tim Kopra](people-s-z.md#speaker-084) · [Nadia Humphreys](people-m-r.md#speaker-566)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Tim Kopra](people-s-z.md#speaker-084) · [Nadia Humphreys](people-m-r.md#speaker-566)
 
 <a id="session-163"></a>
 ### Sustainable View from Space
@@ -225,9 +236,10 @@
 
 Указано в карточке: Dr. Hamdullah Mohib / CEO / Marlan Space \| H.E. Eng. Salem Butti Salem Al Qubaisi / Director General / UAE Space Agency \| Hasan Al Hosani / CEO Smart Solutions / Space42
 
-Карточки в атласе: [Hasan Al Hosani](people-g-l.md#speaker-097) · [H.E. Eng. Salem Butti Salem Al Qubaisi](people-a-f.md#speaker-151) · [Dr. Hamdullah Mohib](people-g-l.md#speaker-299)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Dr. Hamdullah Mohib](people-g-l.md#speaker-299) · [H.E. Eng. Salem Butti Salem Al Qubaisi](people-a-f.md#speaker-151) · [Hasan Al Hosani](people-g-l.md#speaker-097)
 
 <a id="session-164"></a>
 ### The Business Case for Banking Everyone
@@ -238,9 +250,10 @@
 
 Указано в карточке: Nasser Saidi \| Hashim Shawa / Chairman / Bank of Palestine \| Rachel Conlan / Chief Strategy Officer / Solana Foundation
 
-Карточки в атласе: [Hashim Shawa](people-g-l.md#speaker-086) · [Rachel Conlan](people-m-r.md#speaker-181) · [Nasser Saidi](people-m-r.md#speaker-640)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Nasser Saidi](people-m-r.md#speaker-640) · [Hashim Shawa](people-g-l.md#speaker-086) · [Rachel Conlan](people-m-r.md#speaker-181)
 
 <a id="session-165"></a>
 ### The Return on Education
@@ -251,9 +264,10 @@
 
 Указано в карточке: Matt Dalio / Founder / Endless \| Dino Varkey / Group CEO / GEMS Education \| Yasmin Mostehy / Managing Director / Beacon Hills Abu Dhabi
 
-Карточки в атласе: [Dino Varkey](people-a-f.md#speaker-060) · [Matt Dalio](people-m-r.md#speaker-527) · [Yasmin Mostehy](people-s-z.md#speaker-690)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Matt Dalio](people-m-r.md#speaker-527) · [Dino Varkey](people-a-f.md#speaker-060) · [Yasmin Mostehy](people-s-z.md#speaker-690)
 
 <a id="session-166"></a>
 ### Hub71 Fundraising Roadshow
@@ -275,9 +289,10 @@
 
 Указано в карточке: Soumaya Ben Beya Dridje / Partner / Rasmal Ventures \| Haythem Riahi / Founder / Circa Biotech \| Othman Ben Abbes / Co-founder & CEO / Aqua
 
-Карточки в атласе: [Soumaya Ben Beya Dridje](people-s-z.md#speaker-316) · [Haythem Riahi](people-g-l.md#speaker-415) · [Othman Ben Abbes](people-m-r.md#speaker-458)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Soumaya Ben Beya Dridje](people-s-z.md#speaker-316) · [Haythem Riahi](people-g-l.md#speaker-415) · [Othman Ben Abbes](people-m-r.md#speaker-458)
 
 <a id="session-168"></a>
 ### Financial Literacy: Empowering Youth to Make Smarter Financial Decisions
@@ -288,9 +303,10 @@
 
 Указано в карточке: Basil Mimi / Founder / Mantas \| Mariam Alhebshi / Finfluencer / NA \| Dr. Laila Faridoon / CEO / The New Economy Academy
 
-Карточки в атласе: [Mariam Alhebshi](people-m-r.md#speaker-422) · [Basil Mimi](people-a-f.md#speaker-424) · [Dr. Laila Faridoon](people-g-l.md#speaker-586)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Basil Mimi](people-a-f.md#speaker-424) · [Mariam Alhebshi](people-m-r.md#speaker-422) · [Dr. Laila Faridoon](people-g-l.md#speaker-586)
 
 <a id="session-169"></a>
 ### Climate Tech's Commercial Reality: Who Pays for the Transition?
@@ -301,9 +317,10 @@
 
 Указано в карточке: Alfredo Saenger / CEO & Co-Founder / Electrogenos \| Douglas Edwards / Project Vesta \| Thomas Stringer / Founder / Flybox
 
-Карточки в атласе: [Alfredo Saenger](people-a-f.md#speaker-428) · [Thomas Stringer](people-s-z.md#speaker-465) · [Douglas Edwards](people-a-f.md#speaker-607)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Alfredo Saenger](people-a-f.md#speaker-428) · [Douglas Edwards](people-a-f.md#speaker-607) · [Thomas Stringer](people-s-z.md#speaker-465)
 
 <a id="session-170"></a>
 ### Money Out Loud - National School Financial Literacy Competition Finale
@@ -325,9 +342,10 @@
 
 Указано в карточке: Ben Bolger / CEO / Squirrel Education
 
-Карточки в атласе: [Ben Bolger](people-a-f.md#speaker-404)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Ben Bolger](people-a-f.md#speaker-404)
 
 <a id="session-172"></a>
 ### Financial Health Keynote
@@ -338,9 +356,10 @@
 
 Указано в карточке: Jayesh Patel / CEO / Wio Bank
 
-Карточки в атласе: [Jayesh Patel](people-g-l.md#speaker-103)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Jayesh Patel](people-g-l.md#speaker-103)
 
 <a id="session-173"></a>
 ### Pitches 1 - 3 & Questions
@@ -362,9 +381,10 @@
 
 Указано в карточке: Ahmad Ali Alwan / CEO / Hub71 \| Gina Petersen-Skyrme / Senior Vice President & Country Manager / Mastercard \| Jayesh Patel / CEO / Wio Bank
 
-Карточки в атласе: [Jayesh Patel](people-g-l.md#speaker-103) · [Ahmad Ali Alwan](people-a-f.md#speaker-106) · [Gina Petersen-Skyrme](people-g-l.md#speaker-401)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Ahmad Ali Alwan](people-a-f.md#speaker-106) · [Gina Petersen-Skyrme](people-g-l.md#speaker-401) · [Jayesh Patel](people-g-l.md#speaker-103)
 
 <a id="session-175"></a>
 ### Pitches 4 + 5 & Questions
@@ -375,9 +395,10 @@
 
 Указано в карточке: Ben Bolger / CEO / Squirrel Education
 
-Карточки в атласе: [Ben Bolger](people-a-f.md#speaker-404)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Ben Bolger](people-a-f.md#speaker-404)
 
 <a id="session-176"></a>
 ### Judging, Winners & Award Ceremony
@@ -388,9 +409,10 @@
 
 Указано в карточке: Gina Petersen-Skyrme / Senior Vice President & Country Manager / Mastercard \| Jayesh Patel / CEO / Wio Bank \| H.E. Marwan Ahmad Lutfi / Director General / Etihad Credit Bureau
 
-Карточки в атласе: [Jayesh Patel](people-g-l.md#speaker-103) · [Gina Petersen-Skyrme](people-g-l.md#speaker-401) · [H.E. Marwan Ahmad Lutfi](people-m-r.md#speaker-482)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Gina Petersen-Skyrme](people-g-l.md#speaker-401) · [Jayesh Patel](people-g-l.md#speaker-103) · [H.E. Marwan Ahmad Lutfi](people-m-r.md#speaker-482)
 
 <a id="session-177"></a>
 ### Beyond Access: Building Financial Opportunity.
@@ -401,9 +423,10 @@
 
 Указано в карточке: Ambar Amleh / Founder & Managing Partner / Ibtikar Fund \| Jasem Abdulla Al Nowais / Founder / Zarah \| Mohamed Al Binali / Numou
 
-Карточки в атласе: [Jasem Abdulla Al Nowais](people-g-l.md#speaker-294) · [Ambar Amleh](people-a-f.md#speaker-300) · [Mohamed Al Binali](people-m-r.md#speaker-636)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Ambar Amleh](people-a-f.md#speaker-300) · [Jasem Abdulla Al Nowais](people-g-l.md#speaker-294) · [Mohamed Al Binali](people-m-r.md#speaker-636)
 
 <a id="session-178"></a>
 ### Finding Opportunity in a Risky World
@@ -414,9 +437,10 @@
 
 Указано в карточке: Parag Khanna / Founder & CEO / AlphaGeo \| Reza Bundy / Chairman & CEO / Atlas Capital Team
 
-Карточки в атласе: [Reza Bundy](people-m-r.md#speaker-226) · [Parag Khanna](people-m-r.md#speaker-245)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Parag Khanna](people-m-r.md#speaker-245) · [Reza Bundy](people-m-r.md#speaker-226)
 
 <a id="session-179"></a>
 ### Financial Health: The Next Frontier for the UAE and the World
@@ -427,9 +451,10 @@
 
 Указано в карточке: H.E. Fatma Al Jabri / Assistant Governor for Financial Crime, Market Conduct and Consumer Protection / Central Bank of the UAE \| Pradeep Kurukulasuriya / Executive Secretary / UNCDF \| Iva Hamel / Resident Representative for the World Bank in the United Arab Emirates and Bahrain / World Bank
 
-Карточки в атласе: [Pradeep Kurukulasuriya](people-m-r.md#speaker-131) · [H.E. Fatma Al Jabri](people-a-f.md#speaker-162) · [Iva Hamel](people-g-l.md#speaker-556)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [H.E. Fatma Al Jabri](people-a-f.md#speaker-162) · [Pradeep Kurukulasuriya](people-m-r.md#speaker-131) · [Iva Hamel](people-g-l.md#speaker-556)
 
 <a id="session-180"></a>
 ### Money Moves with Sarwa
@@ -451,9 +476,10 @@
 
 Указано в карточке: Linda Fitz-Alan / Registrar & Chief Executive / ADGM Courts
 
-Карточки в атласе: [Linda Fitz-Alan](people-g-l.md#speaker-064)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Linda Fitz-Alan](people-g-l.md#speaker-064)
 
 <a id="session-182"></a>
 ### Who Shapes the Future?
@@ -464,9 +490,10 @@
 
 Указано в карточке: Khalid Azim / Atlantic Council
 
-Карточки в атласе: [Khalid Azim](people-g-l.md#speaker-626)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Khalid Azim](people-g-l.md#speaker-626)
 
 <a id="session-183"></a>
 ### The Allocators: Who Decides What Gets Built?
@@ -477,9 +504,10 @@
 
 Указано в карточке: Anne Walsh / CIO / Guggenheim Partners Investment Management \| Michele Joyeux / Managing Director, Investor Partners Group / Golub Capital
 
-Карточки в атласе: [Anne Walsh](people-a-f.md#speaker-143) · [Michele Joyeux](people-m-r.md#speaker-529)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Anne Walsh](people-a-f.md#speaker-143) · [Michele Joyeux](people-m-r.md#speaker-529)
 
 <a id="session-184"></a>
 ### From Influence to Impact: The Power to Act
@@ -490,9 +518,10 @@
 
 Указано в карточке: Wedad Almarzooqi / Head of Sustainability / ADCB \| Jennifer Gavito / Senior Advisor / The Cohen Group \| Mona Ataya / Mumzworld
 
-Карточки в атласе: [Wedad Almarzooqi](people-s-z.md#speaker-179) · [Jennifer Gavito](people-g-l.md#speaker-519) · [Mona Ataya](people-m-r.md#speaker-639)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Wedad Almarzooqi](people-s-z.md#speaker-179) · [Jennifer Gavito](people-g-l.md#speaker-519) · [Mona Ataya](people-m-r.md#speaker-639)
 
 <a id="session-185"></a>
 ### The ADFW/MENA Futures Lab Women in Finance Leadership Award
@@ -503,9 +532,10 @@
 
 Указано в карточке: Khalid Azim / Atlantic Council
 
-Карточки в атласе: [Khalid Azim](people-g-l.md#speaker-626)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Khalid Azim](people-g-l.md#speaker-626)
 
 <a id="session-186"></a>
 ### A Conversation on Leadership and Legacy
@@ -516,9 +546,10 @@
 
 Указано в карточке: May Nasrallah / Executive Chairwoman / PJT deNovo \| Dana Khraiche / Middle East Breaking News Editor / Bloomberg
 
-Карточки в атласе: [May Nasrallah](people-m-r.md#speaker-206) · [Dana Khraiche](people-a-f.md#speaker-549)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [May Nasrallah](people-m-r.md#speaker-206) · [Dana Khraiche](people-a-f.md#speaker-549)
 
 <a id="session-187"></a>
 ### Power in Motion: The Changing Geography of Global Finance
@@ -529,9 +560,10 @@
 
 Указано в карточке: Claude Stephanie Ngningha / Managing Director / Middle East & Africa Investment Banking, Citi Bank \| Andrée Chaktoura / Head of Investment Banking MENA / Bank of America Merrill Lynch \| Metha Al Hashmi / Group Chief Credit Officer / ADIB
 
-Карточки в атласе: [Metha Al Hashmi](people-m-r.md#speaker-476) · [Andrée Chaktoura](people-a-f.md#speaker-506) · [Claude Stephanie Ngningha](people-a-f.md#speaker-605)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Claude Stephanie Ngningha](people-a-f.md#speaker-605) · [Andrée Chaktoura](people-a-f.md#speaker-506) · [Metha Al Hashmi](people-m-r.md#speaker-476)
 
 <a id="session-188"></a>
 ### Investing in Invention: Finding Tomorrow Before Everyone Else
@@ -542,9 +574,10 @@
 
 Указано в карточке: Stephanie Nour Prince / Partner / Nuwa Capital \| Stephanie Sirota / Chief Business Officer / RTW Investments \| Nadine Mezher / Co-Founder & CEO / Nawá
 
-Карточки в атласе: [Nadine Mezher](people-m-r.md#speaker-288) · [Stephanie Nour Prince](people-s-z.md#speaker-320) · [Stephanie Sirota](people-s-z.md#speaker-322)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Stephanie Nour Prince](people-s-z.md#speaker-320) · [Stephanie Sirota](people-s-z.md#speaker-322) · [Nadine Mezher](people-m-r.md#speaker-288)
 
 <a id="session-189"></a>
 ### Money Rewritten: The New Architecture of Finance
@@ -555,9 +588,10 @@
 
 Указано в карточке: Sunidhi Pasan / Finstreet \| Lina Hediah / CEO / Chi-X \| Bouchra Darwazah / MD / Galaxy Digital
 
-Карточки в атласе: [Bouchra Darwazah](people-a-f.md#speaker-255) · [Lina Hediah](people-g-l.md#speaker-522) · [Sunidhi Pasan](people-s-z.md#speaker-654)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Sunidhi Pasan](people-s-z.md#speaker-654) · [Lina Hediah](people-g-l.md#speaker-522) · [Bouchra Darwazah](people-a-f.md#speaker-255)
 
 <a id="session-190"></a>
 ### The Vision Conversation
@@ -568,9 +602,10 @@
 
 Указано в карточке: Dr. Sonia Ben Jaafar / CEO / AGF \| Noor Dabboussi / Associate Director, MENA Futures Lab / Atlantic Council
 
-Карточки в атласе: [Dr. Sonia Ben Jaafar](people-s-z.md#speaker-537) · [Noor Dabboussi](people-m-r.md#speaker-683)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Dr. Sonia Ben Jaafar](people-s-z.md#speaker-537) · [Noor Dabboussi](people-m-r.md#speaker-683)
 
 <a id="session-191"></a>
 ### The Final Word: Tomorrow Starts Here
@@ -581,9 +616,10 @@
 
 Указано в карточке: Khalid Azim / Atlantic Council
 
-Карточки в атласе: [Khalid Azim](people-g-l.md#speaker-626)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Khalid Azim](people-g-l.md#speaker-626)
 
 <a id="session-192"></a>
 ### Opening Remarks, Islamic Finance Summit
@@ -594,9 +630,10 @@
 
 Указано в карточке: Hanan Al Sammak / Emcee / Hanan Al Sammak Consultancy
 
-Карточки в атласе: [Hanan Al Sammak](people-g-l.md#speaker-488)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Hanan Al Sammak](people-g-l.md#speaker-488)
 
 <a id="session-193"></a>
 ### Unlocking the $10 Trillion Opportunity
@@ -607,9 +644,10 @@
 
 Указано в карточке: Khurram Hilal / CEO Group Islamic Banking / Standard Chartered \| Iqbal Khan / CEO / Fajr Capital \| Arifa A. Ala / Assistant Governor / Bangko Sentral ng Pilipinas
 
-Карточки в атласе: [Iqbal Khan](people-g-l.md#speaker-195) · [Khurram Hilal](people-g-l.md#speaker-324) · [Arifa A. Ala](people-a-f.md#speaker-431)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Khurram Hilal](people-g-l.md#speaker-324) · [Iqbal Khan](people-g-l.md#speaker-195) · [Arifa A. Ala](people-a-f.md#speaker-431)
 
 <a id="session-194"></a>
 ### Sukuk 2.0: Building a Global Islamic Capital Market
@@ -620,9 +658,10 @@
 
 Указано в карточке: Scott McMunn / CEO / Loans Market Association \| Idrissa Boly / Co-CIO / Ajeej Capital \| Sabir Ahmed / MD of Global Head Banking & Markets / Standard Chartered
 
-Карточки в атласе: [Idrissa Boly](people-g-l.md#speaker-307) · [Scott McMunn](people-s-z.md#speaker-312) · [Sabir Ahmed](people-s-z.md#speaker-498)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Scott McMunn](people-s-z.md#speaker-312) · [Idrissa Boly](people-g-l.md#speaker-307) · [Sabir Ahmed](people-s-z.md#speaker-498)
 
 <a id="session-195"></a>
 ### Leading an Islamic Bank in the age of AI
@@ -633,9 +672,10 @@
 
 Указано в карточке: Abdallah Abu-Sheikh / Founder / Mal
 
-Карточки в атласе: [Abdallah Abu-Sheikh](people-a-f.md#speaker-123)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Abdallah Abu-Sheikh](people-a-f.md#speaker-123)
 
 <a id="session-196"></a>
 ### Tokenising Islamic Finance: From Real Assets to Digital Markets
@@ -646,9 +686,10 @@
 
 Указано в карточке: Fernando Plaza Lopez / Chief Digital Officer / Abu Dhabi Islamic Bank \| Mahmoud Bouchelif / Co-Founder and CEO / Wafrchain \| Abdul Rafay Gadit / Co-Founder & CCO / ZIG Finance
 
-Карточки в атласе: [Abdul Rafay Gadit](people-a-f.md#speaker-402) · [Fernando Plaza Lopez](people-a-f.md#speaker-472) · [Mahmoud Bouchelif](people-m-r.md#speaker-524)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Fernando Plaza Lopez](people-a-f.md#speaker-472) · [Mahmoud Bouchelif](people-m-r.md#speaker-524) · [Abdul Rafay Gadit](people-a-f.md#speaker-402)
 
 <a id="session-197"></a>
 ### Mobilising Islamic Finance for the Global Climate Transition
@@ -659,9 +700,10 @@
 
 Указано в карточке: Azamat Tyuleubay / Senior Managing Director & Head of Projects / Eurasian Development Bank \| Omar Shaikh / Co-Founder, Managing Director / UK Islamic Finance Council, Global Ethical Finance Initiative
 
-Карточки в атласе: [Azamat Tyuleubay](people-a-f.md#speaker-491) · [Omar Shaikh](people-m-r.md#speaker-533)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Azamat Tyuleubay](people-a-f.md#speaker-491) · [Omar Shaikh](people-m-r.md#speaker-533)
 
 <a id="session-198"></a>
 ### Headline Keynote
@@ -672,9 +714,10 @@
 
 Указано в карточке: Ibrahim Ajami / Head of Ventures / Mubadala Capital
 
-Карточки в атласе: [Ibrahim Ajami](people-g-l.md#speaker-450)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Ibrahim Ajami](people-g-l.md#speaker-450)
 
 <a id="session-199"></a>
 ### Welcome
@@ -685,9 +728,10 @@
 
 Указано в карточке: Mark Chahwan / Co-Founder & Group CEO / Sarwa
 
-Карточки в атласе: [Mark Chahwan](people-m-r.md#speaker-252)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Mark Chahwan](people-m-r.md#speaker-252)
 
 <a id="session-200"></a>
 ### The Year Ahead: Managing Risk, Finding Opportunity
@@ -698,6 +742,8 @@
 
 Указано в карточке: Reza Bundy / Chairman & CEO / Atlas Capital Team \| Mark Chahwan / Co-Founder & Group CEO / Sarwa
 
-Карточки в атласе: [Reza Bundy](people-m-r.md#speaker-226) · [Mark Chahwan](people-m-r.md#speaker-252)
 
 [Программа ADFW](https://www.adfw.com/event/2026/full-agenda).
+
+Люди в атласе: [Reza Bundy](people-m-r.md#speaker-226) · [Mark Chahwan](people-m-r.md#speaker-252)
+

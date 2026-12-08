@@ -1,25 +1,25 @@
-# Speaker catalogue
+# Speakers and publicly named participants
 
 [Atlas](../README.en.md) · [По-русски](../ru/people.md)
 
-**691 published ADFW cards.** This is a count of catalogue entries, not a confirmed attendance count or necessarily 691 unique people. Roles are as published, not assertions about current employment. Some cards have no visible role.
+**787 navigable cards**: the 691 ADFW roster entries are preserved; other names are from the programme, partner material, Milken and the timeline. This is not a verified unique-person or attendance count.
 
-[A-F](people-a-f.md) · [G-L](people-g-l.md) · [M-R](people-m-r.md) · [S-Z](people-s-z.md)
+Find a name in its alphabetical range. Every linked name opens its own card; aliases are shown where there is sufficient evidence. Known conflicting credits are not automatically merged.
 
-| Range | Cards |
-| --- | --- |
-| [A-F](people-a-f.md) | 215 |
-| [G-L](people-g-l.md) | 139 |
-| [M-R](people-m-r.md) | 215 |
-| [S-Z](people-s-z.md) | 122 |
+[A-F](people-a-f.md) · [G-L](people-g-l.md) · [M-R](people-m-r.md) · [S-Z](people-s-z.md) · [Organisations](organisations.md)
+
+| Range | Cards | Has individual link |
+| --- | --- | --- |
+| [A-F](people-a-f.md) | 239 | 35 |
+| [G-L](people-g-l.md) | 167 | 39 |
+| [M-R](people-m-r.md) | 240 | 33 |
+| [S-Z](people-s-z.md) | 141 | 21 |
 
 
-## Other speaker indexes
+**128** cards link to individual pages, including **119** Milken-listed profiles and **21** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
 
-[44 selected ADFW speaker cards](../data/adfw-key-speakers.csv) · [Milken catalogue and selected ADFW entries](../data/roster.csv) · [691-card CSV](../extension/adfw-official-public-roster.csv)
+[Searchable index CSV](../data/people-search.csv) · [Person–organisation–event relations](../data/entity-relations.csv)
 
-Programme links are exact normalised full-name matches within published credits. They are navigation aids, not proof of attendance; alternate spellings and incomplete cards may not link.
+## Sources and method
 
-## Sources
-
-[ADFW speaker catalogue](https://www.adfw.com/event/2026/speakers) · [Milken speakers](https://milkeninstitute.org/events/middle-east-and-africa-summit-2026/speakers)
+[ADFW catalogue](https://www.adfw.com/event/2026/speakers) · [Milken catalogue](https://milkeninstitute.org/events/middle-east-and-africa-summit-2026/speakers) · [Data and coverage](../extension/README.md)

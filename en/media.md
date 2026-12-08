@@ -24,9 +24,10 @@
 
 Listed people: Laura Deal Lacey; Paul Wallace; Ahmed Al Calily; Mike Freno; Jenny Johnson; Tony Minella
 
-People in the atlas: [Jenny Johnson](people-g-l.md#speaker-020) · [Mike Freno](people-m-r.md#speaker-044)
 
 [Milken replay page](https://milkeninstitute.org/panel/21983) · [Milken / Vimeo player](https://vimeo.com/event/6375898)
+
+People in the atlas: [Laura Deal Lacey](people-g-l.md#speaker-713) · [Paul Wallace](people-m-r.md#speaker-772) · [Ahmed Al Calily](people-a-f.md#speaker-695) · [Mike Freno](people-m-r.md#speaker-044) · [Jenny Johnson](people-g-l.md#speaker-020) · [Tony Minella](people-s-z.md#speaker-743)
 
 <a id="replay-002"></a>
 ## Private Credit Across Borders: Where Discipline Breaks
@@ -35,9 +36,10 @@ People in the atlas: [Jenny Johnson](people-g-l.md#speaker-020) · [Mike Freno](
 
 Listed people: Alex Dooler; Bill Bohnsack; Jeff Forlizzi; Drew McKnight; Anne Walsh
 
-People in the atlas: [Anne Walsh](people-a-f.md#speaker-143) · [Alex Dooler](people-a-f.md#speaker-165)
 
 [Milken replay page](https://milkeninstitute.org/panel/21978) · [Milken / Vimeo player](https://vimeo.com/event/6379075)
+
+People in the atlas: [Alex Dooler](people-a-f.md#speaker-165) · [Bill Bohnsack](people-a-f.md#speaker-705) · [Jeff Forlizzi](people-g-l.md#speaker-718) · [Drew McKnight](people-a-f.md#speaker-739) · [Anne Walsh](people-a-f.md#speaker-143)
 
 <a id="replay-003"></a>
 ## Real Assets After Repricing: Where Capital Finds Durable Demand
@@ -46,9 +48,10 @@ People in the atlas: [Anne Walsh](people-a-f.md#speaker-143) · [Alex Dooler](pe
 
 Listed people: Zainab Fattah; Marc Ganzi; Goodwin Gaw; Jahed Rahman; David Steinbach
 
-People in the atlas: [David Steinbach](people-a-f.md#speaker-124) · [Marc Ganzi](people-m-r.md#speaker-220) · [Jahed Rahman](people-g-l.md#speaker-518) · [Zainab Fattah](people-s-z.md#speaker-582)
 
 [Milken replay page](https://milkeninstitute.org/panel/21986) · [Milken / Vimeo player](https://vimeo.com/event/6379082)
+
+People in the atlas: [Zainab Fattah](people-s-z.md#speaker-582) · [Marc Ganzi](people-m-r.md#speaker-220) · [Goodwin Gaw](people-g-l.md#speaker-719) · [Jahed Rahman](people-g-l.md#speaker-518) · [David Steinbach](people-a-f.md#speaker-124)
 
 <a id="replay-004"></a>
 ## The Middle East Investment Outlook
@@ -57,9 +60,10 @@ People in the atlas: [David Steinbach](people-a-f.md#speaker-124) · [Marc Ganzi
 
 Listed people: Dana Khraiche; Sheikh Ahmad Al Sabah; Samia Bouazza; Steven Mnuchin
 
-People in the atlas: [Samia Bouazza](people-s-z.md#speaker-090) · [Dana Khraiche](people-a-f.md#speaker-549)
 
 [Milken replay page](https://milkeninstitute.org/panel/22019) · [Milken / Vimeo player](https://vimeo.com/event/6379085)
+
+People in the atlas: [Dana Khraiche](people-a-f.md#speaker-549) · [Sheikh Ahmad Al Sabah](people-s-z.md#speaker-700) · [Samia Bouazza](people-s-z.md#speaker-090) · [Steven Mnuchin](people-s-z.md#speaker-745)
 
 <a id="replay-005"></a>
 ## Africa-GCC: Partnering on Minerals Value Chains
@@ -68,9 +72,10 @@ People in the atlas: [Samia Bouazza](people-s-z.md#speaker-090) · [Dana Khraich
 
 Listed people: British A. Robinson; Alain Ebobissé; Brian Menell; Ismaël Nabé; Maha Osman
 
-People in the atlas: [Alain Ebobisse](people-a-f.md#speaker-229)
 
 [Milken replay page](https://milkeninstitute.org/panel/21980) · [Milken / Vimeo player](https://vimeo.com/event/6379089)
+
+People in the atlas: [British A. Robinson](people-a-f.md#speaker-757) · [Alain Ebobisse](people-a-f.md#speaker-229) · [Brian Menell](people-a-f.md#speaker-741) · [Ismaël Nabé](people-g-l.md#speaker-750) · [Maha Osman](people-m-r.md#speaker-754)
 
 <a id="replay-006"></a>
 ## AI, Digital Assets, and Digital Sovereignty: From Innovation to Financial Impact
@@ -79,9 +84,10 @@ People in the atlas: [Alain Ebobisse](people-a-f.md#speaker-229)
 
 Listed people: Jared Carney; Jonathan Adashek; Matthieu Courtecuisse; Lily Liu; Ghalib Mahmoud; Tareq Muhmood
 
-People in the atlas: [Lily Liu](people-g-l.md#speaker-029)
 
 [Milken replay page](https://milkeninstitute.org/panel/22001) · [Milken / Vimeo player](https://vimeo.com/event/6379092)
+
+People in the atlas: [Jared Carney](people-g-l.md#speaker-708) · [Jonathan Adashek](people-g-l.md#speaker-693) · [Matthieu Courtecuisse](people-m-r.md#speaker-709) · [Lily Liu](people-g-l.md#speaker-029) · [Ghalib Mahmoud](people-g-l.md#speaker-737) · [Tareq Muhmood](people-s-z.md#speaker-747)
 
 <a id="replay-007"></a>
 ## Part 1: A Conversation with Altérra CEO His Excellency Majid Al Suwaidi
@@ -90,9 +96,10 @@ People in the atlas: [Lily Liu](people-g-l.md#speaker-029)
 
 Listed people: British A. Robinson; His Excellency Majid Al Suwaidi; Emma Graham
 
-People in the atlas: [H.E. Majid Al Suwaidi](people-m-r.md#speaker-068) · [Emma Graham](people-a-f.md#speaker-176)
 
 [Milken replay page](https://milkeninstitute.org/panel/22032) · [Milken / Vimeo player](https://vimeo.com/event/6379097)
+
+People in the atlas: [British A. Robinson](people-a-f.md#speaker-757) · [H.E. Majid Al Suwaidi](people-m-r.md#speaker-068) · [Emma Graham](people-a-f.md#speaker-176)
 
 <a id="replay-008"></a>
 ## Part 2: A Conversation with Minister of Foreign Trade, UAE, His Excellency Dr. Thani bin Ahmed Al Zeyoudi
@@ -101,9 +108,10 @@ People in the atlas: [H.E. Majid Al Suwaidi](people-m-r.md#speaker-068) · [Emma
 
 Listed people: Paula Naoufal
 
-People in the atlas: [Paula Naoufal](people-m-r.md#speaker-317)
 
 [Milken replay page](https://milkeninstitute.org/panel/22033) · [Milken / Vimeo player](https://vimeo.com/event/6379101)
+
+People in the atlas: [Paula Naoufal](people-m-r.md#speaker-317) · [H.E. Dr. Thani Al Zeyoudi](people-s-z.md#speaker-005)
 
 <a id="replay-009"></a>
 ## The Asset Classes of Tomorrow
@@ -112,9 +120,10 @@ People in the atlas: [Paula Naoufal](people-m-r.md#speaker-317)
 
 Listed people: Nicole Valentine; Reza Bundy; Nick Ducoff; Parag Khanna; Faryar Shirzad; Suzy Singh
 
-People in the atlas: [Reza Bundy](people-m-r.md#speaker-226) · [Parag Khanna](people-m-r.md#speaker-245) · [Nicole Valentine](people-m-r.md#speaker-292)
 
 [Milken replay page](https://milkeninstitute.org/panel/21987) · [Milken / Vimeo player](https://vimeo.com/event/6379106)
+
+People in the atlas: [Nicole Valentine](people-m-r.md#speaker-292) · [Reza Bundy](people-m-r.md#speaker-226) · [Nick Ducoff](people-m-r.md#speaker-715) · [Parag Khanna](people-m-r.md#speaker-245) · [Faryar Shirzad](people-a-f.md#speaker-761) · [Suzy Singh](people-s-z.md#speaker-762)
 
 <a id="adfw-media"></a>
 ## Other ADFW media

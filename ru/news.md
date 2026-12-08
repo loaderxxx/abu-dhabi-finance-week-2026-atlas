@@ -23,7 +23,16 @@
 FSRA опубликовала формальное обновление режима фондов **16 сентября**. Декабрьская презентация на Asset Abu Dhabi знакомит участников с изменениями; она не означает, что нормы приняты на форуме. Конкретные требования и сроки вступления в силу нужно сверять с документами. [Обновление FSRA](https://www.adgm.com/media/announcements/regulatory-update-adgm-fsra-finalises-enhancements-to-its-funds-framework).
 
 
-<a id="chronology"></a>
+
+<a id="hub71"></a>
+### Hub71: $48,5 млн в трёх раундах, отдельно — анонсы продуктов
+
+**7 декабря · Сообщение Hub71.** [Sarwa](organisations-s-z.md#org-sarwa) объявила о **$40 млн в раунде Series C** во главе с Portage; [Electrogenos](organisations-a-f.md#org-electrogenos) — о **$7,3 млн в seed-раунде** для электролизных систем и планируемого производства в Абу-Даби; [RetailHub](organisations-m-r.md#org-retailhub) — о **$1,2 млн в seed-раунде** во главе с 21 Ventures для расширения аналитики товарных полок. $48,5 млн — сумма трёх раундов, не новый фонд Hub71.
+
+**Отдельные анонсы продуктов:** [Craftt](organisations-a-f.md#org-craftt) представила платформу токенизированного финансирования под активы; [droplinked](organisations-a-f.md#org-droplinked) заявила об инфраструктуре торгового финансирования на Avalanche; [eVoost AI](organisations-a-f.md#org-evoost-ai) представила Land Intelligence для решений в недвижимости. Эти три анонса не добавляют денег к сумме раундов и не измеряют использование продуктов рынком.
+
+[Сообщение Hub71](https://www.hub71.com/latest-news/press-release/hub71-startups-secure-usd-485-million-in-new-funding-as-global-investors-back-growth-from-abu-dhabi) · [Отдельный анонс droplinked](https://www.hub71.com/latest-news/press-release/droplinked-launches-onchain-trade-finance-infrastructure-on-avalanche-to-advance-cross-border-financing).
+\n<a id="chronology"></a>
 ## Хронология
 
 | Дата | Карточка | Статус |
@@ -69,9 +78,10 @@ FSRA опубликовала формальное обновление режи
 
 Dillon Lawson-Johnston; Criswell Fiordalis · Guggenheim Brothers Media
 
-Карточки в атласе: [Dillon Lawson-Johnston](people-a-f.md#speaker-293)
 
 [Источник карточки](https://www.adgm.com/media/announcements/guggenheim-brothers-media-establishes-global-headquarters-in-adgm)
+
+Люди в атласе: [Dillon Lawson-Johnston](people-a-f.md#speaker-293) · [Criswell Fiordalis](people-a-f.md#speaker-777)
 
 <a id="item-002"></a>
 ### Запуск мультивалютного счёта Wise
@@ -84,6 +94,8 @@ Mohamed Mansour · Wise
 
 [Источник карточки](https://newsroom.wise.com/en-CAS/277826-wise-expands-in-the-middle-east-launches-multi-currency-account-in-the-uae/)
 
+Люди в атласе: [Mohamed Mansour](people-m-r.md#speaker-776)
+
 <a id="item-003"></a>
 ### Кастодиальная безопасность цифровых активов
 
@@ -95,6 +107,8 @@ Chris Perkins · Franklin Crypto / Franklin Templeton
 
 [Источник карточки](https://cms.fintech.tv/crypto-security-and-institutional-demand-ft-chris-perkins/)
 
+Люди в атласе: [Chris Perkins](people-a-f.md#speaker-778)
+
 <a id="item-004"></a>
 ### Открытие ADFW
 
@@ -104,9 +118,10 @@ Chris Perkins · Franklin Crypto / Franklin Templeton
 
 Ahmed Jasim Al Zaabi · ADGM
 
-Карточки в атласе: [H.E. Ahmed Jasim Al Zaabi](people-a-f.md#speaker-001)
 
 [Источник карточки](https://cms.fintech.tv/adgm-chairman-h-e-ahmed-jasim-al-zaabi-on-a-record-year-for-abu-dhabi/)
+
+Люди в атласе: [H.E. Ahmed Jasim Al Zaabi](people-a-f.md#speaker-001)
 
 <a id="item-005"></a>
 ### Страхование цифровых активов
@@ -117,9 +132,10 @@ Ahmed Jasim Al Zaabi · ADGM
 
 Henson Orser · Soter Insure
 
-Карточки в атласе: [Henson Orser](people-g-l.md#speaker-306)
 
 [Источник карточки](https://cms.fintech.tv/soter-insures-henson-orser-on-insuring-the-digital-asset-industry/)
+
+Люди в атласе: [Henson Orser](people-g-l.md#speaker-306)
 
 <a id="item-006"></a>
 ### Мировая экономика
@@ -132,6 +148,8 @@ Ray Dalio · Bridgewater Associates
 
 [Источник карточки](https://www.adfw.com/event/2026/full-agenda)
 
+Люди в атласе: [Raymond Dalio](people-m-r.md#speaker-013)
+
 <a id="item-007"></a>
 ### Будущее глобальной торговли
 
@@ -141,9 +159,10 @@ Ray Dalio · Bridgewater Associates
 
 Jane Fraser · Citi
 
-Карточки в атласе: [Jane Fraser](people-g-l.md#speaker-011)
 
 [Источник карточки](https://www.adfw.com/event/2026/full-agenda)
+
+Люди в атласе: [Jane Fraser](people-g-l.md#speaker-011)
 
 <a id="item-008"></a>
 ### Перспектива JP Morgan
@@ -154,9 +173,10 @@ Jane Fraser · Citi
 
 Jamie Dimon · JPMorgan Chase
 
-Карточки в атласе: [Jamie Dimon](people-g-l.md#speaker-617)
 
 [Источник карточки](https://www.adfw.com/event/2026/full-agenda)
+
+Люди в атласе: [Jamie Dimon](people-g-l.md#speaker-617)
 
 <a id="item-009"></a>
 ### ИИ и экономика Абу-Даби
@@ -167,9 +187,10 @@ Jamie Dimon · JPMorgan Chase
 
 Larry Fink · BlackRock
 
-Карточки в атласе: [Larry Fink](people-g-l.md#speaker-520)
 
 [Источник карточки](https://www.adfw.com/event/2026/full-agenda)
+
+Люди в атласе: [Larry Fink](people-g-l.md#speaker-520)
 
 <a id="item-010"></a>
 ### Global Family Office Programme
@@ -202,9 +223,10 @@ AIMA
 
 Tala Al Jabri · Wyld VC
 
-Карточки в атласе: [Tala al Jabri](people-s-z.md#speaker-538)
 
 [Источник карточки](https://cms.fintech.tv/wyld-vcs-tala-al-jabri-on-abu-dhabis-rise-as-an-ai-hub/)
+
+Люди в атласе: [Tala al Jabri](people-s-z.md#speaker-538)
 
 <a id="item-013"></a>
 ### Листинг ETF ROBOTS
@@ -226,9 +248,10 @@ Abu Dhabi Securities Exchange; Lunate
 
 Iskandar Najjar · Equiti
 
-Карточки в атласе: [Iskandar Najjar](people-g-l.md#speaker-171)
 
 [Источник карточки](https://www.youtube.com/watch?v=Cd_yURnR8M0)
+
+Люди в атласе: [Iskandar Najjar](people-g-l.md#speaker-171)
 
 <a id="item-015"></a>
 ### Нормативная база фондов
@@ -250,9 +273,10 @@ ADGM FSRA
 
 Saeed Amidi · Plug and Play
 
-Карточки в атласе: [Saeed Amidi](people-s-z.md#speaker-145)
 
 [Источник карточки](https://cms.fintech.tv/adfw-2026/)
+
+Люди в атласе: [Saeed Amidi](people-s-z.md#speaker-145)
 
 <a id="item-017"></a>
 ### ИИ, цифровые активы и цифровой суверенитет
@@ -263,9 +287,10 @@ Saeed Amidi · Plug and Play
 
 Jared Carney; Jonathan Adashek; Matthieu Courtecuisse; Lily Liu; Ghalib Mahmoud; Tareq Muhmood · Lightdale; IBM; Sia; Solana Foundation; Quinn Emanuel; Visa
 
-Карточки в атласе: [Lily Liu](people-g-l.md#speaker-029)
 
 [Источник карточки](https://milkeninstitute.org/content-hub/event-panels/ai-digital-assets-and-digital-sovereignty-innovation-financial-impact)
+
+Люди в атласе: [Jared Carney](people-g-l.md#speaker-708) · [Jonathan Adashek](people-g-l.md#speaker-693) · [Matthieu Courtecuisse](people-m-r.md#speaker-709) · [Lily Liu](people-g-l.md#speaker-029) · [Ghalib Mahmoud](people-g-l.md#speaker-737) · [Tareq Muhmood](people-s-z.md#speaker-747)
 
 <a id="item-018"></a>
 ### FinTech Abu Dhabi; AI Abu Dhabi; Blockchain Abu Dhabi
@@ -287,9 +312,10 @@ ADGM
 
 Sir Martin Sorrell; Antoine Blondeau · S4 Capital; Alpha Intelligence Capital / Crypto.com
 
-Карточки в атласе: [Sir Martin Sorrell](people-m-r.md#speaker-041) · [Antoine Blondeau](people-a-f.md#speaker-262)
 
 [Источник карточки](https://www.adfw.com/event/2026/full-agenda)
+
+Люди в атласе: [Sir Martin Sorrell](people-m-r.md#speaker-041) · [Antoine Blondeau](people-a-f.md#speaker-262)
 
 <a id="item-020"></a>
 ### Приветствие FinTech Abu Dhabi
@@ -300,9 +326,10 @@ Sir Martin Sorrell; Antoine Blondeau · S4 Capital; Alpha Intelligence Capital /
 
 Richard Teng · Binance
 
-Карточки в атласе: [Richard Teng](people-m-r.md#speaker-164)
 
 [Вторичный индекс](https://b2db.com/conference/abu-dhabi-finance-week-2026)
+
+Люди в атласе: [Richard Teng](people-m-r.md#speaker-164)
 
 <a id="item-021"></a>
 ### Learning to Transact
@@ -313,9 +340,10 @@ Richard Teng · Binance
 
 Yat Siu; Sandeep Nailwal · Animoca Brands; Polygon
 
-Карточки в атласе: [Yat Siu](people-s-z.md#speaker-083)
 
 [Вторичный индекс](https://b2db.com/conference/abu-dhabi-finance-week-2026)
+
+Люди в атласе: [Yat Siu](people-s-z.md#speaker-083) · [Sandeep Nailwal](people-s-z.md#speaker-780)
 
 <a id="item-022"></a>
 ### Convergence
@@ -326,9 +354,10 @@ Yat Siu; Sandeep Nailwal · Animoca Brands; Polygon
 
 Ben Zhou; Michael Chan · Bybit
 
-Карточки в атласе: [Ben Zhou](people-a-f.md#speaker-232) · [Michael Chan](people-m-r.md#speaker-303)
 
 [Вторичный индекс](https://b2db.com/conference/abu-dhabi-finance-week-2026)
+
+Люди в атласе: [Ben Zhou](people-a-f.md#speaker-232) · [Michael Chan](people-m-r.md#speaker-303)
 
 <a id="item-023"></a>
 ### Институциональные цифровые активы
@@ -339,9 +368,10 @@ Ben Zhou; Michael Chan · Bybit
 
 Brad Garlinghouse; Dan Murphy · Ripple; CNBC
 
-Карточки в атласе: [Brad Garlinghouse](people-a-f.md#speaker-023) · [Dan Murphy](people-a-f.md#speaker-168)
 
 [Вторичный индекс](https://b2db.com/conference/abu-dhabi-finance-week-2026)
+
+Люди в атласе: [Brad Garlinghouse](people-a-f.md#speaker-023) · [Dan Murphy](people-a-f.md#speaker-168)
 
 <a id="item-024"></a>
 ### From Viral Clips to Paying Customers
@@ -354,6 +384,8 @@ Alex Mashrabov · Higgsfield
 
 [Вторичный индекс](https://b2db.com/conference/abu-dhabi-finance-week-2026/from-viral-clips-to-paying-customers)
 
+Люди в атласе: [Alex Mashrabov](people-a-f.md#speaker-779)
+
 <a id="item-025"></a>
 ### Регулирование цифровых активов
 
@@ -363,9 +395,10 @@ Alex Mashrabov · Higgsfield
 
 Claude Marx; Emmanuel Givanakis; Michael Piwowar · CSSF; ADGM FSRA; Milken Institute
 
-Карточки в атласе: [Emmanuel Givanakis](people-a-f.md#speaker-042) · [Michael Piwowar](people-m-r.md#speaker-371) · [Claude Marx](people-a-f.md#speaker-509)
 
 [Вторичный индекс](https://b2db.com/conference/abu-dhabi-finance-week-2026)
+
+Люди в атласе: [Claude Marx](people-a-f.md#speaker-509) · [Emmanuel Givanakis](people-a-f.md#speaker-042) · [Michael Piwowar](people-m-r.md#speaker-371)
 
 <a id="item-026"></a>
 ### Abu Dhabi Sustainable Finance Forum
@@ -387,9 +420,10 @@ ADGM
 
 Michele Joyeux; Anne Walsh · Golub Capital; Guggenheim Partners
 
-Карточки в атласе: [Anne Walsh](people-a-f.md#speaker-143) · [Michele Joyeux](people-m-r.md#speaker-529)
 
 [Источник карточки](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/)
+
+Люди в атласе: [Michele Joyeux](people-m-r.md#speaker-529) · [Anne Walsh](people-a-f.md#speaker-143)
 
 <a id="item-028"></a>
 ### Women in Finance: инвестиции
@@ -400,9 +434,10 @@ Michele Joyeux; Anne Walsh · Golub Capital; Guggenheim Partners
 
 Stephanie Nour Prince; Stephanie Sirota · Nuwa Capital; RTW Investments
 
-Карточки в атласе: [Stephanie Nour Prince](people-s-z.md#speaker-320) · [Stephanie Sirota](people-s-z.md#speaker-322)
 
 [Источник карточки](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/)
+
+Люди в атласе: [Stephanie Nour Prince](people-s-z.md#speaker-320) · [Stephanie Sirota](people-s-z.md#speaker-322)
 
 <a id="item-029"></a>
 ### Money Rewritten
@@ -413,9 +448,10 @@ Stephanie Nour Prince; Stephanie Sirota · Nuwa Capital; RTW Investments
 
 Bouchra Darwazah; Lina Hediah; Sunidhi Pasan; Bilal Baloch · Galaxy Digital MENA; CXDA Markets; Finstreet; Shorooq
 
-Карточки в атласе: [Bouchra Darwazah](people-a-f.md#speaker-255) · [Lina Hediah](people-g-l.md#speaker-522) · [Bilal Baloch](people-a-f.md#speaker-601) · [Sunidhi Pasan](people-s-z.md#speaker-654)
 
 [Источник карточки](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/)
+
+Люди в атласе: [Bouchra Darwazah](people-a-f.md#speaker-255) · [Lina Hediah](people-g-l.md#speaker-522) · [Sunidhi Pasan](people-s-z.md#speaker-654) · [Bilal Baloch](people-a-f.md#speaker-601)
 
 <a id="item-030"></a>
 ### Women in Finance
@@ -426,10 +462,12 @@ Bouchra Darwazah; Lina Hediah; Sunidhi Pasan; Bilal Baloch · Galaxy Digital MEN
 
 Sonia Ben Jaafar · Abdulla Al Ghurair Foundation
 
-Карточки в атласе: [Dr. Sonia Ben Jaafar](people-s-z.md#speaker-537)
 
 [Источник карточки](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/)
 
 ## Источники
 
 [Исходная хронология CSV](../data/timeline.csv) · [Указатель ссылок](../data/links.csv)
+
+Люди в атласе: [Dr. Sonia Ben Jaafar](people-s-z.md#speaker-537)
+
