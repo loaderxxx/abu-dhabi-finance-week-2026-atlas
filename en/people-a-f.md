@@ -969,7 +969,9 @@ Organisations: [Space42](organisations-s-z.md#org-space42)
 
 Related events: [Orbit to Compute: Making Space and AI Infrastructure Bankable](programme-07.md#session-050) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Chief financial officer of Space42, responsible for financial strategy and reporting. He was previously CFO of Yahsat Group and, according to his company biography, led its 2021 ADX listing. Space42 and Microsoft UAE separately published a November 2026 report on geospatial agentic AI for governments; the report is not evidence of deployment.
+
+Individual and professional sources: [Space42 executive biography](https://space42.ai/en/about-us/row2/andrew-cole/) · [Space42–Microsoft UAE report announcement](https://space42.ai/en/press-release/2026/space42-and-microsoft-uae-release-report-on-geospatial-agentic-ai/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-597"></a>
@@ -1495,7 +1497,9 @@ Organisations: [Sherlocq](organisations-s-z.md#org-sherlocq)
 
 Related events: [AI at Work: From Manual Process to Measurable Return](programme-09.md#session-148) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Founder and CEO of Sherlocq; Vision Bank’s board bio describes previous work across regulatory advisory, financial crime and governance. Sherlocq’s May 2026 announcement describes multi-jurisdiction regulatory and sanctions research with traceable sources. Coverage and product capabilities are vendor claims rather than independent accuracy measures.
+
+Individual and professional sources: [Vision Bank director biography](https://vision-bank.com/ar-board-of-directors/) · [Sherlocq launch announcement](https://sherlocq.com/press-release/sherlocq-launches-ai-regulatory-intelligence-platform/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-435"></a>
@@ -2083,7 +2087,9 @@ Organisations: [Inference Labs](organisations-g-l.md#org-inference-labs)
 
 Related events: [AI at Work: From Manual Process to Measurable Return](programme-09.md#session-148) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Co-founder of Inference Labs. In its media room, Gagich discusses cryptographic proof of inference and the firm describes a proof layer for existing computer-vision pipelines. That claim concerns verification of computation rather than truthfulness of model outputs or an independently measured accuracy gain.
+
+Individual and professional sources: [Named Inference Labs interview](https://inferencelabs.com/media-room) · [Project documentation overview](https://inferencelabs.com/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-413"></a>
@@ -2840,7 +2846,9 @@ Organisations: [Further Ventures](organisations-a-f.md#org-further-ventures)
 
 Related events: [What It Takes To Build Technology That Changes The World](programme-08.md#session-087) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Managing partner at Further Ventures. He is described by Milken as part of an investment and venture-building platform that works with founders. ADGM’s public register shows a senior executive officer and licensed director role at Further Ventures Limited; those personal roles do not describe the permission of any particular portfolio company.
+
+Individual and professional sources: [Milken speaker biography](https://milkeninstitute.org/events/middle-east-and-africa-summit-2024/speakers/faisal-al-hammadi) · [ADGM public register profile](https://www.adgm.com/api/IndividualDetail/GenerateIndividualProfilePdf?IndividualId=174749)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-192"></a>
@@ -2989,7 +2997,9 @@ Organisations: [ADIB](organisations-a-f.md#org-adib)
 
 Related events: [Tokenising Islamic Finance: From Real Assets to Digital Markets](programme-10.md#session-196) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Group chief digital officer of Abu Dhabi Islamic Bank. ADIB announced his appointment in 2023 and named him in its 2025 fintech summit materials on AI and digital banking. Prior public bank materials identify a collaboration with DIFC Innovation Hub; this does not establish a current procurement need.
+
+Individual and professional sources: [ADIB appointment](https://www.adib.com/en/pages/news_details.aspx?id=416) · [ADIB fintech summit notice](https://www.adib.ae/en/news/2025/may/adib-to-showcase-islamic-fintech-innovation-at-dubai-fintech-summit-2025) · [DIFC Innovation Hub collaboration](https://www.adib.com/en/Pages/News_Details.aspx?id=479)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-585"></a>

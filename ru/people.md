@@ -10,15 +10,21 @@
 
 | Группа | Карточек | Есть индивидуальная ссылка |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 58 |
+| [A-F](people-a-f.md) | 239 | 63 |
 | [G-L](people-g-l.md) | 167 | 62 |
-| [M-R](people-m-r.md) | 240 | 72 |
-| [S-Z](people-s-z.md) | 141 | 39 |
+| [M-R](people-m-r.md) | 240 | 77 |
+| [S-Z](people-s-z.md) | 141 | 41 |
 
 
-**231** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **124** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
+**243** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **136** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
 
 [Поисковый индекс CSV](../data/people-search.csv) · [Связи людей, организаций и событий](../data/entity-relations.csv)
+
+## Новые справки: контролируемые ИИ-агенты и финансовая инфраструктура
+
+[Martin Gilbert](people-m-r.md#speaker-015) · [Sriram Krishnan](people-s-z.md#speaker-059) · [Mohamed Kande](people-m-r.md#speaker-066) · [Colin Gagich](people-a-f.md#speaker-281) · [Pascal Podvin](people-m-r.md#speaker-341) · [Rotem Alaluf](people-m-r.md#speaker-345) · [Andrew Cole](people-a-f.md#speaker-359) · [Michael Piwowar](people-m-r.md#speaker-371) · [Bhavin Shah](people-a-f.md#speaker-434) · [Fernando Plaza Lopez](people-a-f.md#speaker-472) · [Faisal Al Hammadi](people-a-f.md#speaker-487) · [Tala al Jabri](people-s-z.md#speaker-538)
+
+Три ориентира для IDEA ONE: сравнить прослеживаемость источников и ручную проверку с [Sherlocq](https://sherlocq.com/press-release/sherlocq-launches-ai-regulatory-intelligence-platform/); при оценке [Inference Labs](https://inferencelabs.com/) разделить криптографическое доказательство выполнения и правильность результата; взять рамку [объявления Franklin Templeton и Wand](https://investors.franklintempleton.com/news-center/press-releases/press-release-details/2025/Franklin-Templeton-and-Wand-AI-Forge-Multi-Year-Strategic-Partnership-to-Advance-Agentic-AI-in-Asset-Management/default.aspx) для контролируемого пилота в финансах, не выдавая планы сторон за измеренный эффект.
 
 ## Новые справки: токенизация и платёжные коридоры
 

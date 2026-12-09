@@ -969,7 +969,9 @@ CFO, Space42
 
 Связанные события: [Orbit to Compute: Making Space and AI Infrastructure Bankable](programme-07.md#session-050) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Финансовый директор Space42, отвечает за финансовую стратегию и отчётность. Ранее занимал пост финансового директора Yahsat Group и, по биографии компании, руководил её листингом на ADX в 2021 году. В ноябре 2026 года Space42 и Microsoft UAE отдельно выпустили доклад о геопространственном агентном ИИ для госорганов. Это доклад, а не подтверждение внедрения.
+
+Персональные и профессиональные источники: [Биография Space42](https://space42.ai/en/about-us/row2/andrew-cole/) · [Объявление о докладе Space42 и Microsoft UAE](https://space42.ai/en/press-release/2026/space42-and-microsoft-uae-release-report-on-geospatial-agentic-ai/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-597"></a>
@@ -1495,7 +1497,9 @@ Founder & CEO, Sherlocq
 
 Связанные события: [AI at Work: From Manual Process to Measurable Return](programme-09.md#session-148) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Основатель и генеральный директор Sherlocq. В биографии Vision Bank указан предыдущий опыт в регуляторном консультировании, противодействии финансовым преступлениям и корпоративном управлении. В мае 2026 года Sherlocq представила поиск по нормативным и санкционным источникам разных юрисдикций с указанием происхождения данных. Охват и возможности заявлены разработчиком и не подтверждают точность.
+
+Персональные и профессиональные источники: [Биография в совете Vision Bank](https://vision-bank.com/ar-board-of-directors/) · [Объявление о запуске Sherlocq](https://sherlocq.com/press-release/sherlocq-launches-ai-regulatory-intelligence-platform/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-435"></a>
@@ -2083,7 +2087,9 @@ Co-Founder, Inference Labs
 
 Связанные события: [AI at Work: From Manual Process to Measurable Return](programme-09.md#session-148) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Сооснователь Inference Labs. В материалах компании Гэджич обсуждает криптографическое доказательство выполнения инференса, а компания описывает слой проверки для существующих систем компьютерного зрения. Здесь речь о проверяемости вычисления, а не об истинности ответов модели или подтверждённом росте точности.
+
+Персональные и профессиональные источники: [Интервью в медиатеке Inference Labs](https://inferencelabs.com/media-room) · [Описание проекта](https://inferencelabs.com/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-413"></a>
@@ -2840,7 +2846,9 @@ Managing Partner, Further Ventures
 
 Связанные события: [What It Takes To Build Technology That Changes The World](programme-08.md#session-087) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Управляющий партнёр Further Ventures. Milken описывает платформу как инвестора, участвующего в создании новых компаний вместе с основателями. Публичный реестр ADGM указывает его как старшего исполнительного руководителя и лицензированного директора Further Ventures Limited. Эти персональные роли не описывают разрешения отдельной портфельной компании.
+
+Персональные и профессиональные источники: [Биография спикера Milken](https://milkeninstitute.org/events/middle-east-and-africa-summit-2024/speakers/faisal-al-hammadi) · [Карточка в реестре ADGM](https://www.adgm.com/api/IndividualDetail/GenerateIndividualProfilePdf?IndividualId=174749)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-192"></a>
@@ -2989,7 +2997,9 @@ Chief Digital Officer, Abu Dhabi Islamic Bank
 
 Связанные события: [Tokenising Islamic Finance: From Real Assets to Digital Markets](programme-10.md#session-196) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Директор по цифровому развитию Abu Dhabi Islamic Bank. ADIB объявил о его назначении в 2023 году и указал его в своих материалах финтех-саммита 2025 года об ИИ и цифровом банкинге. Банк отдельно сообщал о сотрудничестве с DIFC Innovation Hub; это не подтверждает текущую потребность банка в закупке.
+
+Персональные и профессиональные источники: [Назначение в ADIB](https://www.adib.com/en/pages/news_details.aspx?id=416) · [Анонс финтех-саммита от ADIB](https://www.adib.ae/en/news/2025/may/adib-to-showcase-islamic-fintech-innovation-at-dubai-fintech-summit-2025) · [Сообщение о сотрудничестве с DIFC Innovation Hub](https://www.adib.com/en/Pages/News_Details.aspx?id=479)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-585"></a>

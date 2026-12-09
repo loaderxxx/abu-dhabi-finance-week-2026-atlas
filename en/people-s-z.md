@@ -759,7 +759,9 @@ Organisations: [White House](organisations-s-z.md#org-white-house) · [The White
 
 Related events: [How Will AI Affect the Global Economy in the Next Three Years?](programme-07.md#session-025) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Former White House senior AI policy adviser. His personal biography dates the role from January 2025 to June 2026, links to the U.S. AI Action Plan and lists prior work in investing and technology. The title in the December ADFW agenda is expressly former.
+
+Individual and professional sources: [Personal biography](https://sriramk.com/about) · [Professional timeline and policy links](https://sriramk.com/ai.html)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-720"></a>
@@ -1080,7 +1082,9 @@ Organisations: [Wyld VC](organisations-s-z.md#org-wyld-vc)
 
 Related events: [What Investors See that Founders Sometimes Miss](programme-08.md#session-085) (Past listing; attendance unverified) · [Abu Dhabi as a potential AI hub](news.md#item-010) (Interview published)
 
-No individual page verified.  
+**Profile.** Founder and managing partner of Wyld VC. The Sharjah Entrepreneurship Festival biography describes an early-stage, AI-focused fund investing across the Bay Area and Middle East. Wyld’s team page lists San Francisco, Riyadh and Abu Dhabi; those locations do not imply fund registration or a funding commitment.
+
+Individual and professional sources: [Sharjah Entrepreneurship Festival profile](https://sharjahef.com/speakers/tala-al-jabri-92144) · [Wyld team](https://wyldvc.com/people)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [Published evidence](https://cms.fintech.tv/wyld-vcs-tala-al-jabri-on-abu-dhabis-rise-as-an-ai-hub/) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-400"></a>

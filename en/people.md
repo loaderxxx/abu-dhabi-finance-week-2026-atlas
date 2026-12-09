@@ -10,15 +10,21 @@ Find a name in its alphabetical range. Every linked name opens its own card; ali
 
 | Range | Cards | Has individual link |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 58 |
+| [A-F](people-a-f.md) | 239 | 63 |
 | [G-L](people-g-l.md) | 167 | 62 |
-| [M-R](people-m-r.md) | 240 | 72 |
-| [S-Z](people-s-z.md) | 141 | 39 |
+| [M-R](people-m-r.md) | 240 | 77 |
+| [S-Z](people-s-z.md) | 141 | 41 |
 
 
-**231** cards link to individual pages, including **119** Milken-listed profiles and **124** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
+**243** cards link to individual pages, including **119** Milken-listed profiles and **136** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
 
 [Searchable index CSV](../data/people-search.csv) · [Person–organisation–event relations](../data/entity-relations.csv)
+
+## New research: governed agents and financial infrastructure
+
+[Martin Gilbert](people-m-r.md#speaker-015) · [Sriram Krishnan](people-s-z.md#speaker-059) · [Mohamed Kande](people-m-r.md#speaker-066) · [Colin Gagich](people-a-f.md#speaker-281) · [Pascal Podvin](people-m-r.md#speaker-341) · [Rotem Alaluf](people-m-r.md#speaker-345) · [Andrew Cole](people-a-f.md#speaker-359) · [Michael Piwowar](people-m-r.md#speaker-371) · [Bhavin Shah](people-a-f.md#speaker-434) · [Fernando Plaza Lopez](people-a-f.md#speaker-472) · [Faisal Al Hammadi](people-a-f.md#speaker-487) · [Tala al Jabri](people-s-z.md#speaker-538)
+
+Three benchmarks for IDEA ONE: compare source lineage and review against [Sherlocq](https://sherlocq.com/press-release/sherlocq-launches-ai-regulatory-intelligence-platform/); distinguish cryptographic execution evidence from output correctness when evaluating [Inference Labs](https://inferencelabs.com/); model a governed finance pilot on the scope of the [Franklin Templeton–Wand announcement](https://investors.franklintempleton.com/news-center/press-releases/press-release-details/2025/Franklin-Templeton-and-Wand-AI-Forge-Multi-Year-Strategic-Partnership-to-Advance-Agentic-AI-in-Asset-Management/default.aspx), without treating planned use as measured impact.
 
 ## New research: tokenisation and payment corridors
 

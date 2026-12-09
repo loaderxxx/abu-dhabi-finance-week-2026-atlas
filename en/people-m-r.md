@@ -626,7 +626,9 @@ Organisations: [Revolut](organisations-m-r.md#org-revolut)
 
 Related events: [ADFW 2026 Boardroom: The State of the Global Economy](programme-07.md#session-022) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Chair of Revolut. He co-founded Aberdeen Asset Management in 1983 and led it through the 2017 combination with Standard Life. The UAE central bank lists Revolut’s local entity for stored value and retail payments; those permissions are not a full bank licence or proof of consumer rollout.
+
+Individual and professional sources: [Revolut board biography](https://www.revolut.com/about/) · [CBUAE register](https://centralbank.ae/en/licensing/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-751"></a>
@@ -1110,7 +1112,9 @@ Organisations: [Milken Institute](organisations-m-r.md#org-milken-institute)
 
 Related events: [Digital-asset regulation](news.md#item-025) (Secondary index only)
 
-No individual page verified.  
+**Profile.** Executive director of Georgetown’s Psaros Center for Financial Markets and Policy. The university announced the appointment in 2026 and identifies prior service as acting SEC chair and leadership at the Milken Institute. The atlas links the ADFW news item rather than inferring a speaking session.
+
+Individual and professional sources: [Georgetown appointment](https://finpolicy.georgetown.edu/articles/michael-piwowar-mba94-named-new-executive-director-of-georgetown-psaros-center/) · [Professional Q&A at Georgetown](https://finpolicy.georgetown.edu/articles/michael-piwowar-to-lead-the-psaros-center-into-a-new-era-of-global-finance/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [Secondary listing only](https://b2db.com/conference/abu-dhabi-finance-week-2026)
 
 <a id="speaker-021"></a>
@@ -1416,7 +1420,9 @@ Organisations: [PwC](organisations-m-r.md#org-pwc)
 
 Related events: [Responding to an Era of Growing Complexity](programme-07.md#session-024) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Global chair of PwC. Previously led U.S. and global advisory, and PwC announced his selection as its next global chair in 2023. His ADFW programme entry is distinct from any statement of deployment by a particular PwC client.
+
+Individual and professional sources: [PwC executive biography](https://www.pwc.com/gx/en/1/contacts/m/mohamed-kande.rhs.html) · [PwC appointment announcement](https://www.pwc.com/gx/en/news-room/press-releases/2023/pwc-selects-mohamed-kande-as-next-global-chair.html)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-638"></a>
@@ -2131,7 +2137,9 @@ Organisations: [nSureAI](organisations-m-r.md#org-nsureai)
 
 Related events: [Welcome to Trust Inc.](programme-09.md#session-146) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Co-founder and chief revenue officer of nSureAI; the company dates his arrival to 2022 and focuses on payment fraud risk. Its own event page identifies him as a planned participant in the ADFW panel ‘Welcome to Trust Inc.’; the listing is not a recording or evidence of attendance.
+
+Individual and professional sources: [nSureAI leadership and timeline](https://nsure.ai/about) · [Employer event listing](https://nsure.ai/events)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-099"></a>
@@ -3085,7 +3093,9 @@ Organisations: [Wand AI](organisations-s-z.md#org-wand-ai)
 
 Related events: [The Agentic Age: Reinventing the Global Economy](programme-08.md#session-086) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Founder and CEO of Wand AI. Its platform is designed for governed agent workflows. A 2025 joint announcement with Franklin Templeton identified investment research and operational efficiency as intended uses; the announcement is evidence of a partnership between those parties, not of outcomes or an ADFW announcement.
+
+Individual and professional sources: [Founder’s professional profile](https://councils.forbes.com/profile/Rotem-Alaluf-Founder-CEO-Wand-AI/a06aa8f6-b0e3-4be7-8c32-e41946d6d198) · [Franklin Templeton joint announcement](https://investors.franklintempleton.com/news-center/press-releases/press-release-details/2025/Franklin-Templeton-and-Wand-AI-Forge-Multi-Year-Strategic-Partnership-to-Advance-Agentic-AI-in-Asset-Management/default.aspx)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-546"></a>

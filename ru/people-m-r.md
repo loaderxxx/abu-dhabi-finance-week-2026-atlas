@@ -626,7 +626,9 @@ Chairman, Revolut
 
 Связанные события: [ADFW 2026 Boardroom: The State of the Global Economy](programme-07.md#session-022) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Председатель Revolut. В 1983 году стал сооснователем Aberdeen Asset Management и руководил компанией в период объединения со Standard Life в 2017 году. ЦБ ОАЭ указывает для местной компании Revolut разрешения на хранение средств и розничные платежи: это не универсальная банковская лицензия и не подтверждение запуска для клиентов.
+
+Персональные и профессиональные источники: [Биография в совете Revolut](https://www.revolut.com/about/) · [Реестр ЦБ ОАЭ](https://centralbank.ae/en/licensing/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-751"></a>
@@ -1110,7 +1112,9 @@ Executive Director, Psaros Center for Financial Markets and Policy, Georgetown U
 
 Связанные события: [Регулирование цифровых активов](news.md#item-025) (Только вторичный индекс)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Исполнительный директор Центра финансовых рынков и политики имени Псароса при Джорджтаунском университете. Университет объявил о назначении в 2026 году и указывает, что Пивовар ранее исполнял обязанности председателя SEC и занимал руководящую должность в Milken Institute. В атласе дана ссылка на новость ADFW, а не на предполагаемое выступление.
+
+Персональные и профессиональные источники: [Назначение в Джорджтаунском университете](https://finpolicy.georgetown.edu/articles/michael-piwowar-mba94-named-new-executive-director-of-georgetown-psaros-center/) · [Интервью в Джорджтаунском университете](https://finpolicy.georgetown.edu/articles/michael-piwowar-to-lead-the-psaros-center-into-a-new-era-of-global-finance/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Только вторичный индекс](https://b2db.com/conference/abu-dhabi-finance-week-2026)
 
 <a id="speaker-021"></a>
@@ -1416,7 +1420,9 @@ Global Chairman, PwC
 
 Связанные события: [Responding to an Era of Growing Complexity](programme-07.md#session-024) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Глобальный председатель PwC, ранее руководил консультационным направлением в США и на глобальном уровне. PwC объявила о выборе его следующим председателем в 2023 году. Позиция в программе ADFW не подтверждает внедрение у конкретного клиента PwC.
+
+Персональные и профессиональные источники: [Биография PwC](https://www.pwc.com/gx/en/1/contacts/m/mohamed-kande.rhs.html) · [Объявление PwC о назначении](https://www.pwc.com/gx/en/news-room/press-releases/2023/pwc-selects-mohamed-kande-as-next-global-chair.html)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-638"></a>
@@ -2131,7 +2137,9 @@ Co-Founder & Chief Revenue Officer, nSureAI
 
 Связанные события: [Welcome to Trust Inc.](programme-09.md#session-146) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Сооснователь и коммерческий директор nSureAI. Компания датирует его приход 2022 годом и специализируется на риске платёжного мошенничества. В собственном календаре nSureAI Подвен указан в программе панели ADFW «Welcome to Trust Inc.»; анонс не заменяет запись и не подтверждает присутствие.
+
+Персональные и профессиональные источники: [Руководство и история nSureAI](https://nsure.ai/about) · [Анонс работодателя](https://nsure.ai/events)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-099"></a>
@@ -3085,7 +3093,9 @@ Founder & CEO, Wand AI
 
 Связанные события: [The Agentic Age: Reinventing the Global Economy](programme-08.md#session-086) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Основатель и генеральный директор Wand AI. Платформа предназначена для работы агентов под контролем организации. В совместном объявлении 2025 года с Franklin Templeton среди целей названы инвестиционные исследования и операционная эффективность. Это подтверждает объявленное партнёрство этих компаний, но не результаты внедрения и не анонс ADFW.
+
+Персональные и профессиональные источники: [Профессиональный профиль основателя](https://councils.forbes.com/profile/Rotem-Alaluf-Founder-CEO-Wand-AI/a06aa8f6-b0e3-4be7-8c32-e41946d6d198) · [Совместное объявление Franklin Templeton](https://investors.franklintempleton.com/news-center/press-releases/press-release-details/2025/Franklin-Templeton-and-Wand-AI-Forge-Multi-Year-Strategic-Partnership-to-Advance-Agentic-AI-in-Asset-Management/default.aspx)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-546"></a>
