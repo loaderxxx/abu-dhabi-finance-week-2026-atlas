@@ -1687,7 +1687,9 @@ Organisations: [RippleX Partnerships](organisations-m-r.md#org-ripplex-partnersh
 
 Related events: [The Business of Tokenisation](programme-09.md#session-132) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Ripple identifies Oliver as vice president of RippleX Partnerships. Its own event recap records his work on fund issuance and distribution, with Ripple Treasury discussed as a possible route to corporate treasurers. A possible distribution channel is not a named launched fund or a new commitment made at ADFW.
+
+Individual and professional sources: [Ripple professional role and discussion](https://ripple.com/insights/ripple-swell-2026-recap/) · [Personal role announcement](https://www.linkedin.com/posts/brianroliver_im-thrilled-to-share-that-ive-joinedripple-activity-7388298151578796033--wS4)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-548"></a>

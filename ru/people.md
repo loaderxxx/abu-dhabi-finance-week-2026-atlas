@@ -10,15 +10,21 @@
 
 | Группа | Карточек | Есть индивидуальная ссылка |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 57 |
-| [G-L](people-g-l.md) | 167 | 58 |
-| [M-R](people-m-r.md) | 240 | 67 |
-| [S-Z](people-s-z.md) | 141 | 37 |
+| [A-F](people-a-f.md) | 239 | 58 |
+| [G-L](people-g-l.md) | 167 | 62 |
+| [M-R](people-m-r.md) | 240 | 72 |
+| [S-Z](people-s-z.md) | 141 | 39 |
 
 
-**219** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **112** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
+**231** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **124** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
 
 [Поисковый индекс CSV](../data/people-search.csv) · [Связи людей, организаций и событий](../data/entity-relations.csv)
+
+## Новые справки: токенизация и платёжные коридоры
+
+[Vibhor Mundhada](people-s-z.md#speaker-356) · [Roberto Mancone](people-m-r.md#speaker-423) · [Kaan Terzioglu](people-g-l.md#speaker-230) · [Joseph Lubin](people-g-l.md#speaker-475) · [Mo Ali Yusuf](people-m-r.md#speaker-584) · [Miriam Kiwan](people-m-r.md#speaker-457) · [Nicholas Cary](people-m-r.md#speaker-531) · [John Andrews](people-g-l.md#speaker-363) · [Yuji Kumagai](people-s-z.md#speaker-469) · [Marius Smith](people-m-r.md#speaker-633) · [Brian Oliver](people-a-f.md#speaker-436) · [Jake Moilanen](people-g-l.md#speaker-313)
+
+Сравнивайте регуляторный тест и подтверждённый оператором сервис как разные стадии: [BrokerX в песочнице ЦБ Иордании](https://www.cbj.gov.jo/EN/ListDetails/innovative__solutions_currently__in_Joregbox_Testing_environment/2439/5) и [коридор du Pay → GCash](https://www.du.ae/about/media-centre/newsdetail/du-Pay-and-GCash-Bring-Instant-Wallet-to-Wallet-Remittances). Для отслеживания контрагентов храните отдельно роли компаний: [сентябрьское сообщение MetaMask](https://metamask.com/news/metamask-next-chapter) разграничивает потребительскую платформу и протоколы и институциональное направление Consensys.
 
 ## Новые справки: доверие к ИИ и финансирование инфраструктуры
 

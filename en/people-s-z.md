@@ -1476,7 +1476,11 @@ Organisations: [NEOPAY](organisations-m-r.md#org-neopay)
 
 Related events: [The New Financial Giants. How Digital Operators Are Reshaping Finance](programme-09.md#session-147) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Chief executive of NEOPAY, a merchant payments company. Mashreq separately reports the prior majority-stake sale to an Arcapita–DgPays consortium. This gives context to the earlier professional relationship with fellow agenda speaker Ahmet Kayhan, not proof of a new NEOPAY–VEON agreement.
+
+Related person: [Ahmet Kayhan](people-a-f.md#speaker-390)
+
+Individual and professional sources: [NEOPAY leadership](https://www.neopay.ae/about-us) · [Mashreq transaction release](https://www.mashreq.com/en/uae/news/2025/january/mashreq-majority-stake-neopay/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-467"></a>
@@ -1762,7 +1766,9 @@ Organisations: [Startale](organisations-s-z.md#org-startale)
 
 Related events: [From Infrastructure to Application: Where Blockchain Is Delivering Value](programme-09.md#session-150) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Startale’s leadership page calls Kumagai Director of Strategic Partnerships, while ADFW credits him as Head of Soneium Protocol. The separate labels are retained rather than treated as identical titles. Startale documents Soneium’s mainnet as a project of its joint venture with Sony Group, not a new ADFW announcement.
+
+Individual and professional sources: [Startale leadership](https://startale.com/en/about-us) · [Soneium mainnet announcement](https://startale.com/en/blog/sony-block-solutions-labs-a-jv-between-sony-group-corporation-and-startale-group-celebrates-the-launch-of-soneium-mainnet-a-milestone-in-advancing-web3)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-174"></a>

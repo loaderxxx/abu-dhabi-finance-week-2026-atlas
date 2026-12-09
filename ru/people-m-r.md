@@ -564,7 +564,9 @@ Ethereum Institutional
 
 Связанные события: [The Business of Tokenisation](programme-09.md#session-132) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Ethereum Institutional указывает Смита сооснователем и отмечает его предыдущую работу с регулируемой криптоинфраструктурой. Организация описывает себя как отдельную НКО, возникшую при Ethereum Foundation, с задачей взаимодействия с институциональными участниками, а не управления базовым протоколом. Именно эта НКО указана в программе ADFW.
+
+Персональные и профессиональные источники: [Профиль команды Ethereum Institutional](https://www.ethereuminstitutional.org/people) · [Управление Ethereum Institutional](https://www.ethereuminstitutional.org/governance) · [Описание мандата организации](https://www.ethereuminstitutional.org/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-252"></a>
@@ -1264,7 +1266,9 @@ CEO, MEA & APAC, Confirmo
 
 Связанные события: [Stablecoins and the Business of Moving Money](programme-09.md#session-144) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Confirmo объявила Киван региональным гендиректором по Ближнему Востоку, Африке и Азиатско-Тихоокеанскому региону. Биография организатора связывает её мандат с расширением платёжных сервисов на стейблкоинах. В ADFW она указана на профильной панели; это не подтверждает доступность сервиса в каждой стране региона.
+
+Персональные и профессиональные источники: [Сообщение Confirmo о назначении](https://www.linkedin.com/posts/confirmo-group_please-join-us-in-welcoming-miriam-kiwan-activity-7495396825168777217-EkzG) · [Персональный профиль организатора](https://forbesmiddleeastevents.com/team-members/miriam-kiwan/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-584"></a>
@@ -1276,7 +1280,9 @@ Fuze
 
 Связанные события: [What Are the Business Opportunities in Digital Assets?](programme-09.md#session-137) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Fuze называет Мохаммеда Али Юсуфа, также известного как Мо Али Юсуф, генеральным директором и сооснователем. Центральный банк Иордании отдельно указывает BrokerX от Fuze в тестовой среде для банковских сервисов с виртуальными активами. Это доказательство масштаба теста, а не разрешение на неограниченную деятельность.
+
+Персональные и профессиональные источники: [Указание руководителя у Fuze](https://fuze.finance/blog/codebase-technologies-and-fuze) · [Карточка песочницы ЦБ Иордании](https://www.cbj.gov.jo/EN/ListDetails/innovative__solutions_currently__in_Joregbox_Testing_environment/2439/5)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-386"></a>
@@ -1764,7 +1770,9 @@ Co-founder and Vice Chairman, Blockchain.com
 
 Связанные события: [Markets Without Bells: When Wall Street Goes 24/7](programme-09.md#session-108) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Blockchain.com указывает Ника Кэри как сооснователя и вице-председателя. В биографии отраслевой конференции имя написано Nicolas Cary, а атлас сохраняет написание Nicholas из программы ADFW. Панель о круглосуточных рынках отражает взгляд поставщика инфраструктуры и не подтверждает изменение биржевых часов.
+
+Персональные и профессиональные источники: [Руководство Blockchain.com](https://www.blockchain.com/about) · [Биография Paris Blockchain Week](https://tickets.parisblockchainweek.com/2025/speaker/1646519/nicolas-cary)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-416"></a>
@@ -3003,7 +3011,9 @@ CEO, du Pay
 
 Связанные события: [The New Financial Giants. How Digital Operators Are Reshaping Finance](programme-09.md#session-147) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Генеральный директор du Pay. Телеком-группа указывает его в сообщении о переводах из приложения du Pay в кошельки GCash на Филиппинах. Это конкретный действующий коридор переводов, о котором сообщили отдельно от панели цифровых операторов ADFW.
+
+Персональные и профессиональные источники: [Сообщение du Pay и GCash](https://www.du.ae/about/media-centre/newsdetail/du-Pay-and-GCash-Bring-Instant-Wallet-to-Wallet-Remittances) · [Роль в du Pay](https://www.du.ae/about/media-centre/newsdetail/talabat-names-du-pay-digital-wallet-partner-for-riders-in-uae)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-211"></a>

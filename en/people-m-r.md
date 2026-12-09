@@ -564,7 +564,9 @@ Organisations: [Ethereum Institutional](organisations-a-f.md#org-ethereum-instit
 
 Related events: [The Business of Tokenisation](programme-09.md#session-132) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Ethereum Institutional identifies Smith as a co-founder and cites earlier work in regulated crypto infrastructure. The organisation describes itself as a separate nonprofit incubated at the Ethereum Foundation, focused on engagement with institutions rather than core protocol stewardship. The ADFW credit is for that nonprofit.
+
+Individual and professional sources: [Ethereum Institutional team biography](https://www.ethereuminstitutional.org/people) · [Ethereum Institutional governance](https://www.ethereuminstitutional.org/governance) · [Institutional mandate](https://www.ethereuminstitutional.org/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-252"></a>
@@ -1264,7 +1266,9 @@ Organisations: [Confirmo](organisations-a-f.md#org-confirmo) · [MEA & APAC, Con
 
 Related events: [Stablecoins and the Business of Moving Money](programme-09.md#session-144) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Confirmo announced Kiwan as regional CEO for the Middle East and Africa and Asia-Pacific. Her organiser biography links the remit to regional expansion in stablecoin payments. ADFW lists her on moving money with stablecoins; neither source establishes coverage in every jurisdiction she oversees.
+
+Individual and professional sources: [Confirmo company announcement](https://www.linkedin.com/posts/confirmo-group_please-join-us-in-welcoming-miriam-kiwan-activity-7495396825168777217-EkzG) · [Individual organiser profile](https://forbesmiddleeastevents.com/team-members/miriam-kiwan/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-584"></a>
@@ -1276,7 +1280,9 @@ Organisations: [Fuze](organisations-a-f.md#org-fuze)
 
 Related events: [What Are the Business Opportunities in Digital Assets?](programme-09.md#session-137) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Fuze names Mohammed Ali Yusuf, also known as Mo Ali Yusuf, as CEO and co-founder. Jordan’s central bank independently lists Fuze’s BrokerX in a testing environment for bank distribution of virtual asset services. A sandbox entry demonstrates the scope of a test, not permission for unrestricted operation.
+
+Individual and professional sources: [Fuze executive identification](https://fuze.finance/blog/codebase-technologies-and-fuze) · [Central Bank of Jordan sandbox entry](https://www.cbj.gov.jo/EN/ListDetails/innovative__solutions_currently__in_Joregbox_Testing_environment/2439/5)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-386"></a>
@@ -1764,7 +1770,9 @@ Organisations: [Blockchain.com](organisations-a-f.md#org-blockchain-com)
 
 Related events: [Markets Without Bells: When Wall Street Goes 24/7](programme-09.md#session-108) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Blockchain.com identifies Nic Cary as co-founder and vice chairman; a conference biography renders the name as Nicolas Cary. The atlas retains the ADFW spelling Nicholas. The 24/7 markets listing shows an infrastructure-industry perspective rather than exchange-hours changes.
+
+Individual and professional sources: [Blockchain.com leadership](https://www.blockchain.com/about) · [Paris Blockchain Week biography](https://tickets.parisblockchainweek.com/2025/speaker/1646519/nicolas-cary)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-416"></a>
@@ -3003,7 +3011,9 @@ Organisations: [du Pay](organisations-a-f.md#org-du-pay)
 
 Related events: [The New Financial Giants. How Digital Operators Are Reshaping Finance](programme-09.md#session-147) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Chief executive of du Pay. The telecom group identifies him in its announcement of a UAE-to-Philippines transfer service from the du Pay app to GCash wallets. This is a named existing corridor, separate from the ADFW digital-operators panel.
+
+Individual and professional sources: [du Pay–GCash announcement](https://www.du.ae/about/media-centre/newsdetail/du-Pay-and-GCash-Bring-Instant-Wallet-to-Wallet-Remittances) · [du Pay business role](https://www.du.ae/about/media-centre/newsdetail/talabat-names-du-pay-digital-wallet-partner-for-riders-in-uae)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-211"></a>

@@ -1476,7 +1476,11 @@ CEO, NEOPAY
 
 Связанные события: [The New Financial Giants. How Digital Operators Are Reshaping Finance](programme-09.md#session-147) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Генеральный директор NEOPAY, компании платёжных сервисов для бизнеса. Mashreq отдельно сообщал о продаже контрольной доли консорциуму Arcapita и DgPays. Это объясняет прежнюю профессиональную связь с другим спикером Ахметом Кайханом, но не подтверждает новое соглашение NEOPAY с VEON.
+
+Связанная карточка: [Ahmet Kayhan](people-a-f.md#speaker-390)
+
+Персональные и профессиональные источники: [Руководство NEOPAY](https://www.neopay.ae/about-us) · [Сообщение Mashreq о сделке](https://www.mashreq.com/en/uae/news/2025/january/mashreq-majority-stake-neopay/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-467"></a>
@@ -1762,7 +1766,9 @@ Head of Soneium Protocol, Startale
 
 Связанные события: [From Infrastructure to Application: Where Blockchain Is Delivering Value](programme-09.md#session-150) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** В списке руководства Startale Кумагаи указан директором по стратегическому партнёрству, а в ADFW руководителем направления протокола Soneium. Это разные формулировки источников, и атлас сохраняет обе. Startale отдельно документирует запуск основной сети Soneium совместным предприятием с Sony Group, а не новый анонс ADFW.
+
+Персональные и профессиональные источники: [Руководство Startale](https://startale.com/en/about-us) · [Сообщение о запуске основной сети Soneium](https://startale.com/en/blog/sony-block-solutions-labs-a-jv-between-sony-group-corporation-and-startale-group-celebrates-the-launch-of-soneium-mainnet-a-milestone-in-advancing-web3)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-174"></a>

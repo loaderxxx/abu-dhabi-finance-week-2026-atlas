@@ -1028,7 +1028,9 @@ Founder & CTO, Ironlight
 
 Связанные события: [The Business of Tokenisation](programme-09.md#session-132) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Сооснователь и технический директор Ironlight. В биографии команды указан его опыт разработки торговых систем в IBM. Ironlight занимается инфраструктурой токенизированных активов; отдельная форма D/A в SEC указывает Муиланена от Ironlight Group Inc. Наличие формы не означает одобрение платформы регулятором.
+
+Персональные и профессиональные источники: [Биография команды Ironlight](https://ironlight.io/about) · [Раскрытие в SEC](https://www.sec.gov/Archives/edgar/data/1960430/000196043024000002/xslFormDX08/primary_doc.xml)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-111"></a>
@@ -1356,7 +1358,9 @@ CFO, Ledger
 
 Связанные события: [Cybersecurity and Privacy in the Tokenized and AI Era](programme-09.md#session-145) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Ledger объявила Эндрюса финансовым директором одновременно с открытием офиса в Нью-Йорке. Там же указано, что прежде он отвечал за рынки капитала и отношения с инвесторами в Circle. На панели ADFW о безопасности он указан как финансовый руководитель Ledger, а не инженер по безопасности.
+
+Персональные и профессиональные источники: [Сообщение Ledger о назначении](https://www.ledger.com/blog-nyc-office-new-cfo)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-118"></a>
@@ -1541,7 +1545,9 @@ Co-Founder of Ethereum, CEO of MetaMask and Executive Chairman of Consensys, Con
 
 Связанные события: [What Will the Global Economy Look Like in 2050?](programme-07.md#session-031) (Было в программе; неизвестно, выступал ли) · [What It Takes To Build Technology That Changes The World](programme-08.md#session-087) (Было в программе; неизвестно, выступал ли) · [The Power of Many: Evolving an Ecosystem](programme-09.md#session-109) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Сооснователь Ethereum. В сообщении MetaMask от сентября 2026 года Любин назван председателем и гендиректором MetaMask и исполнительным председателем выделенной Consensys, где остаются протоколы и инфраструктура для организаций. Датированный источник позволяет отличить текущие должности от формулировок в более старых биографиях.
+
+Персональные и профессиональные источники: [Датированное сообщение Любина в MetaMask](https://metamask.com/news/metamask-next-chapter) · [Биография основателя Consensys](https://consensys.com/about/joseph-lubin-founder-of-consensys)  
 Источники роли / события: [Подборка карточек ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-785"></a>
@@ -1607,7 +1613,9 @@ Group CEO, VEON
 
 Связанные события: [Connected Power: Technology in a Fragmented World](programme-09.md#session-105) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Генеральный директор группы VEON и член её совета директоров. VEON датирует назначение июнем 2021 года; биография GSMA подтверждает его опыт в связи и цифровых услугах. В программе ADFW он указан от руководства группы, а не как держатель финансовой лицензии или оператор конкретного кошелька.
+
+Персональные и профессиональные источники: [Биография VEON](https://www.veon.com/we-are-veon/leadership/kaan-terzioglu) · [Биография GSMA](https://www.gsma.com/about-us/gsma_people/kaan-terzioglu-2/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-219"></a>

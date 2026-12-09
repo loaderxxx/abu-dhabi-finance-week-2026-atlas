@@ -1687,7 +1687,9 @@ VP, RippleX Partnerships
 
 Связанные события: [The Business of Tokenisation](programme-09.md#session-132) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Ripple указывает Оливера вице-президентом по партнёрствам RippleX. В отчёте о своём мероприятии компания описывает его работу с выпуском и дистрибуцией токенизированных фондов, где Ripple Treasury рассматривался как возможный канал для корпоративных казначейств. Возможный канал не означает запуск фонда или обязательство с ADFW.
+
+Персональные и профессиональные источники: [Роль и обсуждение по данным Ripple](https://ripple.com/insights/ripple-swell-2026-recap/) · [Личное сообщение о назначении](https://www.linkedin.com/posts/brianroliver_im-thrilled-to-share-that-ive-joinedripple-activity-7388298151578796033--wS4)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-548"></a>

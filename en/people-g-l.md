@@ -1028,7 +1028,9 @@ Organisations: [Ironlight](organisations-g-l.md#org-ironlight)
 
 Related events: [The Business of Tokenisation](programme-09.md#session-132) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Co-founder and CTO of Ironlight, whose team biography cites his prior enterprise trading systems work at IBM. Ironlight focuses on tokenised asset infrastructure; a separate SEC Form D/A names Moilanen for Ironlight Group Inc. A disclosure filing is not an SEC endorsement of the platform.
+
+Individual and professional sources: [Ironlight team biography](https://ironlight.io/about) · [SEC filing](https://www.sec.gov/Archives/edgar/data/1960430/000196043024000002/xslFormDX08/primary_doc.xml)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-111"></a>
@@ -1356,7 +1358,9 @@ Organisations: [Ledger](organisations-g-l.md#org-ledger)
 
 Related events: [Cybersecurity and Privacy in the Tokenized and AI Era](programme-09.md#session-145) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Ledger announced Andrews as chief financial officer alongside the opening of a New York office. The release identifies his previous capital markets and investor relations role at Circle. His ADFW credit is a Ledger finance role on a security-themed panel, not identification as a security engineer.
+
+Individual and professional sources: [Ledger appointment release](https://www.ledger.com/blog-nyc-office-new-cfo)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-118"></a>
@@ -1541,7 +1545,9 @@ Organisations: [Consensys](organisations-a-f.md#org-consensys) · [Consensys and
 
 Related events: [What Will the Global Economy Look Like in 2050?](programme-07.md#session-031) (Past listing; attendance unverified) · [What It Takes To Build Technology That Changes The World](programme-08.md#session-087) (Past listing; attendance unverified) · [The Power of Many: Evolving an Ecosystem](programme-09.md#session-109) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Ethereum co-founder. In a dated September 2026 announcement, MetaMask identified Lubin as its chairman and CEO and executive chairman of the newly separate Consensys, which continues its protocol and institutional infrastructure work. The announcement distinguishes the current roles from older founder bios.
+
+Individual and professional sources: [Dated first-person MetaMask announcement](https://metamask.com/news/metamask-next-chapter) · [Consensys founder biography](https://consensys.com/about/joseph-lubin-founder-of-consensys)  
 Role and event evidence: [Selected ADFW cards](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-785"></a>
@@ -1607,7 +1613,9 @@ Organisations: [Veon](organisations-s-z.md#org-veon)
 
 Related events: [Connected Power: Technology in a Fragmented World](programme-09.md#session-105) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Group chief executive and director of VEON. The company dates his group CEO role to June 2021; GSMA documents his background in connectivity and digital services. The ADFW listing is for VEON group leadership, not a financial-services licence or operating responsibility for a specific wallet.
+
+Individual and professional sources: [VEON biography](https://www.veon.com/we-are-veon/leadership/kaan-terzioglu) · [GSMA biography](https://www.gsma.com/about-us/gsma_people/kaan-terzioglu-2/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-219"></a>

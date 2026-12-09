@@ -10,15 +10,21 @@ Find a name in its alphabetical range. Every linked name opens its own card; ali
 
 | Range | Cards | Has individual link |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 57 |
-| [G-L](people-g-l.md) | 167 | 58 |
-| [M-R](people-m-r.md) | 240 | 67 |
-| [S-Z](people-s-z.md) | 141 | 37 |
+| [A-F](people-a-f.md) | 239 | 58 |
+| [G-L](people-g-l.md) | 167 | 62 |
+| [M-R](people-m-r.md) | 240 | 72 |
+| [S-Z](people-s-z.md) | 141 | 39 |
 
 
-**219** cards link to individual pages, including **119** Milken-listed profiles and **112** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
+**231** cards link to individual pages, including **119** Milken-listed profiles and **124** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
 
 [Searchable index CSV](../data/people-search.csv) · [Person–organisation–event relations](../data/entity-relations.csv)
+
+## New research: tokenisation and payment corridors
+
+[Vibhor Mundhada](people-s-z.md#speaker-356) · [Roberto Mancone](people-m-r.md#speaker-423) · [Kaan Terzioglu](people-g-l.md#speaker-230) · [Joseph Lubin](people-g-l.md#speaker-475) · [Mo Ali Yusuf](people-m-r.md#speaker-584) · [Miriam Kiwan](people-m-r.md#speaker-457) · [Nicholas Cary](people-m-r.md#speaker-531) · [John Andrews](people-g-l.md#speaker-363) · [Yuji Kumagai](people-s-z.md#speaker-469) · [Marius Smith](people-m-r.md#speaker-633) · [Brian Oliver](people-a-f.md#speaker-436) · [Jake Moilanen](people-g-l.md#speaker-313)
+
+Keep a regulator’s test and an operator-reported service at different stages: compare [BrokerX in the Jordan central bank’s sandbox](https://www.cbj.gov.jo/EN/ListDetails/innovative__solutions_currently__in_Joregbox_Testing_environment/2439/5) with the [du Pay → GCash corridor](https://www.du.ae/about/media-centre/newsdetail/du-Pay-and-GCash-Bring-Instant-Wallet-to-Wallet-Remittances). Keep company mandates separate too: [MetaMask’s September announcement](https://metamask.com/news/metamask-next-chapter) distinguishes the consumer operation from Consensys’s protocol and institutional business.
 
 ## New research: AI trust and infrastructure finance
 
