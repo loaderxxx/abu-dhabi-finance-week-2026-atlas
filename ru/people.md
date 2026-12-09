@@ -10,15 +10,21 @@
 
 | Группа | Карточек | Есть индивидуальная ссылка |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 56 |
-| [G-L](people-g-l.md) | 167 | 57 |
-| [M-R](people-m-r.md) | 240 | 60 |
-| [S-Z](people-s-z.md) | 141 | 34 |
+| [A-F](people-a-f.md) | 239 | 57 |
+| [G-L](people-g-l.md) | 167 | 58 |
+| [M-R](people-m-r.md) | 240 | 67 |
+| [S-Z](people-s-z.md) | 141 | 37 |
 
 
-**207** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **100** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
+**219** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **112** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
 
 [Поисковый индекс CSV](../data/people-search.csv) · [Связи людей, организаций и событий](../data/entity-relations.csv)
+
+## Новые справки: доверие к ИИ и финансирование инфраструктуры
+
+[H.E. Rashed Abdulkarim Al Blooshi](people-m-r.md#speaker-031) · [Raj Agrawal](people-m-r.md#speaker-198) · [Dr. Horst Simon](people-g-l.md#speaker-212) · [Prof. Peter Zemsky](people-m-r.md#speaker-241) · [Paul Brumpton](people-m-r.md#speaker-374) · [Naqash Tahir](people-m-r.md#speaker-397) · [Max Davis](people-m-r.md#speaker-409) · [Sara Molina Pérez-Tomé](people-s-z.md#speaker-462) · [Victoria Ferres](people-s-z.md#speaker-467) · [Fatema Al Nuaimi](people-a-f.md#speaker-448) · [Renato Leite Monteiro](people-m-r.md#speaker-646) · [Tarek Sultan](people-s-z.md#speaker-061)
+
+Два ориентира для исследований: [ADIA Lab](https://www.adialab.ae/symposium-2026) отдельно заявляет исследовательские задачи на регуляторной отчётности, ончейн-рынках и финансовых прогнозах; [UCL и RealAssetX](https://www.ucl.ac.uk/news/2023/oct/new-centre-address-sustainable-development-challenges-real-estate) отдельно документируют совместный исследовательский центр для задач недвижимости. [Панель о доверии](programme-09.md#session-129) и [панель об инвестиционной инфраструктуре](programme-07.md#session-042) помогают найти нужные роли, но не подтверждают новые альянсы.
 
 ## Новые справки: космос, вода и климатические финансы
 

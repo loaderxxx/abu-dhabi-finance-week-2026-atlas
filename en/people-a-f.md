@@ -2894,7 +2894,9 @@ Organisations: [ADNOC Gas](organisations-a-f.md#org-adnoc-gas)
 
 Related events: [The Power Behind AI: Closing the Electricity Gap](programme-07.md#session-037) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** ADNOC Gas identifies Fatema Mohamed Al Nuaimi as chief executive. Its governance pages document her experience across the gas industry, consistent with the company's remit in gas processing and sales. Her ADFW credit is an operator's perspective rather than a commitment to provide power or fuel to any specific digital project.
+
+Individual and professional sources: [ADNOC Gas executive profile](https://adnocgas.ae/en/our-company/executive-management) · [ADNOC Gas board biography](https://www.adnocgas.ae/en/our-company/board-of-directors)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-583"></a>

@@ -358,7 +358,9 @@ Organisations: [Pérez-Llorca](organisations-m-r.md#org-perez-llorca)
 
 Related events: [The Future of Trust](programme-09.md#session-129) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Partner in Pérez-Llorca’s Legal Tech and Digital Transformation practice since 2025. The firm’s individual profile and appointment announcement establish her legal technology and operating-change focus. ADFW lists her on trust alongside lab and telecom representatives, not as the author of a common standard.
+
+Individual and professional sources: [Pérez-Llorca individual biography](https://www.perezllorca.com/en/lawyer/sara-molina-perez-tome/) · [Partner appointment](https://www.perezllorca.com/en/news/press-release/perez-llorca-strengthens-its-commitment-to-innovation-with-the-appointment-of-sara-molina-perez-tome-as-partner/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-686"></a>
@@ -1138,7 +1140,9 @@ Organisations: [Agility](organisations-a-f.md#org-agility)
 
 Related events: [Re-building the Framework of Global Trade](programme-07.md#session-044) (Past listing; attendance unverified) · [How to Know When Growth Deserves Capital](programme-08.md#session-073) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Chairman of Agility, which identifies itself as an Abu Dhabi Securities Exchange-listed owner, operator and long-term investor. This mix distinguishes Agility's role from a pure fund or a regulator. The ADFW programme links him to two separate discussions without establishing a particular allocation.
+
+Individual and professional sources: [Agility individual biography](https://agility.com/tarek-sultan/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-747"></a>
@@ -1484,7 +1488,9 @@ Organisations: [Morgan Lewis](organisations-m-r.md#org-morgan-lewis)
 
 Related events: [Tokenisation on Trial](programme-09.md#session-123) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Dubai investment management partner at Morgan Lewis. The firm describes advisory work on structuring and regulatory matters, including a proposed blockchain and digital-asset expansion into ADGM. The wording describes advisory work rather than license approval or a live deployment.
+
+Individual and professional sources: [Morgan Lewis lawyer biography](https://www.morganlewis.com/bios/victoriaferres) · [Dubai partner announcement](https://www.morganlewis.com/news/2025/12/morgan-lewis-strengthens-middle-east-practice-with-investment-management-partner-victoria-ferres)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-170"></a>

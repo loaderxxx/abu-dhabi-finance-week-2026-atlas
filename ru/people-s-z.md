@@ -358,7 +358,9 @@ Partner, Pérez-Llorca
 
 Связанные события: [The Future of Trust](programme-09.md#session-129) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** С 2025 года партнёр практики юридических технологий и цифровой трансформации Pérez-Llorca. Профиль и объявление фирмы подтверждают её специализацию в технологиях для юридических команд и изменении их процессов. В программе ADFW она указана на панели о доверии вместе с представителями лаборатории и телекома, но это не подтверждает создание общего стандарта.
+
+Персональные и профессиональные источники: [Персональная биография Pérez-Llorca](https://www.perezllorca.com/en/lawyer/sara-molina-perez-tome/) · [Назначение партнёром](https://www.perezllorca.com/en/news/press-release/perez-llorca-strengthens-its-commitment-to-innovation-with-the-appointment-of-sara-molina-perez-tome-as-partner/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-686"></a>
@@ -1138,7 +1140,9 @@ Chairman, Agility
 
 Связанные события: [Re-building the Framework of Global Trade](programme-07.md#session-044) (Было в программе; неизвестно, выступал ли) · [How to Know When Growth Deserves Capital](programme-08.md#session-073) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Председатель Agility. Компания указывает, что её акции торгуются на бирже Абу-Даби и что она одновременно владеет бизнесами, управляет ими и инвестирует на длительный срок. Это не просто фонд и не регулятор. Программа ADFW связывает его с двумя дискуссиями, но не подтверждает конкретное решение о вложении.
+
+Персональные и профессиональные источники: [Персональная биография Agility](https://agility.com/tarek-sultan/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-747"></a>
@@ -1484,7 +1488,9 @@ Partner, Morgan Lewis
 
 Связанные события: [Tokenisation on Trial](programme-09.md#session-123) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Партнёр по инвестиционному управлению Morgan Lewis в Дубае. Фирма описывает её работу со структурированием и регулированием, включая консультации по планировавшемуся выходу блокчейн-проекта и цифровых активов в ADGM. Это описание юридического мандата, не подтверждение лицензии или внедрения.
+
+Персональные и профессиональные источники: [Биография юриста Morgan Lewis](https://www.morganlewis.com/bios/victoriaferres) · [Сообщение о партнёре в Дубае](https://www.morganlewis.com/news/2025/12/morgan-lewis-strengthens-middle-east-practice-with-investment-management-partner-victoria-ferres)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-170"></a>

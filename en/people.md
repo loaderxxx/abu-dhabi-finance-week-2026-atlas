@@ -10,15 +10,21 @@ Find a name in its alphabetical range. Every linked name opens its own card; ali
 
 | Range | Cards | Has individual link |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 56 |
-| [G-L](people-g-l.md) | 167 | 57 |
-| [M-R](people-m-r.md) | 240 | 60 |
-| [S-Z](people-s-z.md) | 141 | 34 |
+| [A-F](people-a-f.md) | 239 | 57 |
+| [G-L](people-g-l.md) | 167 | 58 |
+| [M-R](people-m-r.md) | 240 | 67 |
+| [S-Z](people-s-z.md) | 141 | 37 |
 
 
-**207** cards link to individual pages, including **119** Milken-listed profiles and **100** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
+**219** cards link to individual pages, including **119** Milken-listed profiles and **112** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
 
 [Searchable index CSV](../data/people-search.csv) · [Person–organisation–event relations](../data/entity-relations.csv)
+
+## New research: AI trust and infrastructure finance
+
+[H.E. Rashed Abdulkarim Al Blooshi](people-m-r.md#speaker-031) · [Raj Agrawal](people-m-r.md#speaker-198) · [Dr. Horst Simon](people-g-l.md#speaker-212) · [Prof. Peter Zemsky](people-m-r.md#speaker-241) · [Paul Brumpton](people-m-r.md#speaker-374) · [Naqash Tahir](people-m-r.md#speaker-397) · [Max Davis](people-m-r.md#speaker-409) · [Sara Molina Pérez-Tomé](people-s-z.md#speaker-462) · [Victoria Ferres](people-s-z.md#speaker-467) · [Fatema Al Nuaimi](people-a-f.md#speaker-448) · [Renato Leite Monteiro](people-m-r.md#speaker-646) · [Tarek Sultan](people-s-z.md#speaker-061)
+
+Two research leads: [ADIA Lab](https://www.adialab.ae/symposium-2026) separately lists research using regulatory filings, on-chain markets and forecasting, while [UCL and RealAssetX](https://www.ucl.ac.uk/news/2023/oct/new-centre-address-sustainable-development-challenges-real-estate) separately document a joint real-estate research centre. The [trust panel](programme-09.md#session-129) and [infrastructure panel](programme-07.md#session-042) map professional roles, not new alliances.
 
 ## New research: space, water and climate finance
 

@@ -807,7 +807,9 @@ Legal Director, Al Tamimi & Co
 
 Связанные события: [Tokenisation on Trial](programme-09.md#session-123) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Юридический директор практики разрешения споров Al Tamimi & Company и руководитель направления споров по цифровым активам. Фирма указывает опыт трансграничного возврата активов, в том числе криптовалютное дело в Апелляционном суде DIFC. Запись о панели по токенизации не является судебным решением или общей юридической рекомендацией.
+
+Персональные и профессиональные источники: [Биография юриста Al Tamimi](https://www.tamimi.com/find-a-lawyer/max-davis/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-133"></a>
@@ -1680,7 +1682,9 @@ MD, Real Asset X, PGIM
 
 Связанные события: [The New Investment Economics of Intelligent Society](programme-07.md#session-042) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** PGIM описывает работу Тахира с технологиями для недвижимости. UCL отдельно указывает его в сообщении о сотрудничестве с RealAssetX, где объединены команды информатики и исследований городской среды. У UCL есть конкретный подтверждённый прецедент сотрудничества, но это не новое партнёрство, объявленное PGIM на ADFW.
+
+Персональные и профессиональные источники: [Персональная биография PGIM](https://www.pgim.com/us/en/individual/about-us/biographies/real-estate/naqash-tahir) · [Сообщение UCL о RealAssetX](https://www.ucl.ac.uk/news/2023/oct/new-centre-address-sustainable-development-challenges-real-estate)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-640"></a>
@@ -2153,7 +2157,9 @@ Partner, White & Case LLP
 
 Связанные события: [The Robotics Reckoning](programme-09.md#session-126) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** White & Case указывает Брамптона партнёром в Лондоне, специализирующимся на международном арбитраже. Его роль в дискуссии ADFW о робототехнике относится к правовой стороне споров, а не к разработке роботов. Появление в афише не означает решения по спору или соглашения с другими участниками.
+
+Персональные и профессиональные источники: [Биография White & Case](https://www.whitecase.com/people/paul-brumpton)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-119"></a>
@@ -2488,7 +2494,9 @@ Professor of Strategy and Innovation, INSEAD
 
 Связанные события: [The Vanishing Judgment](programme-09.md#session-128) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Профессор стратегии и инноваций INSEAD, ранее заместитель декана и декан по инновациям. В профиле школы указаны его программы для руководителей о стратегии при развитии ИИ и цифровых изменениях. На сессии ADFW об экспертном суждении он указан в академической роли; афиша не передаёт его выводы.
+
+Персональные и профессиональные источники: [Профиль преподавателя INSEAD](https://www.insead.edu/faculty/peter-zemsky)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-092"></a>
@@ -2583,7 +2591,9 @@ Partner, Global Head of Real Assets, KKR
 
 Связанные события: [Plugged In - A conversation with KKR](programme-07.md#session-041) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Руководитель глобального направления реальных активов KKR. Фирма относит к его мандату недвижимость, инфраструктуру и энергетику и указывает, что он пришёл в KKR в 2006 году. В программе ADFW он представлен со стороны управляющего активами; вложение в местный проект не подтверждено.
+
+Персональные и профессиональные источники: [Биография KKR](https://www.kkr.com/about/our-people/raj-agrawal)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-186"></a>
@@ -2685,7 +2695,9 @@ CEO, ADGM Registration Authority
 
 Связанные события: [Welcome to the 2026 Global Markets Summit](programme-07.md#session-015) (Было в программе; неизвестно, выступал ли) · [The UAE: A Global Hub for Climate Finance](programme-10.md#session-153) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Генеральный директор Регистрационного управления ADGM; ADGM объявил о назначении в июне 2025 года. В его мандате, по биографии ADGM, развитие управления и результаты его регуляторной работы. Роль регистрации в программе не означает одобрение со стороны Управления по регулированию финансовых услуг ADGM.
+
+Персональные и профессиональные источники: [Профиль руководства ADGM](https://www.adgm.com/about/leadership) · [Сообщение ADGM о назначении](https://www.adgm.com/media/announcements/adgm-board-appoints-rashed-al-blooshi-as-ceo-of-the-ra)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-536"></a>
@@ -2779,7 +2791,9 @@ Etisalat
 
 Связанные события: [The Future of Trust](programme-09.md#session-129) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Профиль мероприятия Oxford Internet Institute называет Монтейру вице-президентом юридического подразделения e& по вопросам приватности, данных, ИИ и интеллектуальной собственности. У KU Leuven есть отдельная персональная биография. Пометка Etisalat в программе ADFW указывает на отраслевую, а не государственную или сертификационную роль.
+
+Персональные и профессиональные источники: [Профиль мероприятия Oxford Internet Institute](https://connectedlife.oii.ox.ac.uk/people/renato-leite-monteiro/) · [Биография KU Leuven](https://www.law.kuleuven.be/ai-summer-school/5-years-celebration/bio-book-launch/renato-leite)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-461"></a>

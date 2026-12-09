@@ -807,7 +807,9 @@ Organisations: [Al Tamimi & Co](organisations-a-f.md#org-al-tamimi-co)
 
 Related events: [Tokenisation on Trial](programme-09.md#session-123) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Legal director in Al Tamimi & Company’s dispute-resolution practice and lead of its digital-asset disputes work. His firm records experience in cross-border asset recovery, including a cryptocurrency recovery case before the DIFC Court of Appeal. The ADFW tokenisation line-up is not a ruling or a source of general legal advice.
+
+Individual and professional sources: [Al Tamimi lawyer biography](https://www.tamimi.com/find-a-lawyer/max-davis/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-133"></a>
@@ -1680,7 +1682,9 @@ Organisations: [PGIM](organisations-m-r.md#org-pgim)
 
 Related events: [The New Investment Economics of Intelligent Society](programme-07.md#session-042) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** PGIM profiles Tahir for his real estate technology work. UCL separately names him in its announcement of a RealAssetX alliance for research with computer science and built environment teams. The archived UCL announcement provides a concrete collaboration precedent, not evidence that PGIM announced a new partnership at ADFW.
+
+Individual and professional sources: [PGIM individual biography](https://www.pgim.com/us/en/individual/about-us/biographies/real-estate/naqash-tahir) · [UCL–RealAssetX announcement](https://www.ucl.ac.uk/news/2023/oct/new-centre-address-sustainable-development-challenges-real-estate)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-640"></a>
@@ -2153,7 +2157,9 @@ Organisations: [White & Case LLP](organisations-s-z.md#org-white-case-llp)
 
 Related events: [The Robotics Reckoning](programme-09.md#session-126) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** White & Case identifies Brumpton as a London partner working in international arbitration. His firm biography distinguishes dispute work from the engineering discipline of the robotics session where ADFW lists him. The credit does not imply a judgment or agreement involving another panel participant.
+
+Individual and professional sources: [White & Case biography](https://www.whitecase.com/people/paul-brumpton)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-119"></a>
@@ -2488,7 +2494,9 @@ Organisations: [INSEAD](organisations-g-l.md#org-insead)
 
 Related events: [The Vanishing Judgment](programme-09.md#session-128) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** INSEAD’s chaired professor of strategy and innovation and former deputy dean and dean of innovation. His faculty profile identifies executive teaching on strategy in the age of AI and digital disruption. The ADFW judgment session is listed under this academic role; the agenda is not a transcript of his conclusions.
+
+Individual and professional sources: [INSEAD faculty profile](https://www.insead.edu/faculty/peter-zemsky)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-092"></a>
@@ -2583,7 +2591,9 @@ Organisations: [KKR](organisations-g-l.md#org-kkr) · [Global Head of Real Asset
 
 Related events: [Plugged In - A conversation with KKR](programme-07.md#session-041) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Global head of real assets at KKR. Its executive profile places real estate, infrastructure and energy in his remit and dates his start at KKR to 2006. The ADFW listing provides asset-manager context; it does not identify a KKR allocation to a local project.
+
+Individual and professional sources: [KKR executive biography](https://www.kkr.com/about/our-people/raj-agrawal)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-186"></a>
@@ -2685,7 +2695,9 @@ Organisations: [ADGM Registration Authority](organisations-a-f.md#org-adgm-regis
 
 Related events: [Welcome to the 2026 Global Markets Summit](programme-07.md#session-015) (Past listing; attendance unverified) · [The UAE: A Global Hub for Climate Finance](programme-10.md#session-153) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Chief executive of the ADGM Registration Authority, whose appointment ADGM announced in June 2025. ADGM describes his remit as the authority’s regulatory performance and strategic development. The programme credits that registration role; it should not be confused with approval from ADGM’s Financial Services Regulatory Authority.
+
+Individual and professional sources: [ADGM leadership profile](https://www.adgm.com/about/leadership) · [ADGM appointment](https://www.adgm.com/media/announcements/adgm-board-appoints-rashed-al-blooshi-as-ceo-of-the-ra)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-536"></a>
@@ -2779,7 +2791,9 @@ Organisations: [Etisalat](organisations-a-f.md#org-etisalat)
 
 Related events: [The Future of Trust](programme-09.md#session-129) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Oxford Internet Institute’s event site identifies Monteiro as e& vice president in legal, covering privacy, data protection, AI and intellectual property. KU Leuven provides a separate individual biography. The ADFW programme's Etisalat credit is an industry role, not a governmental or certification authority.
+
+Individual and professional sources: [Oxford Internet Institute speaker profile](https://connectedlife.oii.ox.ac.uk/people/renato-leite-monteiro/) · [KU Leuven speaker biography](https://www.law.kuleuven.be/ai-summer-school/5-years-celebration/bio-book-launch/renato-leite)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-461"></a>

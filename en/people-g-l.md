@@ -752,7 +752,9 @@ Organisations: [ADIA Lab](organisations-a-f.md#org-adia-lab)
 
 Related events: [The Future of Trust](programme-09.md#session-129) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Inaugural director of ADIA Lab, whose biography describes his background in parallel computing for large scientific problems. The Lab’s own 2026 symposium lists AI research on regulatory filings, on-chain markets and financial forecasting. This is a research agenda, not an ADIA investment policy or endorsement of a model.
+
+Individual and professional sources: [ADIA Lab leadership biography](https://www.adialab.ae/advisory-board) · [ADIA Lab symposium agenda](https://www.adialab.ae/symposium-2026)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-188"></a>

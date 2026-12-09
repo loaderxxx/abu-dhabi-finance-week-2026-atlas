@@ -2894,7 +2894,9 @@ Chief Executive Officer, ADNOC Gas
 
 Связанные события: [The Power Behind AI: Closing the Electricity Gap](programme-07.md#session-037) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** ADNOC Gas указывает Фатему Мохамед Аль-Нуайми своим генеральным директором. Корпоративные страницы подтверждают её опыт в газовой отрасли; компания занимается переработкой и продажей газа. На ADFW она представляет оператора, но это не означает обязательств поставить энергию или топливо для конкретного цифрового проекта.
+
+Персональные и профессиональные источники: [Профиль руководства ADNOC Gas](https://adnocgas.ae/en/our-company/executive-management) · [Биография совета ADNOC Gas](https://www.adnocgas.ae/en/our-company/board-of-directors)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-583"></a>
