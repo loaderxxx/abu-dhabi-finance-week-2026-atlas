@@ -10,15 +10,21 @@
 
 | Группа | Карточек | Есть индивидуальная ссылка |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 50 |
-| [G-L](people-g-l.md) | 167 | 47 |
-| [M-R](people-m-r.md) | 240 | 47 |
+| [A-F](people-a-f.md) | 239 | 51 |
+| [G-L](people-g-l.md) | 167 | 52 |
+| [M-R](people-m-r.md) | 240 | 52 |
 | [S-Z](people-s-z.md) | 141 | 30 |
 
 
-**174** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **67** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
+**185** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **78** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
 
 [Поисковый индекс CSV](../data/people-search.csv) · [Связи людей, организаций и событий](../data/entity-relations.csv)
+
+## Новые справки: финтех и платёжная инфраструктура
+
+[Murat Cagri Suzer](people-m-r.md#speaker-128) · [Paul Kayrouz](people-m-r.md#speaker-459) · [Ahmet Kayhan](people-a-f.md#speaker-390) · [Matthias Büchler](people-m-r.md#speaker-367) · [Khurram Hilal](people-g-l.md#speaker-324) · [Henrik Raber](people-g-l.md#speaker-589) · [Hasan Fardan Al Fardan](people-g-l.md#speaker-173) · [Leiming Chen](people-g-l.md#speaker-147) · [Ludovic Nobili](people-g-l.md#speaker-149) · [Nameer Khan](people-m-r.md#speaker-282) · [Michael Roberts](people-m-r.md#speaker-047)
+
+Обратите внимание на разницу между [панелью о международном росте](programme-09.md#session-116) и реальным регуляторным событием: Ant International сообщила о двух лицензиях ЦБ ОАЭ ещё 14 октября, до форума. А в [панели цифровых операторов](programme-09.md#session-147) у VEON и NEOPAY есть конкретная профессиональная связь через предыдущую работу Ахмета Кайхана; это не подтверждает новой сделки.
 
 ## Новые справки: кто управляет капиталом
 

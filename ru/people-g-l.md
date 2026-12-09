@@ -584,7 +584,9 @@ CEO, Al Fardan Exchange
 
 Связанные события: [The Entrepreneurial Next Generation](programme-08.md#session-100) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Генеральный директор Al Fardan Exchange. Компания описывает его задачи как развитие стратегии и цифровизацию бизнеса денежных переводов и обмена валют, работающего через отделения и цифровые каналы. Связь с ADFW подтверждается записью о предпринимательской панели, а не запуском нового коридора переводов.
+
+Персональные и профессиональные источники: [Профиль Al Fardan Exchange](https://alfardanexchange.com/index.php/about-us-new)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-304"></a>
@@ -689,7 +691,9 @@ Global Head of Global Banking, Standard Chartered
 
 Связанные события: [Money Never Sleeps: Treasury in Motion](programme-09.md#session-111) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Standard Chartered назначил Рабера руководителем глобального банковского направления в сентябре 2024 года. В его зону ответственности вошли консультации по M&A и кредитные рынки. Ранее он работал с европейским кредитным рынком в UBS. В программе ADFW он указан в дискуссии о казначействе; платёжную функцию другого участника ему не приписываем.
+
+Персональные и профессиональные источники: [Биография Standard Chartered](https://www.sc.com/en/people/henrik-raber-2/) · [Биография в материалах для инвесторов](https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-plc-cib-investor-seminar-presentation-2025.pdf#page=92)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-306"></a>
@@ -1791,7 +1795,9 @@ CEO Group Islamic Banking, Standard Chartered
 
 Связанные события: [Unlocking the $10 Trillion Opportunity](programme-10.md#session-193) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Возглавляет Standard Chartered Saadiq, глобальное направление исламского банкинга группы. В биографиях банка и IIFM описана работа с продуктами для розничных клиентов, управления капиталом, транзакционного банкинга и финансовых рынков. Его карточка на Islamic Finance Summit относится к конкретному мандату, а не ко всем банковским и цифровым направлениям группы.
+
+Персональные и профессиональные источники: [Профиль Standard Chartered](https://www.sc.com/en/people/khurram-hilal/) · [Биография в исполнительном комитете IIFM](https://www.iifm.net/about-iifm/executive-committee)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-187"></a>
@@ -1921,7 +1927,9 @@ SVP & Chief Sustainability Officer, Ant International
 
 Связанные события: [Building Beyond Boundaries](programme-09.md#session-116) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Ant International указывает Чэня старшим вице-президентом и директором по устойчивому развитию. Он комментировал сообщение компании от 14 октября 2026 года о получении в ОАЭ лицензий на розничные платежи и хранение стоимости. Сообщение вышло отдельно от декабрьской панели о международном росте: это не анонс с ADFW.
+
+Персональные и профессиональные источники: [Руководство Ant International](https://www.ant-intl.com/en/about-us/?current=3) · [Октябрьское сообщение о лицензиях](https://www.ant-intl.com/en/news/detail/AntInternationalObtainsKeyLicensesfromtheCentralBankoftheUAEtoSupportDigitalPaymentsintheAIEra/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-144"></a>
@@ -2086,7 +2094,9 @@ Chief Corporate, Wealth and Investment Banking Officer, ADCB
 
 Связанные события: [Where In The World Do We Invest Next?](programme-08.md#session-078) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** ADCB указывает Нобили руководителем корпоративного и инвестиционного банкинга и управления капиталом; корпоративно-инвестиционное направление он возглавляет с 2020 года. NMC отдельно указывает его председателем совета директоров и отмечает опыт секьюритизации в Crédit Agricole Indosuez и Citi. В афише ADFW он представлен от ADCB.
+
+Персональные и профессиональные источники: [Биография ADCB](https://www.adcb.com/en/about-us/corporate-governance/executive-management/) · [Персональный профиль NMC](https://nmc.ae/en/members-of-the-board/ludovic-nobili)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-628"></a>

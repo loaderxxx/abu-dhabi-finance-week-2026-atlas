@@ -10,15 +10,21 @@ Find a name in its alphabetical range. Every linked name opens its own card; ali
 
 | Range | Cards | Has individual link |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 50 |
-| [G-L](people-g-l.md) | 167 | 47 |
-| [M-R](people-m-r.md) | 240 | 47 |
+| [A-F](people-a-f.md) | 239 | 51 |
+| [G-L](people-g-l.md) | 167 | 52 |
+| [M-R](people-m-r.md) | 240 | 52 |
 | [S-Z](people-s-z.md) | 141 | 30 |
 
 
-**174** cards link to individual pages, including **119** Milken-listed profiles and **67** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
+**185** cards link to individual pages, including **119** Milken-listed profiles and **78** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
 
 [Searchable index CSV](../data/people-search.csv) · [Person–organisation–event relations](../data/entity-relations.csv)
+
+## New research: fintech and payment infrastructure
+
+[Murat Cagri Suzer](people-m-r.md#speaker-128) · [Paul Kayrouz](people-m-r.md#speaker-459) · [Ahmet Kayhan](people-a-f.md#speaker-390) · [Matthias Büchler](people-m-r.md#speaker-367) · [Khurram Hilal](people-g-l.md#speaker-324) · [Henrik Raber](people-g-l.md#speaker-589) · [Hasan Fardan Al Fardan](people-g-l.md#speaker-173) · [Leiming Chen](people-g-l.md#speaker-147) · [Ludovic Nobili](people-g-l.md#speaker-149) · [Nameer Khan](people-m-r.md#speaker-282) · [Michael Roberts](people-m-r.md#speaker-047)
+
+Distinguish the [cross-border growth panel](programme-09.md#session-116) from a dated regulatory milestone: Ant International announced two UAE central bank licences on 14 October, before the forum. On the [digital operators panel](programme-09.md#session-147), VEON and NEOPAY have a documented professional connection through Ahmet Kayhan’s earlier work; the programme does not establish a new deal.
 
 ## New research: who manages capital
 

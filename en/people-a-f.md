@@ -597,7 +597,9 @@ Organisations: [Veon](organisations-s-z.md#org-veon)
 
 Related events: [The New Financial Giants. How Digital Operators Are Reshaping Finance](programme-09.md#session-147) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Leads payments and digital assets at VEON. The company credits him with leading the 2024 acquisition of a 65% stake in NEOPAY while at DGPAYS and says he served as an executive director after the acquisition. This is a documented previous connection to NEOPAY, whose CEO appears alongside him on the ADFW agenda, not evidence of a new joint announcement.
+
+Individual and professional sources: [VEON executive biography](https://www.veon.com/we-are-veon/leadership/details/ahmet-kayhan)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-504"></a>

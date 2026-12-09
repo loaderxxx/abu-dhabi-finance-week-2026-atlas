@@ -584,7 +584,9 @@ Organisations: [Al Fardan Exchange](organisations-a-f.md#org-al-fardan-exchange)
 
 Related events: [The Entrepreneurial Next Generation](programme-08.md#session-100) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** CEO of Al Fardan Exchange. The firm describes his remit as setting strategy and overseeing digitisation for a business delivering remittances and foreign exchange through a branch network and technology. The entrepreneurship slot is the public ADFW connection, not proof of a new remittance corridor.
+
+Individual and professional sources: [Al Fardan Exchange executive profile](https://alfardanexchange.com/index.php/about-us-new)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-304"></a>
@@ -689,7 +691,9 @@ Organisations: [Standard Chartered](organisations-s-z.md#org-standard-chartered)
 
 Related events: [Money Never Sleeps: Treasury in Motion](programme-09.md#session-111) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Standard Chartered appointed Raber global head of global banking in September 2024, with oversight including M&A advisory and credit markets. His work before the bank included European credit trading at UBS. The ADFW listing places him in a treasury discussion without attributing another panelist’s payments function to him.
+
+Individual and professional sources: [Standard Chartered biography](https://www.sc.com/en/people/henrik-raber-2/) · [Bank investor seminar biography](https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-plc-cib-investor-seminar-presentation-2025.pdf#page=92)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-306"></a>
@@ -1791,7 +1795,9 @@ Organisations: [Standard Chartered](organisations-s-z.md#org-standard-chartered)
 
 Related events: [Unlocking the $10 Trillion Opportunity](programme-10.md#session-193) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Leads Standard Chartered Saadiq, the bank’s global Islamic banking business. The bank biography and IIFM executive committee profile describe product work spanning retail, wealth, transaction banking and financial markets. His Islamic Finance Summit credit is distinct from Standard Chartered’s general banking and digital-asset listings.
+
+Individual and professional sources: [Standard Chartered executive profile](https://www.sc.com/en/people/khurram-hilal/) · [IIFM executive committee biography](https://www.iifm.net/about-iifm/executive-committee)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-187"></a>
@@ -1921,7 +1927,9 @@ Organisations: [Ant International](organisations-a-f.md#org-ant-international)
 
 Related events: [Building Beyond Boundaries](programme-09.md#session-116) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Ant International identifies Chen as chief sustainability officer and senior vice president. He commented in its 14 October 2026 announcement that the firm had obtained UAE licences for retail payments and stored value. The dated announcement is separate from the December cross-border panel and should not be attributed to an ADFW launch.
+
+Individual and professional sources: [Ant International leadership](https://www.ant-intl.com/en/about-us/?current=3) · [October licensing announcement](https://www.ant-intl.com/en/news/detail/AntInternationalObtainsKeyLicensesfromtheCentralBankoftheUAEtoSupportDigitalPaymentsintheAIEra/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-144"></a>
@@ -2086,7 +2094,9 @@ Organisations: [ADCB](organisations-a-f.md#org-adcb)
 
 Related events: [Where In The World Do We Invest Next?](programme-08.md#session-078) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** ADCB lists Nobili as group chief corporate, wealth and investment banking officer and says he has led the bank’s corporate and investment banking business since 2020. NMC separately lists him as board chair and records his earlier securitisation experience at Crédit Agricole Indosuez and Citi. ADFW credits him in his ADCB capacity.
+
+Individual and professional sources: [ADCB executive biography](https://www.adcb.com/en/about-us/corporate-governance/executive-management/) · [NMC individual biography](https://nmc.ae/en/members-of-the-board/ludovic-nobili)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-628"></a>

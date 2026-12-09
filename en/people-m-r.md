@@ -767,7 +767,9 @@ Organisations: [Abu Dhabi Securities Exchange](organisations-a-f.md#org-abu-dhab
 
 Related events: [Inside the Abu Dhabi Securities Exchange](programme-07.md#session-003) (Past listing; attendance unverified) · [Inside the Abu Dhabi Securities Exchange](programme-08.md#session-054) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** ADX lists Büchler in its management team for strategy and transformation. His public event biography describes work with executive management on the exchange’s corporate strategy. ADFW has two dated programme entries with the same ADX session title and the same speaker credit; neither establishes attendance on its own.
+
+Individual and professional sources: [ADX management profile](https://www.adx.ae/about-adx/about-adx/management-team) · [Forbes Middle East event bio](https://forbesmiddleeastevents.com/team-members/matthias-buchler/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-709"></a>
@@ -1122,7 +1124,9 @@ Organisations: [HSBC](organisations-g-l.md#org-hsbc) · [Corporate & Institution
 
 Related events: [Global Markets: Re-Engineered](programme-07.md#session-016) (Past listing; attendance unverified) · [Uncovering The Next Growth Map](programme-07.md#session-019) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** CEO of HSBC Bank plc and CEO of Corporate and Institutional Banking at HSBC. The bank dates his global CIB appointment to January 2025 and describes the remit as international transaction banking and financing for corporate and institutional clients. The two ADFW credits are separate public programme entries under that CIB role.
+
+Individual and professional sources: [HSBC individual biography](https://www.hsbc.com/who-we-are/our-people/senior-management/michael-roberts)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-048"></a>
@@ -1548,7 +1552,9 @@ Organisations: [Network International](organisations-m-r.md#org-network-internat
 
 Related events: [Building Beyond Boundaries](programme-09.md#session-116) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Group CEO of Network International. The company traces his earlier BBVA roles in Turkey and the US across payments, digital and consumer banking, and institutional businesses. The Fintech Abu Dhabi agenda puts him on the cross-border growth panel with LuLu Financial Holdings and Ant International; the line-up does not establish a joint commercial project.
+
+Individual and professional sources: [Network International biography](https://www.network.ae/en/about-us/our-team/murat-cagri-suzer) · [CEO appointment](https://www.network.ae/en/about-us/press-and-media/news/network-international-announces-appointment-of-murat-cagri-suzer-as-group-chief-executive-officer)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-565"></a>
@@ -1628,7 +1634,9 @@ Organisations: [MENA Fintech Association](organisations-m-r.md#org-mena-fintech-
 
 Related events: [MENA Fintech Awards Ceremony](programme-09.md#session-118) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Founder and chairman of MENA Fintech Association, which dates its founding to 2018. It identifies him separately as chair of an industry update led by the Central Bank’s Paul Kayrouz. At ADFW the speaker card links to the MENA Fintech Awards ceremony; the association role should not be read as a regulator’s role.
+
+Individual and professional sources: [Association leadership biography](https://mena-fintech.org/leadership/) · [Industry session recap](https://mena-fintech.org/quarterly-fintech-update-session-central-bank-of-the-uae-mena-fintech-association/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-169"></a>
@@ -2181,7 +2189,9 @@ Organisations: [Central Bank of the UAE](organisations-a-f.md#org-central-bank-o
 
 Related events: [The UAE Fintech Economy: Ready for What’s Next](programme-09.md#session-102) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Chief Fintech Officer at the Central Bank of the UAE and head of its Fintech Office, as described in his CFTE profile. MENA Fintech Association identifies him as the lead for a separate central bank–industry update in 2026. ADFW listed him individually on the UAE fintech economy, not as the representative of a private vendor.
+
+Individual and professional sources: [CFTE expert biography](https://www.cfte.education/experts/paul-kayrouz) · [Association and central bank session](https://mena-fintech.org/quarterly-fintech-update-session-central-bank-of-the-uae-mena-fintech-association/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-534"></a>

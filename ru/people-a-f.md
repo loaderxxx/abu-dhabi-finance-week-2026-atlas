@@ -597,7 +597,9 @@ Chief Payments & Digital Assets Officer, VEON
 
 Связанные события: [The New Financial Giants. How Digital Operators Are Reshaping Finance](programme-09.md#session-147) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Отвечает за платежи и цифровые активы в VEON. По биографии VEON, в 2024 году, работая в DGPAYS, он возглавил приобретение 65% NEOPAY, а после сделки стал исполнительным директором. Это задокументированная прежняя связь с NEOPAY, чей глава указан с ним в одной панели ADFW, а не свидетельство нового совместного объявления.
+
+Персональные и профессиональные источники: [Биография VEON](https://www.veon.com/we-are-veon/leadership/details/ahmet-kayhan)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-504"></a>
