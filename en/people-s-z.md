@@ -184,7 +184,9 @@ Organisations: [Abu Dhabi Investment Council & Chairman, Awqaf Abu Dhabi](organi
 
 Related events: [The New Architecture of Global Capital](programme-08.md#session-059) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Leads Abu Dhabi Investment Council as managing director and CEO. Its biography traces his earlier work on Mubadala treasury, bonds and project financing, and on establishing Abu Dhabi’s Debt Management Office. The programme’s separate Awqaf credit does not make the two institutions interchangeable.
+
+Individual and professional sources: [ADIC biography](https://www.adcouncil.ae/en/about-us/our-people/saeed-al-mazrouei-board-of-directors/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-145"></a>

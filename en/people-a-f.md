@@ -352,7 +352,9 @@ Organisations: [Abu Dhabi Securities Exchange](organisations-a-f.md#org-abu-dhab
 
 Related events: [Asset Abu Dhabi Market Opening, with ADX](programme-08.md#session-051) (Past listing; attendance unverified) · [What Needs a Re-think?](programme-08.md#session-065) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Group CEO of Abu Dhabi Securities Exchange; UNCTAD’s individual event bio dates his appointment as exchange CEO to April 2023. The ADFW programme links him to both the market opening and a separate Asset Abu Dhabi discussion. Exchange leadership is a market-infrastructure role, not a sovereign portfolio allocation mandate.
+
+Individual and professional sources: [ADX management profile](https://www.adx.ae/about-adx/about-adx/management-team) · [UNCTAD individual biography](https://worldinvestmentforum.unctad.org/wif2026/speaker/mr-abdulla-salem-al-nuaimi?event=80&session=10148)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-004"></a>
@@ -1359,7 +1361,9 @@ Organisations: [UBS Group AG](organisations-s-z.md#org-ubs-group-ag)
 
 Related events: [The Illusion of Calm in the Global Markets](programme-08.md#session-068) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** UBS identifies Beatriz Martin Jimenez as group COO from January 2026 while retaining responsibility for EMEA and Non-Core and Legacy. Group Technology reports to her as COO. This establishes operational accountability at a major bank, not a named product launch or technology commitment at ADFW.
+
+Individual and professional sources: [UBS executive board](https://www.ubs.com/global/en/our-firm/governance/ubs-ag/executive-board.html)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-100"></a>
@@ -1545,7 +1549,9 @@ Organisations: [Standard Chartered](organisations-s-z.md#org-standard-chartered)
 
 Related events: [The New Architecture of Global Capital](programme-08.md#session-059) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Group chief executive of Standard Chartered since June 2015. The bank biography also records his work on the UK Independent Commission on Banking, which addressed competition and financial stability. In this atlas his panel listing is evidence of a banking perspective, not of a transaction with the other listed firms.
+
+Individual and professional sources: [Standard Chartered executive profile](https://www.sc.com/en/people/bill-winters/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-335"></a>
@@ -2401,7 +2407,9 @@ Organisations: [Temasek Holdings](organisations-s-z.md#org-temasek-holdings)
 
 Related events: [Beyond the Cycle: How Long-Term Institutions Invest](programme-08.md#session-055) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Joined Temasek in 2010 and became CEO of Temasek Holdings in October 2021. Temasek’s board biography places its Singapore, global investment, partnership and international entities within his management oversight. The Singapore President’s Challenge provides a separate individual profile.
+
+Individual and professional sources: [Temasek board biography](https://www.temasek.com.sg/en/about-us/our-board) · [President’s Challenge profile](https://www.presidentschallenge.gov.sg/about-us/council-members/dilhan-pillay-sandrasegara/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-293"></a>

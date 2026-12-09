@@ -352,7 +352,9 @@ Group CEO, Abu Dhabi Securities Exchange
 
 Связанные события: [Asset Abu Dhabi Market Opening, with ADX](programme-08.md#session-051) (Было в программе; неизвестно, выступал ли) · [What Needs a Re-think?](programme-08.md#session-065) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Генеральный директор группы Abu Dhabi Securities Exchange; в персональной карточке UNCTAD назначение главой биржи датировано апрелем 2023 года. Программа ADFW связывает его и с открытием торгов, и с отдельной дискуссией Asset Abu Dhabi. Управление биржей относится к рыночной инфраструктуре, а не к распределению средств суверенного фонда.
+
+Персональные и профессиональные источники: [Профиль руководства ADX](https://www.adx.ae/about-adx/about-adx/management-team) · [Персональная биография UNCTAD](https://worldinvestmentforum.unctad.org/wif2026/speaker/mr-abdulla-salem-al-nuaimi?event=80&session=10148)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-004"></a>
@@ -1359,7 +1361,9 @@ Group Chief Operating Officer and President UBS EMEA, UBS Group AG
 
 Связанные события: [The Illusion of Calm in the Global Markets](programme-08.md#session-068) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** По данным UBS, Беатрис Мартин Хименес стала операционным директором группы в январе 2026 года, сохранив ответственность за EMEA и направление непрофильных и унаследованных активов. Подразделение Group Technology подчиняется ей как COO. Это подтверждает её операционную роль в банке, но не объявление нового продукта или обязательств UBS на ADFW.
+
+Персональные и профессиональные источники: [Правление UBS](https://www.ubs.com/global/en/our-firm/governance/ubs-ag/executive-board.html)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-100"></a>
@@ -1545,7 +1549,9 @@ Group CEO, Standard Chartered
 
 Связанные события: [The New Architecture of Global Capital](programme-08.md#session-059) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Возглавляет группу Standard Chartered с июня 2015 года. Банк также указывает его работу в независимой комиссии Великобритании по банковскому делу, занимавшейся конкуренцией и финансовой устойчивостью. Запись о панели отражает банковскую сторону дискуссии, но не подтверждает сделку с другими указанными компаниями.
+
+Персональные и профессиональные источники: [Профиль Standard Chartered](https://www.sc.com/en/people/bill-winters/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-335"></a>
@@ -2401,7 +2407,9 @@ CEO, Temasek Holdings
 
 Связанные события: [Beyond the Cycle: How Long-Term Institutions Invest](programme-08.md#session-055) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Присоединился к Temasek в 2010 году и в октябре 2021 года возглавил Temasek Holdings. Согласно биографии совета директоров, он курирует подразделения Temasek в Сингапуре, глобальные инвестиции, партнёрства и международное направление. У сингапурской инициативы President’s Challenge есть отдельный персональный профиль.
+
+Персональные и профессиональные источники: [Биография совета Temasek](https://www.temasek.com.sg/en/about-us/our-board) · [Профиль President’s Challenge](https://www.presidentschallenge.gov.sg/about-us/council-members/dilhan-pillay-sandrasegara/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-293"></a>

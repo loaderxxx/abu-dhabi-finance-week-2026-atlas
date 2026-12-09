@@ -10,15 +10,21 @@
 
 | Группа | Карточек | Есть индивидуальная ссылка |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 46 |
-| [G-L](people-g-l.md) | 167 | 45 |
-| [M-R](people-m-r.md) | 240 | 44 |
-| [S-Z](people-s-z.md) | 141 | 29 |
+| [A-F](people-a-f.md) | 239 | 50 |
+| [G-L](people-g-l.md) | 167 | 47 |
+| [M-R](people-m-r.md) | 240 | 47 |
+| [S-Z](people-s-z.md) | 141 | 30 |
 
 
-**164** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **57** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
+**174** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **67** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
 
 [Поисковый индекс CSV](../data/people-search.csv) · [Связи людей, организаций и событий](../data/entity-relations.csv)
+
+## Новые справки: кто управляет капиталом
+
+[H.E. Mohammed Alsuwaidi](people-m-r.md#speaker-002) · [H.E. Saeed Al Mazrouei](people-s-z.md#speaker-010) · [Bill Winters](people-a-f.md#speaker-014) · [Dilhan Pillay Sandrasegara](people-a-f.md#speaker-028) · [John Graham](people-g-l.md#speaker-032) · [Per Franzén](people-m-r.md#speaker-045) · [Harvey M. Schwartz](people-g-l.md#speaker-046) · [Mohamed Jameel Al Ramahi](people-m-r.md#speaker-127) · [Abdulla Salem Alnuaimi](people-a-f.md#speaker-105) · [Beatriz Martin](people-a-f.md#speaker-054)
+
+Для сравнения мандатов: в [дискуссии о долгосрочных инвестициях](programme-08.md#session-055) были заявлены Temasek, CPP Investments и Mubadala; в [панели о глобальном капитале](programme-08.md#session-059) — Standard Chartered, Carlyle и ADIC. Первая позволяет сравнить долгосрочных инвесторов, вторая — банк, частного управляющего и инвестиционный совет. Список участников программы не подтверждает совместных сделок.
 
 ## Новые справки: от инфраструктуры ИИ до цифровых активов
 

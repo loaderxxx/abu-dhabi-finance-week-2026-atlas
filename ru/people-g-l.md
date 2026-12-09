@@ -558,7 +558,9 @@ CEO, Carlyle
 
 Связанные события: [The New Architecture of Global Capital](programme-08.md#session-059) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Carlyle указывает Шварца генеральным директором и членом совета директоров. В Goldman Sachs он ранее занимал должности президента и сооперационного директора, финансового директора и одного из руководителей подразделения ценных бумаг. В программе ADFW он указан от Carlyle, а не от прежнего работодателя.
+
+Персональные и профессиональные источники: [Биография Carlyle](https://www.carlyle.com/about-carlyle/team/harvey-m-schwartz)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-097"></a>
@@ -1378,7 +1380,9 @@ President & CEO, CPP Investments
 
 Связанные события: [Beyond the Cycle: How Long-Term Institutions Invest](programme-08.md#session-055) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Президент и генеральный директор CPP Investments с февраля 2021 года; ранее руководил глобальным направлением кредитных инвестиций. FCLTGlobal указывает его как своего председателя и описывает его опыт управления совокупным портфелем и работы с частными инвестициями. На ADFW он представляет пенсионного инвестора, а не правительство Канады.
+
+Персональные и профессиональные источники: [Биография председателя FCLTGlobal](https://www.fcltglobal.org/team-member/john-graham/) · [Профиль в SickKids](https://www.sickkids.ca/en/staff/g/john-graham/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-208"></a>

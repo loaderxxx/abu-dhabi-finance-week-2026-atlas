@@ -1384,7 +1384,9 @@ Organisations: [Masdar](organisations-m-r.md#org-masdar)
 
 Related events: [What Will Make Energy Capital Move? Global Perspectives on the Energy Investment Opportunity](programme-07.md#session-035) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Masdar’s CEO since 2016, after serving as its finance and operating chief. Masdar links him to board roles at the companies developing phases three and six of Dubai’s Mohammed Bin Rashid Al Maktoum Solar Park. Those are company-documented roles, separate from his ADFW energy-panel credit.
+
+Individual and professional sources: [Masdar executive biography](https://masdar.ae/en/our-management/executive-team/mohamed-jameel-al-ramahi) · [Masdar appointment](https://masdar.ae/en/news/newsroom/mohamed-jameel-al-ramahi-appointed-ceo-of-masdar-23)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-066"></a>
@@ -1456,7 +1458,9 @@ Organisations: [Govt. of U.A.E.](organisations-g-l.md#org-govt-of-u-a-e)
 
 Related events: [The Capital Community, Powered by Partnerships](programme-07.md#session-012) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** The Emirates Investment Authority names Mohamed Hassan Alsuwaidi as the UAE Minister of Investment and identifies his ADQ leadership separately. The ADFW roster credits him in his federal government role, which should not be read as an ADQ investment announcement.
+
+Individual and professional sources: [EIA board biography](https://www.eia.gov.ae/governance/board-members/) · [UAE Ministry of Investment](https://www.invest.gov.ae/en/about)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-682"></a>
@@ -2268,7 +2272,9 @@ Organisations: [EQT](organisations-a-f.md#org-eqt)
 
 Related events: [Tracing the Curve of Tomorrow](programme-08.md#session-061) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** EQT chief executive and managing partner from May 2025. EQT identifies separate committee work in private equity, infrastructure and the Scale Up Europe Fund. These roles explain the different capital channels in his remit without treating them as one fund or as ADFW commitments.
+
+Individual and professional sources: [EQT leadership profile](https://eqtgroup.com/about/people/per-franzen) · [European Commission profile](https://digital-strategy.ec.europa.eu/en/miscellaneous/franzen)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-460"></a>

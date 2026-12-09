@@ -1384,7 +1384,9 @@ CEO, Masdar
 
 Связанные события: [What Will Make Energy Capital Move? Global Perspectives on the Energy Investment Opportunity](programme-07.md#session-035) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Возглавляет Masdar с 2016 года, до этого руководил финансами и операционной деятельностью. Masdar указывает его в советах компаний, развивающих третью и шестую очереди дубайского солнечного парка имени Мохаммеда бин Рашида Аль Мактума. Это подтверждённые компанией роли, отдельно от записи об энергетической панели ADFW.
+
+Персональные и профессиональные источники: [Биография Masdar](https://masdar.ae/en/our-management/executive-team/mohamed-jameel-al-ramahi) · [Назначение в Masdar](https://masdar.ae/en/news/newsroom/mohamed-jameel-al-ramahi-appointed-ceo-of-masdar-23)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-066"></a>
@@ -1456,7 +1458,9 @@ Minister of Investment, Govt. of U.A.E.
 
 Связанные события: [The Capital Community, Powered by Partnerships](programme-07.md#session-012) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Инвестиционное управление Эмиратов называет Мохамеда Хасана Аль-Сувайди министром инвестиций ОАЭ и отдельно указывает его руководящую роль в ADQ. В каталоге ADFW он представлен в федеральной должности; это не сообщение об инвестициях ADQ.
+
+Персональные и профессиональные источники: [Биография в совете EIA](https://www.eia.gov.ae/governance/board-members/) · [Министерство инвестиций ОАЭ](https://www.invest.gov.ae/en/about)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-682"></a>
@@ -2268,7 +2272,9 @@ CEO & Managing Partner, EQT
 
 Связанные события: [Tracing the Curve of Tomorrow](programme-08.md#session-061) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Генеральный директор и управляющий партнёр EQT с мая 2025 года. В EQT отдельно указывают его работу в комитетах по прямым инвестициям, инфраструктуре и фонду Scale Up Europe. Это разные направления капитала, а не один фонд и не обязательства, принятые на ADFW.
+
+Персональные и профессиональные источники: [Профиль EQT](https://eqtgroup.com/about/people/per-franzen) · [Профиль Еврокомиссии](https://digital-strategy.ec.europa.eu/en/miscellaneous/franzen)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-460"></a>

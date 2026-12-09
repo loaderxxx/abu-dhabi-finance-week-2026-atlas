@@ -184,7 +184,9 @@ MD & CEO, Abu Dhabi Investment Council & Chairman, Awqaf Abu Dhabi
 
 Связанные события: [The New Architecture of Global Capital](programme-08.md#session-059) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Управляющий директор и генеральный директор Abu Dhabi Investment Council. Его биография в ADIC описывает прежнюю работу в казначействе Mubadala, с облигациями и проектным финансированием, а также запуск Управления по управлению долгом Абу-Даби. Отдельная должность в Awqaf, указанная в афише, не делает эти институты взаимозаменяемыми.
+
+Персональные и профессиональные источники: [Биография ADIC](https://www.adcouncil.ae/en/about-us/our-people/saeed-al-mazrouei-board-of-directors/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-145"></a>

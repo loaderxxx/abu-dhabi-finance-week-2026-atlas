@@ -10,15 +10,21 @@ Find a name in its alphabetical range. Every linked name opens its own card; ali
 
 | Range | Cards | Has individual link |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 46 |
-| [G-L](people-g-l.md) | 167 | 45 |
-| [M-R](people-m-r.md) | 240 | 44 |
-| [S-Z](people-s-z.md) | 141 | 29 |
+| [A-F](people-a-f.md) | 239 | 50 |
+| [G-L](people-g-l.md) | 167 | 47 |
+| [M-R](people-m-r.md) | 240 | 47 |
+| [S-Z](people-s-z.md) | 141 | 30 |
 
 
-**164** cards link to individual pages, including **119** Milken-listed profiles and **57** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
+**174** cards link to individual pages, including **119** Milken-listed profiles and **67** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
 
 [Searchable index CSV](../data/people-search.csv) · [Person–organisation–event relations](../data/entity-relations.csv)
+
+## New research: who manages capital
+
+[H.E. Mohammed Alsuwaidi](people-m-r.md#speaker-002) · [H.E. Saeed Al Mazrouei](people-s-z.md#speaker-010) · [Bill Winters](people-a-f.md#speaker-014) · [Dilhan Pillay Sandrasegara](people-a-f.md#speaker-028) · [John Graham](people-g-l.md#speaker-032) · [Per Franzén](people-m-r.md#speaker-045) · [Harvey M. Schwartz](people-g-l.md#speaker-046) · [Mohamed Jameel Al Ramahi](people-m-r.md#speaker-127) · [Abdulla Salem Alnuaimi](people-a-f.md#speaker-105) · [Beatriz Martin](people-a-f.md#speaker-054)
+
+For comparing mandates: the [long-term investment discussion](programme-08.md#session-055) listed Temasek, CPP Investments and Mubadala. The [global capital panel](programme-08.md#session-059) listed Standard Chartered, Carlyle and ADIC: a bank, a private markets manager and an investment council. These are programme line-ups, not evidence of shared deals.
 
 ## New research: AI infrastructure to digital assets
 

@@ -558,7 +558,9 @@ Organisations: [Carlyle](organisations-a-f.md#org-carlyle)
 
 Related events: [The New Architecture of Global Capital](programme-08.md#session-059) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Carlyle lists Schwartz as chief executive and board director. His earlier roles at Goldman Sachs included president and co-chief operating officer, chief financial officer, and leadership of its securities division. The ADFW credit is for Carlyle, not his prior employer.
+
+Individual and professional sources: [Carlyle biography](https://www.carlyle.com/about-carlyle/team/harvey-m-schwartz)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-097"></a>
@@ -1378,7 +1380,9 @@ Organisations: [CPP Investments](organisations-a-f.md#org-cpp-investments)
 
 Related events: [Beyond the Cycle: How Long-Term Institutions Invest](programme-08.md#session-055) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** President and CEO of CPP Investments since February 2021, after leading its global Credit Investments function. FCLTGlobal lists him as its chair and describes his previous work across total-portfolio management and private investments. His ADFW credit represents a public-pension investor, rather than a Canadian government policy announcement.
+
+Individual and professional sources: [FCLTGlobal chair biography](https://www.fcltglobal.org/team-member/john-graham/) · [SickKids governance profile](https://www.sickkids.ca/en/staff/g/john-graham/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-208"></a>
