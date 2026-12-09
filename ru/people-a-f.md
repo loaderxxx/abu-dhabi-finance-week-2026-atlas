@@ -2280,13 +2280,13 @@ Co-Founder and Co-Chairman, Carlyle
 <a id="speaker-038"></a>
 ## David Siegel
 
-Co-Founder & Co-Chairman, Two Sigma
+Специалист по информатике и сооснователь Two Sigma. Получил степень PhD в MIT и работал в его лаборатории ИИ. В сентябре 2024 года оставил должность согендиректора, сохранив пост сопредседателя. MIT назначил его Innovation Fellow на 2026–27 учебный год.
 
 Организации: [Two Sigma](organisations-s-z.md#org-two-sigma)
 
 Связанные события: [Markets, Rewired. Why AI Changes Everything.](programme-08.md#session-058) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://mitpress.mit.edu/author/david-siegel-47651/) · [Дополнительный первоисточник](https://www.twosigma.com/articles/two-sigma-announces-leadership-changes/) · [Дополнительный первоисточник](https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-124"></a>

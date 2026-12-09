@@ -809,7 +809,7 @@ Legal Director, Al Tamimi & Co
 <a id="speaker-133"></a>
 ## Maximilian Biagosch
 
-Global Head of Real Assets & Head of Europe, CPP Investments
+Присоединился к CPP Investments в 2015 году. В 2023 году канадский пенсионный инвестор назначил его глобальным руководителем по реальным активам с сохранением ответственности за Европу. В программе XRG по энергетическим системам указан как Макс Биагос.
 
 Варианты в источниках: Max Biagosch
 
@@ -817,7 +817,7 @@ Global Head of Real Assets & Head of Europe, CPP Investments
 
 Связанные события: [Investing in the Energy Systems Behind Global Growth](programme-07.md#session-036) (Было в программе; неизвестно, выступал ли) · [Investing in the energy systems behind global growth](partners.md#partner-003) (Было в программе партнёра; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.cppinvestments.com/wp-content/uploads/2023/02/coo_smdra_pressrelease-feb21_23-eng-1.pdf#page=1) · [Дополнительный первоисточник](https://www.cppinvestments.com/wp-content/uploads/attachments/CPP-Investments-F2025-Annual-Report-English.pdf#page=11)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda) · [Программа партнёра](https://www.xrg.com/en/adfw-2026)
 
 <a id="speaker-206"></a>
@@ -1002,13 +1002,13 @@ Bybit
 <a id="speaker-027"></a>
 ## Michael Dorrell
 
-Co-Founder, Chairman, & CEO, Stonepeak
+Сооснователь, председатель и гендиректор инфраструктурного инвестора Stonepeak. До основания компании был старшим управляющим директором Blackstone и совместно руководил её подразделением инфраструктурных инвестиций.
 
 Организации: [Stonepeak](organisations-s-z.md#org-stonepeak)
 
 Связанные события: [Global Forces - Trade, Security & AI](programme-07.md#session-043) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://stonepeak.com/about/our-people?person=michael-dorrell)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-253"></a>
@@ -1945,13 +1945,13 @@ Head of the Asset Management, J. Safra Sarasin
 <a id="speaker-269"></a>
 ## Olivia Wassenaar
 
-Global Head of Infrastructure, Apollo Global Management
+Партнёр и глобальный руководитель инфраструктурного направления Apollo, входит в руководство компании. До Apollo десять лет работала в инвестиционной команде Riverstone Holdings.
 
 Организации: [Apollo Global Management](organisations-a-f.md#org-apollo-global-management) · [Apollo](organisations-a-f.md#org-apollo)
 
 Связанные события: [Investing in the Energy Systems Behind Global Growth](programme-07.md#session-036) (Было в программе; неизвестно, выступал ли) · [Infrastructure Today: The Asset Class in the Artificial Intelligence Age](programme-08.md#session-056) (Было в программе; неизвестно, выступал ли) · [Investing in the energy systems behind global growth](partners.md#partner-003) (Было в программе партнёра; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.apollo.com/aboutus/leadership-and-people/olivia-wassenaar)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda) · [Программа партнёра](https://www.xrg.com/en/adfw-2026)
 
 <a id="speaker-569"></a>
@@ -2719,13 +2719,13 @@ Brand and strategic partnerships, Sarwa
 <a id="speaker-150"></a>
 ## Reda Nidhakou
 
-CEO, VentureOne
+Руководит VentureOne, подразделением по созданию компаний при Совете Абу-Даби по исследованиям передовых технологий. Выводит разработки Technology Innovation Institute на рынок. Ранее занимался стратегией и управлением портфелем в EDGE Group.
 
 Организации: [VentureOne](organisations-s-z.md#org-ventureone)
 
 Связанные события: [Sovereign Capital, Sovereign Technology: Building Strategic Industries for the Next Decade](programme-09.md#session-135) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.ventureone.ae/meet-our-team) · [Дополнительный первоисточник](https://www.ventureone.ae/news/inside-ventureone-how-abu-dhabis-venture-builder-advancing-purpose-driven-deep-tech)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-645"></a>
@@ -2925,11 +2925,11 @@ Dean, Stern School of Business, NYU Abu Dhabi
 <a id="speaker-025"></a>
 ## Robert Smith
 
-Founder, Chairman & CEO of Vista Equity Partners
+Основал Vista Equity Partners в 2000 году; возглавляет совет директоров и компанию. До Vista работал в технологическом инвестбанкинге Goldman Sachs, где занимался слияниями и поглощениями в технологическом секторе и отрасли ПО.
 
 Связанные события: [How Will AI Affect the Global Economy in the Next Three Years?](programme-07.md#session-025) (Было в программе; неизвестно, выступал ли) · [Tracing the Curve of Tomorrow](programme-08.md#session-061) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.vistaequitypartners.com/about/team/robert-f-smith/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-664"></a>

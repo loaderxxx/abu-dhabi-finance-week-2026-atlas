@@ -10,15 +10,19 @@
 
 | Группа | Карточек | Есть индивидуальная ссылка |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 39 |
-| [G-L](people-g-l.md) | 167 | 41 |
-| [M-R](people-m-r.md) | 240 | 37 |
-| [S-Z](people-s-z.md) | 141 | 24 |
+| [A-F](people-a-f.md) | 239 | 40 |
+| [G-L](people-g-l.md) | 167 | 44 |
+| [M-R](people-m-r.md) | 240 | 42 |
+| [S-Z](people-s-z.md) | 141 | 27 |
 
 
-**141** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **34** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
+**153** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **46** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
 
 [Поисковый индекс CSV](../data/people-search.csv) · [Связи людей, организаций и событий](../data/entity-relations.csv)
+
+## Новые справки: капитал, ИИ и инфраструктура
+
+[Robert Smith](people-m-r.md#speaker-025) · [Michael Dorrell](people-m-r.md#speaker-027) · [Khaled Al Shamlan Al Marri](people-g-l.md#speaker-036) · [David Siegel](people-a-f.md#speaker-038) · [Torsten Lodberg Smed](people-s-z.md#speaker-043) · [Gautam Bhandari](people-g-l.md#speaker-062) · [Steven Desmyter](people-s-z.md#speaker-069) · [Maximilian Biagosch](people-m-r.md#speaker-133) · [Reda Nidhakou](people-m-r.md#speaker-150) · [Kim-See Lim](people-g-l.md#speaker-201) · [Youssef Salem](people-s-z.md#speaker-239) · [Olivia Wassenaar](people-m-r.md#speaker-269)
 
 ## Новые справки
 

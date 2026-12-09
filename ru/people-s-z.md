@@ -880,13 +880,13 @@ Founder & CEO, AltNovel
 <a id="speaker-069"></a>
 ## Steven Desmyter
 
-President, Man Group
+Президент Man Group и член её исполнительного комитета. Руководит стратегиями, основанными на выборе управляющих, в акциях, кредитных инструментах и частных рынках. Начинал в подразделении европейских акций Goldman Sachs. Программа AIMA подтверждает анонс панели, но не содержание выступления.
 
 Организации: [Man Group](organisations-m-r.md#org-man-group)
 
 Связанные события: [The Art of the Pick: The View from the Hedge Fund Titans](programme-08.md#session-060) (Было в программе; неизвестно, выступал ли) · [The AI Enabled Hedge Fund](partners.md#partner-011) (Было в программе партнёра; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.man.com/steven-desmyter)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda) · [Программа партнёра](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html)
 
 <a id="speaker-745"></a>
@@ -1384,13 +1384,13 @@ Chairman, Actis
 <a id="speaker-043"></a>
 ## Torsten Lodberg Smed
 
-Co-Founder & Senior Partner, Copenhagen Infrastructure Partners
+Один из четырёх старших партнёров-основателей Copenhagen Infrastructure Partners, управляющей инвестициями в энергетическую инфраструктуру с 2012 года. По данным CIP, эта группа владеет большинством компании и совместно отвечает за её стратегию и обязательства перед инвесторами фондов.
 
 Организации: [Copenhagen Infrastructure Partners](organisations-a-f.md#org-copenhagen-infrastructure-partners)
 
 Связанные события: [Who Will Build the Infrastructure the World Needs?](programme-07.md#session-038) (Было в программе; неизвестно, выступал ли) · [The Infrastructure Behind the AI Economy](programme-08.md#session-070) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.cip.com/about-cip/organisation-management/) · [Дополнительный первоисточник](https://www.cip.com/media/250m43ev/cip-company-brochure-2023-web_spreads.pdf#page=12)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-394"></a>
@@ -1724,13 +1724,13 @@ Executive VP, CMO & Chief Digital Asset Officer, Hanwha Asset Management
 <a id="speaker-239"></a>
 ## Youssef Salem
 
-CFO, ADNOC Drilling
+В 2023 году стал финансовым директором ADNOC Drilling, перейдя из AIQ, о чём компания сообщила на звонке по отчётности. Его профессиональный опыт связывает промышленный ИИ и финансовое руководство нефтесервисным оператором; строка программы ADFW не подтверждает партнёрство.
 
 Организации: [ADNOC Drilling](organisations-a-f.md#org-adnoc-drilling)
 
 Связанные события: [Who Will Build the Infrastructure the World Needs?](programme-07.md#session-038) (Было в программе; неизвестно, выступал ли) · [Building the infrastructure the world needs](partners.md#partner-005) (Было в программе партнёра; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.adnocdrilling.ae/en/investor-relations/sustainability/corporate-governance/executive-management) · [Дополнительный первоисточник](https://www.adnocdrilling.ae/-/media/drilling/files/2023/3q-2023-results/adnoc-drilling-3q23-earning-call--webcast-transcript.ashx#page=2)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda) · [Программа партнёра](https://www.xrg.com/en/adfw-2026)
 
 <a id="speaker-469"></a>

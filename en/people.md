@@ -10,15 +10,19 @@ Find a name in its alphabetical range. Every linked name opens its own card; ali
 
 | Range | Cards | Has individual link |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 39 |
-| [G-L](people-g-l.md) | 167 | 41 |
-| [M-R](people-m-r.md) | 240 | 37 |
-| [S-Z](people-s-z.md) | 141 | 24 |
+| [A-F](people-a-f.md) | 239 | 40 |
+| [G-L](people-g-l.md) | 167 | 44 |
+| [M-R](people-m-r.md) | 240 | 42 |
+| [S-Z](people-s-z.md) | 141 | 27 |
 
 
-**141** cards link to individual pages, including **119** Milken-listed profiles and **34** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
+**153** cards link to individual pages, including **119** Milken-listed profiles and **46** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
 
 [Searchable index CSV](../data/people-search.csv) · [Person–organisation–event relations](../data/entity-relations.csv)
+
+## New research: capital, AI and infrastructure
+
+[Robert Smith](people-m-r.md#speaker-025) · [Michael Dorrell](people-m-r.md#speaker-027) · [Khaled Al Shamlan Al Marri](people-g-l.md#speaker-036) · [David Siegel](people-a-f.md#speaker-038) · [Torsten Lodberg Smed](people-s-z.md#speaker-043) · [Gautam Bhandari](people-g-l.md#speaker-062) · [Steven Desmyter](people-s-z.md#speaker-069) · [Maximilian Biagosch](people-m-r.md#speaker-133) · [Reda Nidhakou](people-m-r.md#speaker-150) · [Kim-See Lim](people-g-l.md#speaker-201) · [Youssef Salem](people-s-z.md#speaker-239) · [Olivia Wassenaar](people-m-r.md#speaker-269)
 
 ## Newly researched profiles
 

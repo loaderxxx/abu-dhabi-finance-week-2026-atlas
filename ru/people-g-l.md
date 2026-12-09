@@ -262,13 +262,13 @@ Sokin
 <a id="speaker-062"></a>
 ## Gautam Bhandari
 
-Co-Founder & Global CIO, I Squared Capital
+Сооснователь и управляющий партнёр инфраструктурного инвестора I Squared Capital. В 2023 году компания назначила его глобальным инвестиционным директором. Ранее более десяти лет работал в Morgan Stanley с инфраструктурными инвестициями, банковскими услугами и рынками капитала.
 
 Организации: [I Squared Capital](organisations-g-l.md#org-i-squared-capital)
 
 Связанные события: [To Build or Not to Build?](programme-07.md#session-045) (Было в программе; неизвестно, выступал ли) · [The Infrastructure Behind the AI Economy](programme-08.md#session-070) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://isquaredcapital.com/our-people/gautam-bhandari/) · [Дополнительный первоисточник](https://isquaredcapital.com/news/lorem-news-1/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-554"></a>
@@ -1731,13 +1731,13 @@ Board Member, and Chairman of Abu Dhabi Family Business Council, Al Fahim Group
 <a id="speaker-036"></a>
 ## Khaled Al Shamlan Al Marri
 
-CEO, Real Assets, Mubadala Investment Company
+Возглавляет направление реальных активов Mubadala, включающее инфраструктуру. Ранее был заместителем руководителя направления Disruptive Investments; по данным Mubadala, его портфель охватывал шесть континентов и несколько классов активов.
 
 Организации: [Mubadala](organisations-m-r.md#org-mubadala) · [Real Assets, Mubadala Investment Company](organisations-m-r.md#org-real-assets-mubadala-investment-company)
 
 Связанные события: [Infrastructure Today: The Asset Class in the Artificial Intelligence Age](programme-08.md#session-056) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.mubadala.com/en/who-we-are/investment-committee/khaled-al-shamlan-al-marri) · [Дополнительный первоисточник](https://www.mubadala.com/en/what-we-do/real-assets)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-146"></a>
@@ -1803,13 +1803,13 @@ Managing Partner & CEO, A.P. Moller Capital
 <a id="speaker-201"></a>
 ## Kim-See Lim
 
-CIO, Asian Investment Infrastructure Bank
+В июле 2025 года стала инвестиционным директором Азиатского банка инфраструктурных инвестиций по государственному сектору и институциональным клиентам. Ранее руководила работой Международной финансовой корпорации в Восточной Азии и Тихоокеанском регионе. Здесь используется официальное название AIIB; исходная формулировка программы сохранена в индексе.
 
 Организации: [Asian Investment Infrastructure Bank](organisations-a-f.md#org-asian-investment-infrastructure-bank) · [AIIB](organisations-a-f.md#org-aiib)
 
 Связанные события: [Who Will Build the Infrastructure the World Needs?](programme-07.md#session-038) (Было в программе; неизвестно, выступал ли) · [Building the infrastructure the world needs](partners.md#partner-005) (Было в программе партнёра; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+[Именная биография или профиль](https://www.aiib.org/en/who-we-are/about-aiib/leadership/Kim-See-Lim.html) · [Дополнительный первоисточник](https://www.aiib.org/en/news-events/news/2025/aiib-appoints-kim-see-lim-as-chief-investment-officer.html)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda) · [Программа партнёра](https://www.xrg.com/en/adfw-2026)
 
 <a id="speaker-325"></a>

@@ -880,13 +880,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-069"></a>
 ## Steven Desmyter
 
-President, Man Group
+President and executive committee member at Man Group. He oversees its discretionary investing across equities, credit and private markets; the firm’s biography traces his earlier career to European equities at Goldman Sachs. AIMA’s agenda is evidence of a planned panel, not observed remarks.
 
 Organisations: [Man Group](organisations-m-r.md#org-man-group)
 
 Related events: [The Art of the Pick: The View from the Hedge Fund Titans](programme-08.md#session-060) (Past listing; attendance unverified) · [The AI Enabled Hedge Fund](partners.md#partner-011) (Past partner listing; attendance unverified)
 
-No individual page verified.  
+[Named bio or profile](https://www.man.com/steven-desmyter)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda) · [Partner programme](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html)
 
 <a id="speaker-745"></a>
@@ -1384,13 +1384,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-043"></a>
 ## Torsten Lodberg Smed
 
-Co-Founder & Senior Partner, Copenhagen Infrastructure Partners
+One of four founding senior partners identified by Copenhagen Infrastructure Partners, an energy-infrastructure manager founded in 2012. CIP identifies the four as majority owners who jointly oversee the firm’s strategic agenda and responsibilities to fund investors.
 
 Organisations: [Copenhagen Infrastructure Partners](organisations-a-f.md#org-copenhagen-infrastructure-partners)
 
 Related events: [Who Will Build the Infrastructure the World Needs?](programme-07.md#session-038) (Past listing; attendance unverified) · [The Infrastructure Behind the AI Economy](programme-08.md#session-070) (Past listing; attendance unverified)
 
-No individual page verified.  
+[Named bio or profile](https://www.cip.com/about-cip/organisation-management/) · [Additional primary source](https://www.cip.com/media/250m43ev/cip-company-brochure-2023-web_spreads.pdf#page=12)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-394"></a>
@@ -1724,13 +1724,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-239"></a>
 ## Youssef Salem
 
-CFO, ADNOC Drilling
+Became CFO of ADNOC Drilling in 2023 after working at AIQ, as the company noted in its earnings call. His appointment connects professional experience in industrial AI with financial leadership at a drilling and oilfield-services operator; it does not establish a tie-up from the ADFW panel listing.
 
 Organisations: [ADNOC Drilling](organisations-a-f.md#org-adnoc-drilling)
 
 Related events: [Who Will Build the Infrastructure the World Needs?](programme-07.md#session-038) (Past listing; attendance unverified) · [Building the infrastructure the world needs](partners.md#partner-005) (Past partner listing; attendance unverified)
 
-No individual page verified.  
+[Named bio or profile](https://www.adnocdrilling.ae/en/investor-relations/sustainability/corporate-governance/executive-management) · [Additional primary source](https://www.adnocdrilling.ae/-/media/drilling/files/2023/3q-2023-results/adnoc-drilling-3q23-earning-call--webcast-transcript.ashx#page=2)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda) · [Partner programme](https://www.xrg.com/en/adfw-2026)
 
 <a id="speaker-469"></a>

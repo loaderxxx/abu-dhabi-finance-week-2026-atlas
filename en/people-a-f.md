@@ -2280,13 +2280,13 @@ Public listing; not evidence of attendance by itself.
 <a id="speaker-038"></a>
 ## David Siegel
 
-Co-Founder & Co-Chairman, Two Sigma
+Computer scientist and Two Sigma co-founder, with a PhD from MIT and research experience in its AI Lab. He stepped down as co-CEO in September 2024 while retaining the co-chair role. MIT named him an Innovation Fellow for the 2026–27 academic year.
 
 Organisations: [Two Sigma](organisations-s-z.md#org-two-sigma)
 
 Related events: [Markets, Rewired. Why AI Changes Everything.](programme-08.md#session-058) (Past listing; attendance unverified)
 
-No individual page verified.  
+[Named bio or profile](https://mitpress.mit.edu/author/david-siegel-47651/) · [Additional primary source](https://www.twosigma.com/articles/two-sigma-announces-leadership-changes/) · [Additional primary source](https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-124"></a>

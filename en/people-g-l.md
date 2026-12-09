@@ -262,13 +262,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-062"></a>
 ## Gautam Bhandari
 
-Co-Founder & Global CIO, I Squared Capital
+Co-founder and managing partner at infrastructure investor I Squared Capital. The firm appointed him global chief investment officer in 2023; previously he spent more than a decade at Morgan Stanley in infrastructure investing, banking and capital markets.
 
 Organisations: [I Squared Capital](organisations-g-l.md#org-i-squared-capital)
 
 Related events: [To Build or Not to Build?](programme-07.md#session-045) (Past listing; attendance unverified) · [The Infrastructure Behind the AI Economy](programme-08.md#session-070) (Past listing; attendance unverified)
 
-No individual page verified.  
+[Named bio or profile](https://isquaredcapital.com/our-people/gautam-bhandari/) · [Additional primary source](https://isquaredcapital.com/news/lorem-news-1/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-554"></a>
@@ -1731,13 +1731,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-036"></a>
 ## Khaled Al Shamlan Al Marri
 
-CEO, Real Assets, Mubadala Investment Company
+Heads Mubadala’s Real Assets platform, which includes infrastructure. His previous role was deputy CEO of its Disruptive Investments platform; Mubadala describes that portfolio as spanning six continents and multiple asset classes.
 
 Organisations: [Mubadala](organisations-m-r.md#org-mubadala) · [Real Assets, Mubadala Investment Company](organisations-m-r.md#org-real-assets-mubadala-investment-company)
 
 Related events: [Infrastructure Today: The Asset Class in the Artificial Intelligence Age](programme-08.md#session-056) (Past listing; attendance unverified)
 
-No individual page verified.  
+[Named bio or profile](https://www.mubadala.com/en/who-we-are/investment-committee/khaled-al-shamlan-al-marri) · [Additional primary source](https://www.mubadala.com/en/what-we-do/real-assets)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-146"></a>
@@ -1803,13 +1803,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-201"></a>
 ## Kim-See Lim
 
-CIO, Asian Investment Infrastructure Bank
+Joined the Asian Infrastructure Investment Bank in July 2025 as a chief investment officer for public-sector and institutional clients. Previously, she directed East Asia and Pacific operations at the International Finance Corporation. AIIB’s institutional name is used here; the original programme credit is retained in the index.
 
 Organisations: [Asian Investment Infrastructure Bank](organisations-a-f.md#org-asian-investment-infrastructure-bank) · [AIIB](organisations-a-f.md#org-aiib)
 
 Related events: [Who Will Build the Infrastructure the World Needs?](programme-07.md#session-038) (Past listing; attendance unverified) · [Building the infrastructure the world needs](partners.md#partner-005) (Past partner listing; attendance unverified)
 
-No individual page verified.  
+[Named bio or profile](https://www.aiib.org/en/who-we-are/about-aiib/leadership/Kim-See-Lim.html) · [Additional primary source](https://www.aiib.org/en/news-events/news/2025/aiib-appoints-kim-see-lim-as-chief-investment-officer.html)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda) · [Partner programme](https://www.xrg.com/en/adfw-2026)
 
 <a id="speaker-325"></a>

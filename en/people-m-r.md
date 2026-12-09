@@ -809,7 +809,7 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-133"></a>
 ## Maximilian Biagosch
 
-Global Head of Real Assets & Head of Europe, CPP Investments
+Joined CPP Investments in 2015. The pension investor appointed him global head of real assets in 2023 while he continued as head of Europe; XRG’s programme credits him as Max Biagosch in the energy-systems discussion.
 
 Variants in sources: Max Biagosch
 
@@ -817,7 +817,7 @@ Organisations: [CPP Investments](organisations-a-f.md#org-cpp-investments)
 
 Related events: [Investing in the Energy Systems Behind Global Growth](programme-07.md#session-036) (Past listing; attendance unverified) · [Investing in the energy systems behind global growth](partners.md#partner-003) (Past partner listing; attendance unverified)
 
-No individual page verified.  
+[Named bio or profile](https://www.cppinvestments.com/wp-content/uploads/2023/02/coo_smdra_pressrelease-feb21_23-eng-1.pdf#page=1) · [Additional primary source](https://www.cppinvestments.com/wp-content/uploads/attachments/CPP-Investments-F2025-Annual-Report-English.pdf#page=11)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda) · [Partner programme](https://www.xrg.com/en/adfw-2026)
 
 <a id="speaker-206"></a>
@@ -1002,13 +1002,13 @@ Role and event evidence: [Secondary listing only](https://b2db.com/conference/ab
 <a id="speaker-027"></a>
 ## Michael Dorrell
 
-Co-Founder, Chairman, & CEO, Stonepeak
+Co-founder, chairman and CEO of infrastructure investor Stonepeak. Before co-founding the firm, he co-led Blackstone’s infrastructure investment group as a senior managing director.
 
 Organisations: [Stonepeak](organisations-s-z.md#org-stonepeak)
 
 Related events: [Global Forces - Trade, Security & AI](programme-07.md#session-043) (Past listing; attendance unverified)
 
-No individual page verified.  
+[Named bio or profile](https://stonepeak.com/about/our-people?person=michael-dorrell)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-253"></a>
@@ -1945,13 +1945,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-269"></a>
 ## Olivia Wassenaar
 
-Global Head of Infrastructure, Apollo Global Management
+Partner and global infrastructure head at Apollo. She serves on the firm’s leadership team and previously spent ten years on Riverstone Holdings’ investment team.
 
 Organisations: [Apollo Global Management](organisations-a-f.md#org-apollo-global-management) · [Apollo](organisations-a-f.md#org-apollo)
 
 Related events: [Investing in the Energy Systems Behind Global Growth](programme-07.md#session-036) (Past listing; attendance unverified) · [Infrastructure Today: The Asset Class in the Artificial Intelligence Age](programme-08.md#session-056) (Past listing; attendance unverified) · [Investing in the energy systems behind global growth](partners.md#partner-003) (Past partner listing; attendance unverified)
 
-No individual page verified.  
+[Named bio or profile](https://www.apollo.com/aboutus/leadership-and-people/olivia-wassenaar)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda) · [Partner programme](https://www.xrg.com/en/adfw-2026)
 
 <a id="speaker-569"></a>
@@ -2719,13 +2719,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-150"></a>
 ## Reda Nidhakou
 
-CEO, VentureOne
+Leads VentureOne, the venture-building arm of Abu Dhabi’s Advanced Technology Research Council. His remit is to commercialise Technology Innovation Institute research; before VentureOne he worked on strategy and portfolio management at EDGE Group.
 
 Organisations: [VentureOne](organisations-s-z.md#org-ventureone)
 
 Related events: [Sovereign Capital, Sovereign Technology: Building Strategic Industries for the Next Decade](programme-09.md#session-135) (Scheduled at cutoff)
 
-No individual page verified.  
+[Named bio or profile](https://www.ventureone.ae/meet-our-team) · [Additional primary source](https://www.ventureone.ae/news/inside-ventureone-how-abu-dhabis-venture-builder-advancing-purpose-driven-deep-tech)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-645"></a>
@@ -2925,11 +2925,11 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 <a id="speaker-025"></a>
 ## Robert Smith
 
-Founder, Chairman & CEO of Vista Equity Partners
+Founded Vista Equity Partners in 2000 and leads it as chairman and CEO. Before Vista, he worked in Goldman Sachs’s technology investment banking business, with a focus on technology and software mergers and acquisitions.
 
 Related events: [How Will AI Affect the Global Economy in the Next Three Years?](programme-07.md#session-025) (Past listing; attendance unverified) · [Tracing the Curve of Tomorrow](programme-08.md#session-061) (Past listing; attendance unverified)
 
-No individual page verified.  
+[Named bio or profile](https://www.vistaequitypartners.com/about/team/robert-f-smith/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-664"></a>
