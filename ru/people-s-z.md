@@ -719,7 +719,9 @@ Co-Founder & General Partner, VentureSouq
 
 Связанные события: [Beyond Capital: How Abu Dhabi Builds the Industries of Tomorrow](programme-09.md#session-139) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Соосновательница и генеральный партнёр VentureSouq. В биографии фирмы указан её инвестиционный опыт с фондом Acumen KawiSafi; организатор отраслевого мероприятия связывает её с климатическими инвестициями VentureSouq. В ADFW она указана на панели о создании отраслевых экосистем; это не подтверждает вложения в компанию другого участника.
+
+Персональные и профессиональные источники: [Биография VentureSouq](https://www.venturesouq.com/team) · [Профиль Forbes Middle East Events](https://forbesmiddleeastevents.com/team-members/sonia-weymuller/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-316"></a>
@@ -1046,7 +1048,9 @@ Chief Business Officer, ADI Foundation
 
 Связанные события: [Sovereign Capital, Sovereign Technology: Building Strategic Industries for the Next Decade](programme-09.md#session-135) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** ADI Foundation называет Сенюту директором по развитию бизнеса. В сообщении о назначении фонд отмечает его прежнюю работу в Visa Government Solutions с государственными организациями по цифровизации и доступу к финансам. В ADFW он указан на панели об инфраструктуре стратегических отраслей, но это не подтверждает совместное внедрение с VentureOne или Space42.
+
+Персональные и профессиональные источники: [Команда ADI Foundation](https://www.adi.foundation/team) · [Сообщение фонда о назначении](https://www.linkedin.com/posts/adifoundation_we-are-pleased-to-announce-the-appointment-activity-7439553752929312768-e1eA)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-464"></a>

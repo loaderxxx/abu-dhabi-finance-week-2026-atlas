@@ -1067,7 +1067,9 @@ Founding Partner MENA, Golden Gate Ventures
 
 Связанные события: [From Lab to Market: Scaling Life Sciences](programme-09.md#session-141) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Golden Gate Ventures относит к работе Линтса с растущими компаниями привлечение инвесторов в фонд и сопровождение портфеля на стадии Series B и позднее. Профиль Kauffman Fellows отдельно связывает его с направлением фонда в странах Персидского залива. В дискуссии ADFW о науках о жизни он указан со стороны инвесторов, а не клинической или регуляторной экспертизы.
+
+Персональные и профессиональные источники: [Биография Golden Gate Ventures](https://www.goldengate.vc/team/michael-lints) · [Профиль Kauffman Fellows](https://www.kauffmanfellows.org/fellows/michael-lints)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-742"></a>
@@ -1915,7 +1917,9 @@ Founder & Managing Partner, Global Ventures
 
 Связанные события: [Building Innovation Ecosystems: Public Private Partnerships](programme-09.md#session-142) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Основательница и управляющий партнёр Global Ventures, венчурной фирмы из ОАЭ, работающей с технологическими компаниями на развивающихся рынках. В собственной биографии Суэйд описывает опыт управления бизнесом и предпринимательства до перехода в инвестиции. В программе Hub71 она указана на панели о государственно-частных экосистемах; это не подтверждает анонс нового фонда.
+
+Персональные и профессиональные источники: [Профессиональная биография](https://noorsweid.com/about) · [Global Ventures](https://www.global.vc/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-787"></a>
@@ -2903,7 +2907,9 @@ Further Ventures
 
 Связанные события: [What Are the Business Opportunities in Digital Assets?](programme-09.md#session-137) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Further Ventures называет Накарми партнёром в своих материалах и указывает его на отдельном Further Network Summit. В сообщении о портфельной компании он комментирует систему вознаграждений Bundle, пример потребительского финтеха. Этот кейс не следует смешивать с панелью ADFW о цифровых активах или считать новой сделкой форума.
+
+Персональные и профессиональные источники: [Профиль Further Network Summit](https://ventures.further.ae/further-network-summit-2026) · [Сообщение о портфельной компании](https://www.further.ae/news/bundle-launches-worlds-first-networked-rewards-platform-introducing-a-new-alternative-to-discounts-and-cashback)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-344"></a>
@@ -2939,7 +2945,9 @@ Dean, Stern School of Business, NYU Abu Dhabi
 
 Связанные события: [Announcement of the 2026 Cities of Finance Benchmark, with Stern at NYUAD](programme-07.md#session-017) (Было в программе; неизвестно, выступал ли) · [Beyond Capital: How Abu Dhabi Builds the Industries of Tomorrow](programme-09.md#session-139) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Первый декан Stern при NYU Abu Dhabi, совместной инициативы NYU Stern и NYU Abu Dhabi, и профессор международного менеджмента. Публичные страницы университета подтверждают его академическую роль. В атласе две связанные дискуссии; ни одна запись сама по себе не подтверждает университетское партнёрство.
+
+Персональные и профессиональные источники: [Профиль Stern NYUAD](https://stern.nyuad.nyu.edu/faculty/rob-salomon/) · [Биография NYU Stern](https://www.stern.nyu.edu/faculty/bio/robert-salomon)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-025"></a>

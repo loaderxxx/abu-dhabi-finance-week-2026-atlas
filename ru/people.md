@@ -10,15 +10,21 @@
 
 | Группа | Карточек | Есть индивидуальная ссылка |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 51 |
-| [G-L](people-g-l.md) | 167 | 52 |
-| [M-R](people-m-r.md) | 240 | 52 |
-| [S-Z](people-s-z.md) | 141 | 30 |
+| [A-F](people-a-f.md) | 239 | 54 |
+| [G-L](people-g-l.md) | 167 | 54 |
+| [M-R](people-m-r.md) | 240 | 56 |
+| [S-Z](people-s-z.md) | 141 | 32 |
 
 
-**185** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **78** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
+**196** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **89** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
 
 [Поисковый индекс CSV](../data/people-search.csv) · [Связи людей, организаций и событий](../data/entity-relations.csv)
+
+## Новые справки: стартапы и инвесторы Growth Stage
+
+[Noor Sweid](people-m-r.md#speaker-199) · [Annelie Ajami](people-a-f.md#speaker-326) · [Michael Lints](people-m-r.md#speaker-370) · [Sonia Weymuller](people-s-z.md#speaker-463) · [Bilal Baloch](people-a-f.md#speaker-601) · [Karim Sabbagh](people-g-l.md#speaker-393) · [Robert Salomon](people-m-r.md#speaker-240) · [Charles Lu](people-a-f.md#speaker-439) · [Khatija Ali](people-g-l.md#speaker-627) · [Dr. Svyatoslav Senyuta](people-s-z.md#speaker-302) · [Robbie Nakarmi](people-m-r.md#speaker-647)
+
+Для навигации по программам: на ADFW Hub71 [назвал семь компаний Bright](https://www.hub71.com/latest-news/press-release/hub71-selects-seven-high-performing-startups-for-bright-programme-to-accelerate-growth-from-abu-dhabi), включая [BioSapien](people-g-l.md#speaker-627), отобранных по коммерческому прогрессу и готовности развиваться из Абу-Даби. Это не стартовый набор для идей: у Hub71 отдельно есть [Initiate](https://www.hub71.com/program/initiate) для стадии идеи или pre-MVP и [Access](https://www.hub71.com/program/access-programme) для следующей стадии. Участие в панели [о государственно-частных экосистемах](programme-09.md#session-142) не подтверждает приём в программу.
 
 ## Новые справки: финтех и платёжная инфраструктура
 

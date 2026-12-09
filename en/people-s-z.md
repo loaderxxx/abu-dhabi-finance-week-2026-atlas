@@ -719,7 +719,9 @@ Organisations: [VentureSouq](organisations-s-z.md#org-venturesouq)
 
 Related events: [Beyond Capital: How Abu Dhabi Builds the Industries of Tomorrow](programme-09.md#session-139) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Co-founder and general partner at VentureSouq. The firm traces her earlier investment work with Acumen’s KawiSafi Fund; an organiser profile links her to VentureSouq's climate investing. ADFW lists her on industrial ecosystem building, not a confirmed investment in another panelist's company.
+
+Individual and professional sources: [VentureSouq team biography](https://www.venturesouq.com/team) · [Forbes Middle East event biography](https://forbesmiddleeastevents.com/team-members/sonia-weymuller/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-316"></a>
@@ -1046,7 +1048,9 @@ Organisations: [ADI Foundation](organisations-a-f.md#org-adi-foundation)
 
 Related events: [Sovereign Capital, Sovereign Technology: Building Strategic Industries for the Next Decade](programme-09.md#session-135) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** ADI Foundation names Senyuta its chief business officer. Its announcement traces his earlier Visa Government Solutions work with public institutions on digitisation and financial access. The ADFW listing places him in strategic-industry infrastructure; it is not evidence of a shared deployment with VentureOne or Space42.
+
+Individual and professional sources: [ADI Foundation team](https://www.adi.foundation/team) · [Foundation appointment announcement](https://www.linkedin.com/posts/adifoundation_we-are-pleased-to-announce-the-appointment-activity-7439553752929312768-e1eA)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-464"></a>

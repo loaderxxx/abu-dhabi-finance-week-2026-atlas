@@ -1635,7 +1635,9 @@ MD, Space42
 
 Связанные события: [Sovereign Capital, Sovereign Technology: Building Strategic Industries for the Next Decade](programme-09.md#session-135) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Управляющий директор Space42. По биографии компании, раньше он руководил переходом SES к работе на нескольких орбитах и с несколькими видами услуг, а в E-Space занимался спутниковым интернетом вещей. В программе о суверенных технологиях он указан как руководитель космического бизнеса; общего проекта с другими спикерами это не подтверждает.
+
+Персональные и профессиональные источники: [Биография Space42](https://space42.ai/en/about-us/leadership-team/karim-michel-sabbagh/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-623"></a>
@@ -1783,7 +1785,9 @@ BioSapien
 
 Связанные события: [From Lab to Market: Scaling Life Sciences](programme-09.md#session-141) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Основательница и генеральный директор BioSapien, согласно отчёту Hub71. Два сообщения Hub71 фиксируют разные этапы: переход к первой фазе клинических испытаний в Абу-Даби и отдельный отбор BioSapien в программу Bright 2026. Ни один этап не означает разрешение на коммерческое клиническое применение.
+
+Персональные и профессиональные источники: [Профиль основательницы в отчёте Hub71](https://www.hub71.com/storage/reports/pdf_files/hub71-impact-report-2025_6a268c27354bc.pdf#page=30) · [Сообщение об этапе испытаний](https://www.hub71.com/index.php/latest-news/blog/hub71-startup-biosapien-advances-to-phase-i-clinical-trials-in-abu-dhabi) · [Сообщение о наборе Bright](https://www.hub71.com/latest-news/press-release/hub71-selects-seven-high-performing-startups-for-bright-programme-to-accelerate-growth-from-abu-dhabi)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-324"></a>

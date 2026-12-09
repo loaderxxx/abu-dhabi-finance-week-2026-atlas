@@ -1058,7 +1058,9 @@ Organisations: [Anamcara](organisations-a-f.md#org-anamcara)
 
 Related events: [Building Innovation Ecosystems: Public Private Partnerships](programme-09.md#session-142) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Founded Anamcara Capital as a solo general partner. LSE identifies her as an alumna and confirms the firm's early-stage European software and AI focus; Anamcara names pre-seed and seed as its stages. The ADFW public–private partnerships slot is not evidence that the fund's geographic mandate changed.
+
+Individual and professional sources: [LSE alumni profile](https://www.lse.ac.uk/government/alumni/alumni-stories/annelie-ajami) · [Anamcara investment focus](https://www.anamcaracapital.com/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-738"></a>
@@ -1517,7 +1519,9 @@ Organisations: [Shorooq](organisations-s-z.md#org-shorooq) · [Shorooq Partners]
 
 Related events: [Building Innovation Ecosystems: Public Private Partnerships](programme-09.md#session-142) (Scheduled at cutoff) · [Money rewritten: The new architecture of finance](partners.md#partner-020) (Scheduled at cutoff) · [Money Rewritten](news.md#item-029) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Shorooq lists Baloch as partner and describes his portfolio support work in hiring, strategy and fundraising. Its individual feature also notes his work as a co-founder on the technology behind the Enquire AI matching platform. These are portfolio operations and founder experience, not a promise of funding made at the ADFW panel.
+
+Individual and professional sources: [Shorooq individual feature](https://www.shorooq.com/perspectives/meet-dr-bilal-baloch) · [Shorooq team](https://www.shorooq.com/team) · [Portfolio-support interview](https://www.shorooq.com/perspectives/groundbreakers-ep-1-unlocking-success-with-value-creation-dr-bilal-baloch)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [Published evidence](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-705"></a>
@@ -1811,7 +1815,9 @@ Organisations: [Espresso Systems](organisations-a-f.md#org-espresso-systems)
 
 Related events: [From Infrastructure to Application: Where Blockchain Is Delivering Value](programme-09.md#session-150) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Co-founder and chief operating officer of Espresso Systems. The company describes blockchain infrastructure for application teams that want more control and connectivity across networks. A Hong Kong FinTech Week organiser biography records his previous cryptography research at Stanford. The ADFW listing does not establish a named deployment.
+
+Individual and professional sources: [Espresso Systems team](https://www.espressosys.com/about) · [FinTech Week organiser biography](https://www.fintechweek.hk/speakers?41ec665f_page=2&565bd473_page=2)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-672"></a>

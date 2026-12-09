@@ -1067,7 +1067,9 @@ Organisations: [Golden Gate Ventures](organisations-g-l.md#org-golden-gate-ventu
 
 Related events: [From Lab to Market: Scaling Life Sciences](programme-09.md#session-141) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Golden Gate Ventures describes Lints's growth work as including fundraising from fund investors and managing portfolio investments at Series B and beyond. A Kauffman Fellows profile separately places him in the firm's GCC investment effort. His ADFW life-sciences listing represents an investor viewpoint, not clinical or regulatory approval.
+
+Individual and professional sources: [Golden Gate Ventures biography](https://www.goldengate.vc/team/michael-lints) · [Kauffman Fellows profile](https://www.kauffmanfellows.org/fellows/michael-lints)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-742"></a>
@@ -1915,7 +1917,9 @@ Organisations: [Global Ventures](organisations-g-l.md#org-global-ventures)
 
 Related events: [Building Innovation Ecosystems: Public Private Partnerships](programme-09.md#session-142) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Founder and managing partner of Global Ventures, a UAE-based firm investing in technology companies across emerging markets. Her own biography describes a career as an operator and entrepreneur before venture investing. The Hub71 programme credits her in a discussion about public–private innovation ecosystems; it is not evidence that the firm announced a new fund there.
+
+Individual and professional sources: [Professional biography](https://noorsweid.com/about) · [Global Ventures](https://www.global.vc/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-787"></a>
@@ -2903,7 +2907,9 @@ Organisations: [Further Ventures](organisations-a-f.md#org-further-ventures)
 
 Related events: [What Are the Business Opportunities in Digital Assets?](programme-09.md#session-137) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Further Ventures identifies Nakarmi as a partner in its own public materials and lists him at its separate Further Network Summit. A portfolio announcement connects him to Bundle's networked rewards work, illustrating one consumer-fintech use case. That example is separate from the ADFW digital-assets panel and does not establish a new deal there.
+
+Individual and professional sources: [Further Network Summit profile](https://ventures.further.ae/further-network-summit-2026) · [Portfolio announcement](https://www.further.ae/news/bundle-launches-worlds-first-networked-rewards-platform-introducing-a-new-alternative-to-discounts-and-cashback)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-344"></a>
@@ -2939,7 +2945,9 @@ Organisations: [NYU Abu Dhabi](organisations-m-r.md#org-nyu-abu-dhabi)
 
 Related events: [Announcement of the 2026 Cities of Finance Benchmark, with Stern at NYUAD](programme-07.md#session-017) (Past listing; attendance unverified) · [Beyond Capital: How Abu Dhabi Builds the Industries of Tomorrow](programme-09.md#session-139) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Inaugural dean of Stern at NYU Abu Dhabi, the joint initiative of NYU Stern and NYU Abu Dhabi, and professor of international management. His public faculty profiles establish the education and research role. His ADFW card links to two programme discussions; neither credit establishes a university partnership.
+
+Individual and professional sources: [Stern NYUAD faculty profile](https://stern.nyuad.nyu.edu/faculty/rob-salomon/) · [NYU Stern faculty biography](https://www.stern.nyu.edu/faculty/bio/robert-salomon)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-025"></a>

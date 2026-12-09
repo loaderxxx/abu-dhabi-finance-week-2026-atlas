@@ -10,15 +10,21 @@ Find a name in its alphabetical range. Every linked name opens its own card; ali
 
 | Range | Cards | Has individual link |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 51 |
-| [G-L](people-g-l.md) | 167 | 52 |
-| [M-R](people-m-r.md) | 240 | 52 |
-| [S-Z](people-s-z.md) | 141 | 30 |
+| [A-F](people-a-f.md) | 239 | 54 |
+| [G-L](people-g-l.md) | 167 | 54 |
+| [M-R](people-m-r.md) | 240 | 56 |
+| [S-Z](people-s-z.md) | 141 | 32 |
 
 
-**185** cards link to individual pages, including **119** Milken-listed profiles and **78** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
+**196** cards link to individual pages, including **119** Milken-listed profiles and **89** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
 
 [Searchable index CSV](../data/people-search.csv) · [Person–organisation–event relations](../data/entity-relations.csv)
+
+## New research: Growth Stage founders and investors
+
+[Noor Sweid](people-m-r.md#speaker-199) · [Annelie Ajami](people-a-f.md#speaker-326) · [Michael Lints](people-m-r.md#speaker-370) · [Sonia Weymuller](people-s-z.md#speaker-463) · [Bilal Baloch](people-a-f.md#speaker-601) · [Karim Sabbagh](people-g-l.md#speaker-393) · [Robert Salomon](people-m-r.md#speaker-240) · [Charles Lu](people-a-f.md#speaker-439) · [Khatija Ali](people-g-l.md#speaker-627) · [Dr. Svyatoslav Senyuta](people-s-z.md#speaker-302) · [Robbie Nakarmi](people-m-r.md#speaker-647)
+
+Programme navigation: at ADFW, Hub71 [named seven Bright companies](https://www.hub71.com/latest-news/press-release/hub71-selects-seven-high-performing-startups-for-bright-programme-to-accelerate-growth-from-abu-dhabi), including [BioSapien](people-g-l.md#speaker-627), selected for commercial progress and commitment to growing from Abu Dhabi. Bright is not an idea-stage intake: [Initiate](https://www.hub71.com/program/initiate) is for idea or pre-MVP founders, and [Access](https://www.hub71.com/program/access-programme) is a separate next-stage option. The [public–private ecosystems panel](programme-09.md#session-142) is not evidence of programme admission.
 
 ## New research: fintech and payment infrastructure
 

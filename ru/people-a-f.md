@@ -1058,7 +1058,9 @@ Founder & General Partner, Anamcara
 
 Связанные события: [Building Innovation Ecosystems: Public Private Partnerships](programme-09.md#session-142) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Основала Anamcara Capital как единственный генеральный партнёр. LSE подтверждает, что она выпускница школы, а фирма инвестирует в европейское ПО и ИИ. Сама Anamcara указывает стадии pre-seed и seed. Тема государственно-частного партнёрства в программе ADFW не означает, что фонд изменил географию инвестиций.
+
+Персональные и профессиональные источники: [Профиль выпускницы LSE](https://www.lse.ac.uk/government/alumni/alumni-stories/annelie-ajami) · [Инвестиционный фокус Anamcara](https://www.anamcaracapital.com/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-738"></a>
@@ -1517,7 +1519,9 @@ Shorooq
 
 Связанные события: [Building Innovation Ecosystems: Public Private Partnerships](programme-09.md#session-142) (В программе на момент среза) · [Money rewritten: The new architecture of finance](partners.md#partner-020) (В программе на момент среза) · [Money Rewritten](news.md#item-029) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Shorooq указывает Балоча партнёром и описывает его работу с командами портфельных компаний, их стратегией и привлечением капитала. В персональном материале фирмы также указан его опыт сооснователя, работавшего над технологией подбора экспертов Enquire AI. Это опыт сопровождения портфеля и создания компании, а не обещание финансирования на панели ADFW.
+
+Персональные и профессиональные источники: [Персональный материал Shorooq](https://www.shorooq.com/perspectives/meet-dr-bilal-baloch) · [Команда Shorooq](https://www.shorooq.com/team) · [Интервью о работе с портфелем](https://www.shorooq.com/perspectives/groundbreakers-ep-1-unlocking-success-with-value-creation-dr-bilal-baloch)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Опубликованные материалы](https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-705"></a>
@@ -1811,7 +1815,9 @@ Co-founder & COO, Espresso Systems
 
 Связанные события: [From Infrastructure to Application: Where Blockchain Is Delivering Value](programme-09.md#session-150) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Сооснователь и операционный директор Espresso Systems. Компания разрабатывает блокчейн-инфраструктуру для команд, которым нужны контроль над приложениями и совместимость между сетями. В биографии Hong Kong FinTech Week указана его прежняя исследовательская работа по криптографии в Stanford. Запись ADFW не подтверждает конкретное внедрение.
+
+Персональные и профессиональные источники: [Команда Espresso Systems](https://www.espressosys.com/about) · [Биография организатора FinTech Week](https://www.fintechweek.hk/speakers?41ec665f_page=2&565bd473_page=2)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-672"></a>
