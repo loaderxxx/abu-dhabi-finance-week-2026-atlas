@@ -307,13 +307,15 @@ Evidence: [Source](https://www.adfw.com/event/2026/speakers)
 <a id="org-abu-dhabi-investment-council"></a>
 ## Abu Dhabi Investment Council
 
-Named in the linked public records. A separate description of its operations has not yet been verified.
+A sovereign wealth fund established in 2007 and wholly owned by Mubadala Investment Company. ADIC is a distinct organisation within Mubadala, not the similarly named Abu Dhabi Investment Authority.
+
+**ADFW 2026 programme:** AIMA’s 8 December programme lists ADIC’s public-markets CIO Shiv Srinivasan on the panel on geopolitics and portfolios. No attendance or sponsorship inferred.
 
 Events and coverage: [To Build or Not to Build?](programme-07.md#session-045) · [From Headlines to Holdings](partners.md#partner-008) · [The AI Enabled Hedge Fund](partners.md#partner-011)
 
 Named on people cards: [Edward Winter](people-a-f.md#speaker-040) · [Shiv Srinivasan](people-s-z.md#speaker-125) · [Fraz Siddiqui](people-a-f.md#speaker-134)
 
-No direct organisation page verified.  
+[Official organisation source](https://www.adic.ae/en/about-us)  
 Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html) · [Source](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-abu-dhabi-investment-council-chairman-awqaf-abu-dhabi"></a>
@@ -347,13 +349,15 @@ Evidence: [Source](https://www.adgm.com/media/announcements/adfw-2026-unveils-la
 <a id="org-actis"></a>
 ## Actis
 
-Named in the linked public records. A separate description of its operations has not yet been verified.
+An infrastructure investor focused on energy transition, digitalisation and supply-chain infrastructure. General Atlantic completed its acquisition of Actis in October 2024; Actis operates as its sustainable infrastructure business.
+
+**ADFW 2026 programme:** XRG lists chairman Torbjorn Caesar for the 7 December panel on investments in energy systems. No attendance or sponsorship inferred.
 
 Events and coverage: [Investing in the energy systems behind global growth](partners.md#partner-003)
 
 Named on people cards: [Torbjorn Caesar](people-s-z.md#speaker-545)
 
-No direct organisation page verified.  
+[Official organisation source](https://www.act.is/about-us/) · [Additional primary source](https://www.act.is/2024/10/02/general-atlantic-completes-actis-acquisition/)  
 Evidence: [Source](https://www.xrg.com/en/adfw-2026) · [Source](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-actor-entrepreneur-investor"></a>
@@ -623,25 +627,29 @@ Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](http
 <a id="org-adnoc-drilling"></a>
 ## ADNOC Drilling
 
-Named in the linked public records. A separate description of its operations has not yet been verified.
+A drilling and oilfield services company in the ADNOC group. It supplies land, offshore and island drilling operations and integrates well completion and related oilfield services.
+
+**ADFW 2026 programme:** XRG lists CFO Youssef Salem on the 7 December panel on delivery and financing of energy infrastructure. No attendance or sponsorship inferred.
 
 Events and coverage: [Who Will Build the Infrastructure the World Needs?](programme-07.md#session-038) · [Building the infrastructure the world needs](partners.md#partner-005)
 
 Named on people cards: [Youssef Salem](people-s-z.md#speaker-239)
 
-No direct organisation page verified.  
+[Official organisation source](https://adnocdrilling.ae/en/operations-and-services/drilling-operations-and-services) · [Additional primary source](https://www.adnocdrilling.ae/en/investor-relations/investment-case/operations-and-services)  
 Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](https://www.xrg.com/en/adfw-2026) · [Source](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-adnoc-gas"></a>
 ## ADNOC Gas
 
-Named in the linked public records. A separate description of its operations has not yet been verified.
+An ADNOC subsidiary that processes gas and operates transmission and export infrastructure. Its Das Island facilities liquefy gas for export. The company began trading on the Abu Dhabi Securities Exchange in March 2023.
+
+**ADFW 2026 programme:** The 7 December XRG programme lists CFO Peter van Driel on the panel on power supply for AI. No attendance or sponsorship inferred.
 
 Events and coverage: [The Power Behind AI: Closing the Electricity Gap](programme-07.md#session-037) · [The Power Behind AI: Closing the Electricity Gap](partners.md#partner-004)
 
 Named on people cards: [Fatema Al Nuaimi](people-a-f.md#speaker-448) · [Peter van Driel](people-m-r.md#speaker-784)
 
-No direct organisation page verified.  
+[Official organisation source](https://adnocgas.ae/en/our-company) · [Additional primary source](https://adnocgas.ae/en/our-operations/lng)  
 Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](https://www.xrg.com/en/adfw-2026) · [Source](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-adrec-dmt"></a>
@@ -657,13 +665,15 @@ Evidence: [Source](https://www.adfw.com/event/2026/speakers)
 <a id="org-africa50"></a>
 ## Africa50
 
-Named in the linked public records. A separate description of its operations has not yet been verified.
+An investor and asset manager focused on African infrastructure. Its project development arm helps prepare projects for financing; its project finance arm invests equity or quasi-equity near financial close and in growth transactions.
+
+**ADFW 2026 programme:** XRG lists chief executive Alain Ebobissé on the 7 December discussion about attracting capital to energy infrastructure. No attendance or sponsorship inferred.
 
 Events and coverage: [What Will Make Energy Capital Move? Global Perspectives on the Energy Investment Opportunity](programme-07.md#session-035) · [Capital for African infrastructure](programme-10.md#session-158) · [Financing the energy investment opportunity](partners.md#partner-002)
 
 Named on people cards: [Alain Ebobisse](people-a-f.md#speaker-229)
 
-No direct organisation page verified.  
+[Official organisation source](https://www.africa50.com/our-company/) · [Additional primary source](https://www.africa50.com/investing-for-growth/investment-vehicles/project-finance/)  
 Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](https://www.xrg.com/en/adfw-2026) · [Source](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-agf"></a>
@@ -2145,13 +2155,15 @@ Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](http
 <a id="org-cpp-investments"></a>
 ## CPP Investments
 
-Named in the linked public records. A separate description of its operations has not yet been verified.
+The Canada Pension Plan Investment Board invests the CPP Fund under a statutory mandate to seek returns without undue risk of loss. An independent board oversees investment decisions; participating governments do not direct individual investments.
+
+**ADFW 2026 programme:** The 7 December XRG programme lists Max Biagosch, then credited as global head of real assets, for the panel on investing in energy systems. No attendance or sponsorship inferred.
 
 Events and coverage: [Investing in the Energy Systems Behind Global Growth](programme-07.md#session-036) · [Beyond the Cycle: How Long-Term Institutions Invest](programme-08.md#session-055) · [Investing in the energy systems behind global growth](partners.md#partner-003)
 
 Named on people cards: [Maximilian Biagosch](people-m-r.md#speaker-133) · [John Graham](people-g-l.md#speaker-032)
 
-No direct organisation page verified.  
+[Official organisation source](https://www.cppinvestments.com/wp-content/uploads/2024/07/CPP-Investments-F2024-Annual-Report.pdf#page=11)  
 Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](https://www.xrg.com/en/adfw-2026) · [Source](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-craftt"></a>
@@ -2327,13 +2339,15 @@ Evidence: [Source](https://www.adfw.com/event/2026/speakers)
 <a id="org-digitalbridge"></a>
 ## DigitalBridge
 
-Named in the linked public records. A separate description of its operations has not yet been verified.
+A digital infrastructure investment manager. Its focus includes data centres, mobile towers, fibre networks, small cells and edge infrastructure. The firm describes operating and expanding businesses in those segments through portfolio companies.
+
+**ADFW 2026 programme:** XRG lists CEO Marc Ganzi on the 7 December panel on power constraints for AI and data centres. No attendance or sponsorship inferred.
 
 Events and coverage: [The Power Behind AI: Closing the Electricity Gap](programme-07.md#session-037) · [The Power Behind AI: Closing the Electricity Gap](partners.md#partner-004)
 
 Named on people cards: [Marc Ganzi](people-m-r.md#speaker-220)
 
-No direct organisation page verified.  
+[Official organisation source](https://www.digitalbridge.com/about) · [Additional primary source](https://www.digitalbridge.com/business)  
 Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](https://www.xrg.com/en/adfw-2026) · [Source](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-droplinked"></a>

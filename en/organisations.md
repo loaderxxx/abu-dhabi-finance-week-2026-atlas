@@ -20,6 +20,12 @@ The index retains source variants. It is not a ranking, complete exhibitor list,
 
 - **Official partner**: [ADIO](organisations-a-f.md#org-adio) · [Sirius](organisations-s-z.md#org-sirius) · [Ripple](organisations-m-r.md#org-ripple) · [HSBC](organisations-g-l.md#org-hsbc) · [PGIM](organisations-m-r.md#org-pgim) · [ADIB](organisations-a-f.md#org-adib) · [Solana Foundation](organisations-s-z.md#org-solana-foundation) · [Al Liwan](organisations-a-f.md#org-al-liwan) · [eToro](organisations-a-f.md#org-etoro) · [Numou](organisations-m-r.md#org-numou)
 
+## Researched organisation profiles
+
+The index has 565 organisation cards: 76 with a researched summary, 43 with a direct URL only and 446 based on public credits only. These categories describe verification, not participation.
+
+**Energy, digital infrastructure and allocation:** [Kimmeridge](organisations-g-l.md#org-kimmeridge) · [Africa50](organisations-a-f.md#org-africa50) · [Masdar](organisations-m-r.md#org-masdar) · [CPP Investments](organisations-a-f.md#org-cpp-investments) · [ADNOC Gas](organisations-a-f.md#org-adnoc-gas) · [DigitalBridge](organisations-a-f.md#org-digitalbridge) · [ADNOC Drilling](organisations-a-f.md#org-adnoc-drilling) · [Actis](organisations-a-f.md#org-actis) · [Ninety One](organisations-m-r.md#org-ninety-one) · [Abu Dhabi Investment Council](organisations-a-f.md#org-abu-dhabi-investment-council)
+
 ## Downloads and sources
 
 [Organisation search CSV](../data/organisations-search.csv) · [Entity relations CSV](../data/entity-relations.csv) · [ADGM’s partner announcement](https://www.adgm.com/media/announcements/adfw-2026-unveils-largest-ever-partner-driven-programme-headlined-by-limad)

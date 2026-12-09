@@ -192,13 +192,15 @@ Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](http
 <a id="org-masdar"></a>
 ## Masdar
 
-Named in the linked public records. A separate description of its operations has not yet been verified.
+Abu Dhabi Future Energy Company is a clean-energy developer established in 2006. Its portfolio includes solar projects such as Shams 1 and offshore wind developments; TAQA, Mubadala and ADNOC became joint shareholders in 2022.
+
+**ADFW 2026 programme:** XRG lists chief executive Mohamed Al Ramahi on the 7 December panel on financing energy investment. No attendance or sponsorship inferred.
 
 Events and coverage: [What Will Make Energy Capital Move? Global Perspectives on the Energy Investment Opportunity](programme-07.md#session-035) · [Energy Security and Resilience: A UAE View](programme-10.md#session-159) · [Financing the energy investment opportunity](partners.md#partner-002)
 
 Named on people cards: [Mohamed Jameel Al Ramahi](people-m-r.md#speaker-127) · [Mazin Khan](people-m-r.md#speaker-289) · [Mohamed Al Ramahi](people-m-r.md#speaker-783)
 
-No direct organisation page verified.  
+[Official organisation source](https://masdar.ae/en/our-company/history-and-legacy) · [Additional primary source](https://masdar.ae/en/news/newsroom/masdar-20-years-of-powering-the-worlds-clean-energy-future)  
 Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](https://www.xrg.com/en/adfw-2026) · [Source](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-master-ventures-wlth"></a>
@@ -684,13 +686,15 @@ Evidence: [Source](https://www.adfw.com/event/2026/speakers)
 <a id="org-ninety-one"></a>
 ## Ninety One
 
-Named in the linked public records. A separate description of its operations has not yet been verified.
+An active asset manager founded in South Africa in 1991 as Investec Asset Management. It became independent in 2020 and operates across global equities, fixed income, credit and emerging markets.
+
+**ADFW 2026 programme:** XRG lists founder and CEO Hendrik du Toit on the 7 December energy-investment panel. No attendance or sponsorship inferred.
 
 Events and coverage: [Financing the energy investment opportunity](partners.md#partner-002)
 
 Named on people cards: [Hendrik du Toit](people-g-l.md#speaker-034)
 
-No direct organisation page verified.  
+[Official organisation source](https://ninetyone.com/en/about-us) · [Additional primary source](https://ninetyone.com/en/newsroom/ninety-one-completes-demerger-and-launches-new-brand)  
 Evidence: [Source](https://www.xrg.com/en/adfw-2026) · [Source](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-northern-trust"></a>

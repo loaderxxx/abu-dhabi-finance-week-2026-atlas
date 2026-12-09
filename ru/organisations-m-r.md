@@ -192,13 +192,15 @@
 <a id="org-masdar"></a>
 ## Masdar
 
-Название опубликовано в связанных карточках. Отдельная справка о деятельности пока не проверена.
+Abu Dhabi Future Energy Company — компания по развитию чистой энергетики, созданная в 2006 году. В её портфеле солнечная станция Shams 1 и проекты морской ветроэнергетики; в 2022 году её совладельцами стали TAQA, Mubadala и ADNOC.
+
+**Программа ADFW 2026:** XRG указала гендиректора Мохамеда Аль Рамахи в программе панели о финансировании энергетических проектов 7 декабря. Участие в панели и спонсорство не подтверждаются одной записью в программе.
 
 События и материалы: [What Will Make Energy Capital Move? Global Perspectives on the Energy Investment Opportunity](programme-07.md#session-035) · [Energy Security and Resilience: A UAE View](programme-10.md#session-159) · [Financing the energy investment opportunity](partners.md#partner-002)
 
 Упоминания в карточках людей: [Mohamed Jameel Al Ramahi](people-m-r.md#speaker-127) · [Mazin Khan](people-m-r.md#speaker-289) · [Mohamed Al Ramahi](people-m-r.md#speaker-783)
 
-Прямая страница организации не подтверждена.  
+[Официальный источник организации](https://masdar.ae/en/our-company/history-and-legacy) · [Дополнительный первоисточник](https://masdar.ae/en/news/newsroom/masdar-20-years-of-powering-the-worlds-clean-energy-future)  
 Подтверждения: [Источник](https://www.adfw.com/event/2026/full-agenda) · [Источник](https://www.xrg.com/en/adfw-2026) · [Источник](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-master-ventures-wlth"></a>
@@ -684,13 +686,15 @@
 <a id="org-ninety-one"></a>
 ## Ninety One
 
-Название опубликовано в связанных карточках. Отдельная справка о деятельности пока не проверена.
+Компания по активному управлению инвестициями, основанная в ЮАР в 1991 году под названием Investec Asset Management. Стала независимой в 2020 году. Среди её направлений — глобальные акции, облигации, кредитные стратегии и развивающиеся рынки.
+
+**Программа ADFW 2026:** XRG указала основателя и гендиректора Хендрика дю Туа в программе панели об инвестициях в энергетику 7 декабря. Участие в панели и спонсорство не подтверждаются одной записью в программе.
 
 События и материалы: [Financing the energy investment opportunity](partners.md#partner-002)
 
 Упоминания в карточках людей: [Hendrik du Toit](people-g-l.md#speaker-034)
 
-Прямая страница организации не подтверждена.  
+[Официальный источник организации](https://ninetyone.com/en/about-us) · [Дополнительный первоисточник](https://ninetyone.com/en/newsroom/ninety-one-completes-demerger-and-launches-new-brand)  
 Подтверждения: [Источник](https://www.xrg.com/en/adfw-2026) · [Источник](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-northern-trust"></a>

@@ -1095,13 +1095,15 @@
 <a id="org-kimmeridge"></a>
 ## Kimmeridge
 
-Название опубликовано в связанных карточках. Отдельная справка о деятельности пока не проверена.
+Инвестиционная компания в энергетике, которая напрямую вкладывает средства и участвует в управлении портфельными компаниями. Одна из них, Caturus, работает с добычей газа и СПГ; Commonwealth LNG указан как отдельный проект в США.
+
+**Программа ADFW 2026:** XRG указала управляющего партнёра Нила Макмахона в программе дискуссии 7 декабря об Argentina LNG. Это не подтверждает участие Kimmeridge в самом проекте. Участие в панели и спонсорство не подтверждаются одной записью в программе.
 
 События и материалы: [Argentina LNG: The Financing Anatomy of a $50bn Partnership](programme-07.md#session-034) · [To Build or Not to Build?](programme-07.md#session-045) · [Argentina LNG case study](partners.md#partner-001)
 
 Упоминания в карточках людей: [Neil McMahon](people-m-r.md#speaker-541)
 
-Прямая страница организации не подтверждена.  
+[Официальный источник организации](https://kimmeridge.com/) · [Дополнительный первоисточник](https://kimmeridge.com/select-investments/) · [Дополнительный первоисточник](https://kimmeridge.com/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la/)  
 Подтверждения: [Источник](https://www.adfw.com/event/2026/full-agenda) · [Источник](https://www.xrg.com/en/adfw-2026) · [Источник](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-kirkoswald-asset-management"></a>

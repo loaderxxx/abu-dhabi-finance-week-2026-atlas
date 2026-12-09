@@ -20,6 +20,12 @@
 
 - **Официальный партнёр**: [ADIO](organisations-a-f.md#org-adio) · [Sirius](organisations-s-z.md#org-sirius) · [Ripple](organisations-m-r.md#org-ripple) · [HSBC](organisations-g-l.md#org-hsbc) · [PGIM](organisations-m-r.md#org-pgim) · [ADIB](organisations-a-f.md#org-adib) · [Solana Foundation](organisations-s-z.md#org-solana-foundation) · [Al Liwan](organisations-a-f.md#org-al-liwan) · [eToro](organisations-a-f.md#org-etoro) · [Numou](organisations-m-r.md#org-numou)
 
+## Проверенные справки об организациях
+
+В индексе 565 карточек: 76 с проверенной справкой, 43 только с прямой ссылкой и 446 только с публичным упоминанием. Это уровни проверки, а не сведения о присутствии.
+
+**Энергетика, цифровая инфраструктура и распределение капитала:** [Kimmeridge](organisations-g-l.md#org-kimmeridge) · [Africa50](organisations-a-f.md#org-africa50) · [Masdar](organisations-m-r.md#org-masdar) · [CPP Investments](organisations-a-f.md#org-cpp-investments) · [ADNOC Gas](organisations-a-f.md#org-adnoc-gas) · [DigitalBridge](organisations-a-f.md#org-digitalbridge) · [ADNOC Drilling](organisations-a-f.md#org-adnoc-drilling) · [Actis](organisations-a-f.md#org-actis) · [Ninety One](organisations-m-r.md#org-ninety-one) · [Abu Dhabi Investment Council](organisations-a-f.md#org-abu-dhabi-investment-council)
+
 ## Поиск и источники
 
 [Организации CSV](../data/organisations-search.csv) · [Связи CSV](../data/entity-relations.csv) · [Объявление ADGM о партнёрах](https://www.adgm.com/media/announcements/adfw-2026-unveils-largest-ever-partner-driven-programme-headlined-by-limad)

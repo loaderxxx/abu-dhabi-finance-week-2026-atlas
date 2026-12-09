@@ -307,13 +307,15 @@
 <a id="org-abu-dhabi-investment-council"></a>
 ## Abu Dhabi Investment Council
 
-Название опубликовано в связанных карточках. Отдельная справка о деятельности пока не проверена.
+Суверенный фонд, созданный в 2007 году. Полностью принадлежит Mubadala Investment Company и является отдельной организацией в её составе; не следует путать ADIC с Abu Dhabi Investment Authority.
+
+**Программа ADFW 2026:** В программе AIMA на 8 декабря Шив Сринивасан, инвестиционный директор ADIC по публичным рынкам, указан в панели о геополитике и структуре портфелей. Участие в панели и спонсорство не подтверждаются одной записью в программе.
 
 События и материалы: [To Build or Not to Build?](programme-07.md#session-045) · [From Headlines to Holdings](partners.md#partner-008) · [The AI Enabled Hedge Fund](partners.md#partner-011)
 
 Упоминания в карточках людей: [Edward Winter](people-a-f.md#speaker-040) · [Shiv Srinivasan](people-s-z.md#speaker-125) · [Fraz Siddiqui](people-a-f.md#speaker-134)
 
-Прямая страница организации не подтверждена.  
+[Официальный источник организации](https://www.adic.ae/en/about-us)  
 Подтверждения: [Источник](https://www.adfw.com/event/2026/full-agenda) · [Источник](https://www.aima.org/events/aima-global-hedge-fund-platform-adfw-2026/agenda.html) · [Источник](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-abu-dhabi-investment-council-chairman-awqaf-abu-dhabi"></a>
@@ -347,13 +349,15 @@
 <a id="org-actis"></a>
 ## Actis
 
-Название опубликовано в связанных карточках. Отдельная справка о деятельности пока не проверена.
+Инфраструктурный инвестор с фокусом на энергопереход, цифровизацию и инфраструктуру цепочек поставок. В октябре 2024 года Actis вошла в General Atlantic и стала её направлением устойчивой инфраструктуры.
+
+**Программа ADFW 2026:** XRG включила председателя Турбьёрна Цезаря в программу панели 7 декабря об инвестициях в энергетические системы. Участие в панели и спонсорство не подтверждаются одной записью в программе.
 
 События и материалы: [Investing in the energy systems behind global growth](partners.md#partner-003)
 
 Упоминания в карточках людей: [Torbjorn Caesar](people-s-z.md#speaker-545)
 
-Прямая страница организации не подтверждена.  
+[Официальный источник организации](https://www.act.is/about-us/) · [Дополнительный первоисточник](https://www.act.is/2024/10/02/general-atlantic-completes-actis-acquisition/)  
 Подтверждения: [Источник](https://www.xrg.com/en/adfw-2026) · [Источник](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-actor-entrepreneur-investor"></a>
@@ -623,25 +627,29 @@
 <a id="org-adnoc-drilling"></a>
 ## ADNOC Drilling
 
-Название опубликовано в связанных карточках. Отдельная справка о деятельности пока не проверена.
+Буровая и нефтесервисная компания группы ADNOC. Она обслуживает наземные, морские и островные объекты и совмещает бурение с заканчиванием скважин и сопутствующими услугами.
+
+**Программа ADFW 2026:** XRG указала финансового директора Юсефа Салема в программе панели 7 декабря о строительстве и финансировании энергетической инфраструктуры. Участие в панели и спонсорство не подтверждаются одной записью в программе.
 
 События и материалы: [Who Will Build the Infrastructure the World Needs?](programme-07.md#session-038) · [Building the infrastructure the world needs](partners.md#partner-005)
 
 Упоминания в карточках людей: [Youssef Salem](people-s-z.md#speaker-239)
 
-Прямая страница организации не подтверждена.  
+[Официальный источник организации](https://adnocdrilling.ae/en/operations-and-services/drilling-operations-and-services) · [Дополнительный первоисточник](https://www.adnocdrilling.ae/en/investor-relations/investment-case/operations-and-services)  
 Подтверждения: [Источник](https://www.adfw.com/event/2026/full-agenda) · [Источник](https://www.xrg.com/en/adfw-2026) · [Источник](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-adnoc-gas"></a>
 ## ADNOC Gas
 
-Название опубликовано в связанных карточках. Отдельная справка о деятельности пока не проверена.
+Дочерняя компания ADNOC, которая перерабатывает газ и управляет инфраструктурой транспортировки и экспорта. На острове Дас она производит СПГ для поставок за рубеж. Её акции торгуются на бирже Абу-Даби с марта 2023 года.
+
+**Программа ADFW 2026:** В программе XRG на 7 декабря финансовый директор Петер ван Дриль указан в панели об электроснабжении для ИИ. Участие в панели и спонсорство не подтверждаются одной записью в программе.
 
 События и материалы: [The Power Behind AI: Closing the Electricity Gap](programme-07.md#session-037) · [The Power Behind AI: Closing the Electricity Gap](partners.md#partner-004)
 
 Упоминания в карточках людей: [Fatema Al Nuaimi](people-a-f.md#speaker-448) · [Peter van Driel](people-m-r.md#speaker-784)
 
-Прямая страница организации не подтверждена.  
+[Официальный источник организации](https://adnocgas.ae/en/our-company) · [Дополнительный первоисточник](https://adnocgas.ae/en/our-operations/lng)  
 Подтверждения: [Источник](https://www.adfw.com/event/2026/full-agenda) · [Источник](https://www.xrg.com/en/adfw-2026) · [Источник](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-adrec-dmt"></a>
@@ -657,13 +665,15 @@
 <a id="org-africa50"></a>
 ## Africa50
 
-Название опубликовано в связанных карточках. Отдельная справка о деятельности пока не проверена.
+Инвестор и управляющий активами, работающий с инфраструктурой Африки. Одно направление готовит проекты к привлечению средств, другое вкладывает собственный или квазисобственный капитал примерно на этапе финансового закрытия и в сделки роста.
+
+**Программа ADFW 2026:** XRG указала гендиректора Алена Эбобиссе в программе обсуждения привлечения капитала в энергетическую инфраструктуру 7 декабря. Участие в панели и спонсорство не подтверждаются одной записью в программе.
 
 События и материалы: [What Will Make Energy Capital Move? Global Perspectives on the Energy Investment Opportunity](programme-07.md#session-035) · [Capital for African infrastructure](programme-10.md#session-158) · [Financing the energy investment opportunity](partners.md#partner-002)
 
 Упоминания в карточках людей: [Alain Ebobisse](people-a-f.md#speaker-229)
 
-Прямая страница организации не подтверждена.  
+[Официальный источник организации](https://www.africa50.com/our-company/) · [Дополнительный первоисточник](https://www.africa50.com/investing-for-growth/investment-vehicles/project-finance/)  
 Подтверждения: [Источник](https://www.adfw.com/event/2026/full-agenda) · [Источник](https://www.xrg.com/en/adfw-2026) · [Источник](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-agf"></a>
@@ -2145,13 +2155,15 @@
 <a id="org-cpp-investments"></a>
 ## CPP Investments
 
-Название опубликовано в связанных карточках. Отдельная справка о деятельности пока не проверена.
+Инвестиционный совет Canada Pension Plan управляет средствами канадского пенсионного фонда. Его мандат закреплён законом: получать доходность без чрезмерного риска потерь. Решения контролирует независимый совет, а правительства не определяют отдельные инвестиции.
+
+**Программа ADFW 2026:** В программе XRG на 7 декабря Макс Биагос, указанный как руководитель направления реальных активов, включён в панель об инвестициях в энергетические системы. Участие в панели и спонсорство не подтверждаются одной записью в программе.
 
 События и материалы: [Investing in the Energy Systems Behind Global Growth](programme-07.md#session-036) · [Beyond the Cycle: How Long-Term Institutions Invest](programme-08.md#session-055) · [Investing in the energy systems behind global growth](partners.md#partner-003)
 
 Упоминания в карточках людей: [Maximilian Biagosch](people-m-r.md#speaker-133) · [John Graham](people-g-l.md#speaker-032)
 
-Прямая страница организации не подтверждена.  
+[Официальный источник организации](https://www.cppinvestments.com/wp-content/uploads/2024/07/CPP-Investments-F2024-Annual-Report.pdf#page=11)  
 Подтверждения: [Источник](https://www.adfw.com/event/2026/full-agenda) · [Источник](https://www.xrg.com/en/adfw-2026) · [Источник](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-craftt"></a>
@@ -2327,13 +2339,15 @@
 <a id="org-digitalbridge"></a>
 ## DigitalBridge
 
-Название опубликовано в связанных карточках. Отдельная справка о деятельности пока не проверена.
+Управляющая компания в сфере цифровой инфраструктуры: дата-центры, башни мобильной связи, оптоволоконные сети, малые соты и периферийная инфраструктура. Компания описывает развитие и эксплуатацию таких объектов через свои портфельные компании.
+
+**Программа ADFW 2026:** XRG указала гендиректора Марка Ганзи в программе панели 7 декабря об ограничениях электроснабжения для ИИ и дата-центров. Участие в панели и спонсорство не подтверждаются одной записью в программе.
 
 События и материалы: [The Power Behind AI: Closing the Electricity Gap](programme-07.md#session-037) · [The Power Behind AI: Closing the Electricity Gap](partners.md#partner-004)
 
 Упоминания в карточках людей: [Marc Ganzi](people-m-r.md#speaker-220)
 
-Прямая страница организации не подтверждена.  
+[Официальный источник организации](https://www.digitalbridge.com/about) · [Дополнительный первоисточник](https://www.digitalbridge.com/business)  
 Подтверждения: [Источник](https://www.adfw.com/event/2026/full-agenda) · [Источник](https://www.xrg.com/en/adfw-2026) · [Источник](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-droplinked"></a>

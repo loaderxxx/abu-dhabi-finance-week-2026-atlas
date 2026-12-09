@@ -1095,13 +1095,15 @@ Evidence: [Source](https://www.adfw.com/event/2026/speakers)
 <a id="org-kimmeridge"></a>
 ## Kimmeridge
 
-Named in the linked public records. A separate description of its operations has not yet been verified.
+An energy investment firm that invests directly and actively manages portfolio companies. One portfolio company, Caturus, spans natural gas production and LNG. Kimmeridge’s portfolio disclosure names Commonwealth LNG as a separate US project.
+
+**ADFW 2026 programme:** XRG lists managing partner Neil McMahon on the 7 December Argentina LNG case-study panel. The listing does not identify Kimmeridge as a project partner. No attendance or sponsorship inferred.
 
 Events and coverage: [Argentina LNG: The Financing Anatomy of a $50bn Partnership](programme-07.md#session-034) · [To Build or Not to Build?](programme-07.md#session-045) · [Argentina LNG case study](partners.md#partner-001)
 
 Named on people cards: [Neil McMahon](people-m-r.md#speaker-541)
 
-No direct organisation page verified.  
+[Official organisation source](https://kimmeridge.com/) · [Additional primary source](https://kimmeridge.com/select-investments/) · [Additional primary source](https://kimmeridge.com/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la/)  
 Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](https://www.xrg.com/en/adfw-2026) · [Source](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-kirkoswald-asset-management"></a>
