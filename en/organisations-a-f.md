@@ -731,13 +731,12 @@ Evidence: [Source](https://www.aima.org/events/aima-global-hedge-fund-platform-a
 <a id="org-aiq"></a>
 ## AIQ
 
-Named in the linked public records. A separate description of its operations has not yet been verified.
+**Do not merge these credits.** ADFW uses “AIQ” on two cards. The [ITU profile](https://aiforgood.itu.int/speaker/charles-edouard-bouee/) links Bouée to Artificial Intelligence Quartermaster. The [AIQ leadership page](https://aiq.ae/about-us/) links Dennis Jol to the Abu Dhabi industrial AI company. The linked session belongs to Bouée’s card; it does not establish participation by Jol or his company.
 
 Events and coverage: [The Opportunities in Powering the AI Economy](programme-09.md#session-149)
 
 Named on people cards: [Charles-Edouard Bouée](people-a-f.md#speaker-275) · [Dennis Jol](people-a-f.md#speaker-290)
 
-No direct organisation page verified.  
 Evidence: [Source](https://www.adfw.com/event/2026/full-agenda) · [Source](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-ajeej-capital"></a>

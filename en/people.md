@@ -10,15 +10,19 @@ Find a name in its alphabetical range. Every linked name opens its own card; ali
 
 | Range | Cards | Has individual link |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 40 |
-| [G-L](people-g-l.md) | 167 | 44 |
-| [M-R](people-m-r.md) | 240 | 42 |
-| [S-Z](people-s-z.md) | 141 | 27 |
+| [A-F](people-a-f.md) | 239 | 46 |
+| [G-L](people-g-l.md) | 167 | 45 |
+| [M-R](people-m-r.md) | 240 | 44 |
+| [S-Z](people-s-z.md) | 141 | 29 |
 
 
-**153** cards link to individual pages, including **119** Milken-listed profiles and **46** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
+**164** cards link to individual pages, including **119** Milken-listed profiles and **57** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
 
 [Searchable index CSV](../data/people-search.csv) · [Person–organisation–event relations](../data/entity-relations.csv)
+
+## New research: AI infrastructure to digital assets
+
+[Stefan Bollinger](people-s-z.md#speaker-022) · [Dina DiLorenzo](people-a-f.md#speaker-172) · [Raghavendra Rau](people-m-r.md#speaker-391) · [Gary White](people-g-l.md#speaker-197) · [Chris Arsenault](people-a-f.md#speaker-440) · [Simon Kim](people-s-z.md#speaker-209) · [Rene Michau](people-m-r.md#speaker-461) · [Charles-Edouard Bouée](people-a-f.md#speaker-275) · [Brooks Entwistle](people-a-f.md#speaker-453) · [Bilal Abu-Ghazaleh](people-a-f.md#speaker-435) · [Dennis Jol](people-a-f.md#speaker-290)
 
 ## New research: capital, AI and infrastructure
 

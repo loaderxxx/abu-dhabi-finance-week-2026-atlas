@@ -1497,7 +1497,9 @@ Organisations: [1001 AI](organisations-s-z.md#org-1001-ai)
 
 Related events: [Orbit to Compute: Making Space and AI Infrastructure Bankable](programme-07.md#session-050) (Past listing; attendance unverified) · [The Opportunities in Powering the AI Economy](programme-09.md#session-149) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Founder and CEO of 1001 AI, as named in Web Summit Qatar's individual programme profile. Investor CIV describes his earlier operations role at Scale AI and positions 1001 around decisions in physical operations such as ports and airports. These descriptions establish the company's focus, not independently measured deployment results.
+
+Individual and professional sources: [Web Summit Qatar speaker profile](https://qatar.websummit.com/attendees/qat27/c6094c77-5198-4306-ba95-d7f18304d8bb/bilal-abu-ghazaleh/) · [CIV portfolio entry](https://civ-web.webflow.io/portfolio/1001)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-601"></a>
@@ -1703,7 +1705,9 @@ Organisations: [iCapital](organisations-g-l.md#org-icapital)
 
 Related events: [The Opportunities in Powering the AI Economy](programme-09.md#session-149) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Head of International at iCapital. Its appointment notice specifies that the role covers EMEA, Asia-Pacific, Latin America and Canada, with a distribution mandate for alternative investments. That is a wealth-platform perspective on the AI-economy panel, not evidence that iCapital operates AI facilities.
+
+Individual and professional sources: [iCapital biography](https://icapital.com/about-us/brooks-entwistle/) · [Appointment announcement](https://icapital.com/newsroom/press-releases/icapital-announces-leadership-transition-for-its-international-business-marco-bizzozero-to-step-down-to-pursue-new-opportunity-brooks-entwistle-named-successor/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-073"></a>
@@ -1769,11 +1773,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 
 Co-Founder, AIQ
 
-Organisations: [AIQ](organisations-a-f.md#org-aiq)
+As credited in the catalogue (ambiguous label): [AIQ](organisations-a-f.md#org-aiq)
 
 Related events: [The Opportunities in Powering the AI Economy](programme-09.md#session-149) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Adagia Partners identifies Bouée as a co-founder and managing partner. The ITU biography expands the AIQ credit here as Artificial Intelligence Quartermaster, an AI investing and advisory platform, and records his earlier leadership of Roland Berger. This AIQ is not the Abu Dhabi energy software company of the same name.
+
+Individual and professional sources: [Adagia Partners biography](https://www.adagiapartners.com/adagia/charles-edouard-bouee/) · [ITU biography](https://aiforgood.itu.int/speaker/charles-edouard-bouee/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-438"></a>
@@ -1831,7 +1837,9 @@ Organisations: [Innovia Capital](organisations-g-l.md#org-innovia-capital)
 
 Related events: [How to Use AI to Hyperscale Your Business](programme-09.md#session-143) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Co-founded Inovia Capital in 2007. Its team page places him in growth investing and names AppDirect and Lightspeed among businesses he has backed. The ADFW label “Innovia Capital” is retained above as published, but Inovia is the firm's own spelling.
+
+Individual and professional sources: [Inovia profile](https://www.inovia.vc/team/chris-arsenault)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-102"></a>
@@ -2342,11 +2350,13 @@ Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 
 CEO, AIQ
 
-Organisations: [AIQ](organisations-a-f.md#org-aiq)
+As credited in the catalogue (ambiguous label): [AIQ](organisations-a-f.md#org-aiq)
 
 Public listing; not evidence of attendance by itself.
 
-No individual page verified.  
+**Profile.** Abu Dhabi industrial AI company AIQ identifies Jol as CEO. Its public announcement of a November 2026 collaboration with a US maritime-intelligence company concerns exploring offshore-energy safety and security applications, not a confirmed rollout. The ADFW roster credits Jol; no session is linked to his card. This is not Bouée's Artificial Intelligence Quartermaster.
+
+Individual and professional sources: [AIQ leadership profile](https://aiq.ae/about-us/) · [November collaboration announcement](https://aiq.ae/newsroom/aiq-and-quartermaster-to-advance-ai-enabled-maritime-awareness-and-security-for-offshore-energy-operations/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers)
 
 <a id="speaker-088"></a>
@@ -2439,7 +2449,9 @@ Organisations: [Guggenheim Investments](organisations-g-l.md#org-guggenheim-inve
 
 Related events: [The Infrastructure Behind the AI Economy](programme-08.md#session-070) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Guggenheim Investments identifies DiLorenzo as its president. Its own interview links her to manager selection amid volatile markets; a separate firm announcement places her in the context of its private-debt business. The ADFW infrastructure panel is a separate agenda credit, not evidence that the firm financed any project discussed there.
+
+Individual and professional sources: [Guggenheim interview](https://portal.guggenheiminvestments.com/perspectives/media/choose-your-managers-wisely) · [Private debt announcement](https://portal.guggenheiminvestments.com/firm/news/guggenheim-investments-private-debt-iv-close)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-060"></a>

@@ -1497,7 +1497,9 @@ Founder & CEO, 1001 AI
 
 Связанные события: [Orbit to Compute: Making Space and AI Infrastructure Bankable](programme-07.md#session-050) (Было в программе; неизвестно, выступал ли) · [The Opportunities in Powering the AI Economy](programme-09.md#session-149) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Основатель и генеральный директор 1001 AI, согласно персональной странице Web Summit Qatar. Инвестор CIV сообщает, что он ранее руководил операционным направлением в Scale AI, и описывает 1001 как систему поддержки решений на объектах, включая порты и аэропорты. Это подтверждает направленность продукта, но не независимо измеренные результаты внедрения.
+
+Персональные и профессиональные источники: [Профиль Web Summit Qatar](https://qatar.websummit.com/attendees/qat27/c6094c77-5198-4306-ba95-d7f18304d8bb/bilal-abu-ghazaleh/) · [Карточка в портфеле CIV](https://civ-web.webflow.io/portfolio/1001)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-601"></a>
@@ -1703,7 +1705,9 @@ Head of International, iCapital
 
 Связанные события: [The Opportunities in Powering the AI Economy](programme-09.md#session-149) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Руководитель международного бизнеса iCapital. В сообщении о назначении перечислены Европа, Ближний Восток и Африка, Азиатско-Тихоокеанский регион, Латинская Америка и Канада; задача подразделения связана с распространением альтернативных инвестиций. Это взгляд финансовой платформы на экономику ИИ, а не подтверждение, что iCapital управляет инфраструктурой ИИ.
+
+Персональные и профессиональные источники: [Биография iCapital](https://icapital.com/about-us/brooks-entwistle/) · [Сообщение о назначении](https://icapital.com/newsroom/press-releases/icapital-announces-leadership-transition-for-its-international-business-marco-bizzozero-to-step-down-to-pursue-new-opportunity-brooks-entwistle-named-successor/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-073"></a>
@@ -1769,11 +1773,13 @@ Head of VIP & Institutional, Binance
 
 Co-Founder, AIQ
 
-Организации: [AIQ](organisations-a-f.md#org-aiq)
+Как указано в каталоге (омонимы): [AIQ](organisations-a-f.md#org-aiq)
 
 Связанные события: [The Opportunities in Powering the AI Economy](programme-09.md#session-149) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Adagia Partners называет Буэ сооснователем и управляющим партнёром. Биография ITU расшифровывает AIQ в его случае как Artificial Intelligence Quartermaster, платформу инвестиций и консалтинга в ИИ, и отмечает, что ранее он возглавлял Roland Berger. Это не одноимённая компания из Абу-Даби, разрабатывающая ПО для энергетики.
+
+Персональные и профессиональные источники: [Биография Adagia Partners](https://www.adagiapartners.com/adagia/charles-edouard-bouee/) · [Биография ITU](https://aiforgood.itu.int/speaker/charles-edouard-bouee/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-438"></a>
@@ -1831,7 +1837,9 @@ CEO, Innovia Capital
 
 Связанные события: [How to Use AI to Hyperscale Your Business](programme-09.md#session-143) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Сооснователь Inovia Capital с 2007 года. На сайте фирмы он указан в команде инвестиций на стадии роста; среди компаний, которые он поддерживал, названы AppDirect и Lightspeed. В исходной строке ADFW сохранено «Innovia Capital», но сама компания пишет Inovia.
+
+Персональные и профессиональные источники: [Профиль Inovia](https://www.inovia.vc/team/chris-arsenault)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-102"></a>
@@ -2342,11 +2350,13 @@ CEO, Clean Rivers
 
 CEO, AIQ
 
-Организации: [AIQ](organisations-a-f.md#org-aiq)
+Как указано в каталоге (омонимы): [AIQ](organisations-a-f.md#org-aiq)
 
 Публичное упоминание; не подтверждение посещения.
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Промышленная ИИ-компания AIQ из Абу-Даби называет Джола своим генеральным директором. Объявленное в ноябре 2026 года сотрудничество с американской компанией морской аналитики касается изучения решений для безопасности морских объектов энергетики, а не подтверждённого внедрения. Джол указан в каталоге ADFW, но заседание с его участием не привязано. Это не Artificial Intelligence Quartermaster, с которой связан Буэ.
+
+Персональные и профессиональные источники: [Руководство AIQ](https://aiq.ae/about-us/) · [Ноябрьское сообщение о сотрудничестве](https://aiq.ae/newsroom/aiq-and-quartermaster-to-advance-ai-enabled-maritime-awareness-and-security-for-offshore-energy-operations/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers)
 
 <a id="speaker-088"></a>
@@ -2439,7 +2449,9 @@ President & Head, Guggenheim Investments
 
 Связанные события: [The Infrastructure Behind the AI Economy](programme-08.md#session-070) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Guggenheim Investments называет ДиЛоренцо президентом компании. В интервью компании она обсуждала выбор управляющих в условиях волатильности; отдельное объявление фирмы даёт контекст её работы в сфере частного долга. Панель ADFW об инфраструктуре указана отдельно и не подтверждает, что фирма финансировала какой-либо из обсуждавшихся проектов.
+
+Персональные и профессиональные источники: [Интервью Guggenheim](https://portal.guggenheiminvestments.com/perspectives/media/choose-your-managers-wisely) · [Сообщение о фонде частного долга](https://portal.guggenheiminvestments.com/firm/news/guggenheim-investments-private-debt-iv-close)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-060"></a>

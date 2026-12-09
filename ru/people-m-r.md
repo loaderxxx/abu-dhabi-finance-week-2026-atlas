@@ -2508,7 +2508,9 @@ Visiting Professor of Finance, Stern School of Business, NYU Abu Dhabi
 
 Связанные события: [How AI Is Restructuring Business Today](programme-08.md#session-097) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Stern в NYU Abu Dhabi указывает Рау как приглашённого преподавателя финансов; Cambridge Judge называет его одним из основателей и академическим директором Центра альтернативных финансов. Так можно отличить его преподавательскую роль в Абу-Даби от его работы по изучению финансовых инноваций.
+
+Персональные и профессиональные источники: [Профиль Stern](https://stern.nyuad.nyu.edu/faculty/raghavendra-rau/) · [Профиль Cambridge](https://www.jbs.cam.ac.uk/people/raghavendra-rau/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-746"></a>
@@ -2763,7 +2765,9 @@ Global Head, Digital Asset Advisory, Standard Chartered
 
 Связанные события: [Tokenisation on Trial](programme-09.md#session-123) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** В материалах Standard Chartered за май 2026 года Мишо назван тогдашним руководителем направления цифровых активов. В октябре банк назначил на эту должность Ин Ин Тан и сообщил о переходе Мишо на старшую консультативную роль. Это согласуется с формулировкой в декабрьской программе ADFW; майский титул не следует переносить на декабрь.
+
+Персональные и профессиональные источники: [Майская биография для инвесторов](https://www.sc.com/en/investors/events-and-presentations/2026-investor-event/) · [Октябрьское сообщение о должностях](https://www.sc.com/en/press-release/standard-chartered-appoints-ying-ying-tan-as-global-head-of-securities-services/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-226"></a>

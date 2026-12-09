@@ -2508,7 +2508,9 @@ Organisations: [Stern School of Business, NYU Abu Dhabi](organisations-s-z.md#or
 
 Related events: [How AI Is Restructuring Business Today](programme-08.md#session-097) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** Stern at NYU Abu Dhabi lists Rau as visiting finance faculty; Cambridge Judge identifies him as a founder and academic director of the Cambridge Centre for Alternative Finance. Together the sources distinguish the Abu Dhabi teaching affiliation from his financial-innovation research base.
+
+Individual and professional sources: [Stern faculty profile](https://stern.nyuad.nyu.edu/faculty/raghavendra-rau/) · [Cambridge faculty profile](https://www.jbs.cam.ac.uk/people/raghavendra-rau/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-746"></a>
@@ -2763,7 +2765,9 @@ Organisations: [Standard Chartered](organisations-s-z.md#org-standard-chartered)
 
 Related events: [Tokenisation on Trial](programme-09.md#session-123) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Standard Chartered's May 2026 investor material profiles Michau as the then head of digital assets. In October the bank appointed Ying Ying Tan to that post and said Michau had moved to a senior advisory role. The dated bank announcement is consistent with the advisory wording in the December ADFW programme; the May title should not be carried forward.
+
+Individual and professional sources: [May investor-event biography](https://www.sc.com/en/investors/events-and-presentations/2026-investor-event/) · [October role update](https://www.sc.com/en/press-release/standard-chartered-appoints-ying-ying-tan-as-global-head-of-securities-services/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-226"></a>

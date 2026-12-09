@@ -629,7 +629,9 @@ Organisations: [Hashed](organisations-g-l.md#org-hashed)
 
 Related events: [What Are the Business Opportunities in Digital Assets?](programme-09.md#session-137) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Hashed identifies him as Simon Seojoon Kim, its CEO and managing partner. Before Hashed, he co-founded the education technology company Knowre and led product there. This is a blockchain venture investor's background, not evidence that a specific digital asset or deal was endorsed at ADFW.
+
+Individual and professional sources: [Hashed biography](https://www.hashed.com/team/simon-kim/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-214"></a>
@@ -770,7 +772,9 @@ Organisations: [Julius Baer](organisations-g-l.md#org-julius-baer)
 
 Related events: [Ahead of the Curve - Growing Wealth in the age of AI](programme-08.md#session-057) (Past listing; attendance unverified)
 
-No individual page verified.  
+**Profile.** CEO of Julius Baer since January 2025 and chair of its Global Wealth Management Committee. He previously led private wealth activities in Europe, the Middle East and Africa at Goldman Sachs. His ADFW agenda entry provides a wealth-manager perspective on AI; it does not identify a specific Julius Baer AI product.
+
+Individual and professional sources: [Julius Baer leadership](https://www.juliusbaer.com/en/investor-relations/governance/global-wealth-management-committee/) · [CEO appointment](https://www.juliusbaer.com/en/media/news-portal/julius-baer-appoints-stefan-bollinger-as-chief-executive-officer/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-479"></a>

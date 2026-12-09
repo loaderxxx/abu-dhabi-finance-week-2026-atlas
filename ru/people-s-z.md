@@ -629,7 +629,9 @@ CEO & Managing Partner, Hashed
 
 Связанные события: [What Are the Business Opportunities in Digital Assets?](programme-09.md#session-137) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Hashed называет его Саймоном Соджуном Кимом, генеральным директором и управляющим партнёром. До Hashed он был сооснователем образовательного стартапа Knowre и отвечал в нём за продукт. Это опыт инвестора в блокчейн-проекты, а не подтверждение, что на ADFW он поддержал конкретный цифровой актив или сделку.
+
+Персональные и профессиональные источники: [Биография Hashed](https://www.hashed.com/team/simon-kim/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-214"></a>
@@ -770,7 +772,9 @@ CEO, Julius Baer
 
 Связанные события: [Ahead of the Curve - Growing Wealth in the age of AI](programme-08.md#session-057) (Было в программе; неизвестно, выступал ли)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Генеральный директор Julius Baer с января 2025 года и председатель комитета по управлению частным капиталом. Ранее руководил этим направлением в Европе, на Ближнем Востоке и в Африке в Goldman Sachs. В программе ADFW обозначен взгляд управляющего частным капиталом на ИИ; конкретный продукт Julius Baer в ней не указан.
+
+Персональные и профессиональные источники: [Руководство Julius Baer](https://www.juliusbaer.com/en/investor-relations/governance/global-wealth-management-committee/) · [Назначение](https://www.juliusbaer.com/en/media/news-portal/julius-baer-appoints-stefan-bollinger-as-chief-executive-officer/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-479"></a>

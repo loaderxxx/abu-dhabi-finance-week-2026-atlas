@@ -244,7 +244,9 @@ Organisations: [Water.org](organisations-s-z.md#org-water-org)
 
 Related events: [(UN Water Conference 2026) Water: Where Global Capital Markets Moves Next](programme-07.md#session-021) (Past listing; attendance unverified) · [Making Water Investable](programme-10.md#session-154) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Water.org identifies White as its CEO and co-founder. Its profile tracks his work on financing water and sanitation access rather than treating it solely as a donation problem. The WaterCredit model uses small loans for households; that should not be confused with institutional investment in water infrastructure.
+
+Individual and professional sources: [Water.org biography](https://water.org/about-us/founders-board-team/gary-white/) · [WaterCredit model](https://water.org/solutions/watercredit/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-613"></a>

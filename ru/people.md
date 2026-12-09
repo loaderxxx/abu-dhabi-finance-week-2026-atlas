@@ -10,15 +10,19 @@
 
 | Группа | Карточек | Есть индивидуальная ссылка |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 40 |
-| [G-L](people-g-l.md) | 167 | 44 |
-| [M-R](people-m-r.md) | 240 | 42 |
-| [S-Z](people-s-z.md) | 141 | 27 |
+| [A-F](people-a-f.md) | 239 | 46 |
+| [G-L](people-g-l.md) | 167 | 45 |
+| [M-R](people-m-r.md) | 240 | 44 |
+| [S-Z](people-s-z.md) | 141 | 29 |
 
 
-**153** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **46** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
+**164** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **57** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
 
 [Поисковый индекс CSV](../data/people-search.csv) · [Связи людей, организаций и событий](../data/entity-relations.csv)
+
+## Новые справки: от инфраструктуры ИИ до цифровых активов
+
+[Stefan Bollinger](people-s-z.md#speaker-022) · [Dina DiLorenzo](people-a-f.md#speaker-172) · [Raghavendra Rau](people-m-r.md#speaker-391) · [Gary White](people-g-l.md#speaker-197) · [Chris Arsenault](people-a-f.md#speaker-440) · [Simon Kim](people-s-z.md#speaker-209) · [Rene Michau](people-m-r.md#speaker-461) · [Charles-Edouard Bouée](people-a-f.md#speaker-275) · [Brooks Entwistle](people-a-f.md#speaker-453) · [Bilal Abu-Ghazaleh](people-a-f.md#speaker-435) · [Dennis Jol](people-a-f.md#speaker-290)
 
 ## Новые справки: капитал, ИИ и инфраструктура
 

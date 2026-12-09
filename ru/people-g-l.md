@@ -244,7 +244,9 @@ Co-Founder, Water.org
 
 Связанные события: [(UN Water Conference 2026) Water: Where Global Capital Markets Moves Next](programme-07.md#session-021) (Было в программе; неизвестно, выступал ли) · [Making Water Investable](programme-10.md#session-154) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Water.org называет Уайта генеральным директором и сооснователем. Его работа связана с финансированием доступа к воде и санитарии, а не только с пожертвованиями. WaterCredit использует небольшие займы для домохозяйств; их не следует путать с институциональными инвестициями в водную инфраструктуру.
+
+Персональные и профессиональные источники: [Биография Water.org](https://water.org/about-us/founders-board-team/gary-white/) · [Модель WaterCredit](https://water.org/solutions/watercredit/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-613"></a>

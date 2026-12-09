@@ -731,13 +731,12 @@
 <a id="org-aiq"></a>
 ## AIQ
 
-Название опубликовано в связанных карточках. Отдельная справка о деятельности пока не проверена.
+**Не объединять эти записи.** ADFW употребляет «AIQ» в двух карточках. [Биография ITU](https://aiforgood.itu.int/speaker/charles-edouard-bouee/) связывает Шарля-Эдуара Буэ с Artificial Intelligence Quartermaster. [Руководство AIQ](https://aiq.ae/about-us/) связывает Денниса Джола с промышленной ИИ-компанией из Абу-Даби. Ссылка на заседание относится к карточке Буэ, а не доказывает участие Джола или его компании.
 
 События и материалы: [The Opportunities in Powering the AI Economy](programme-09.md#session-149)
 
 Упоминания в карточках людей: [Charles-Edouard Bouée](people-a-f.md#speaker-275) · [Dennis Jol](people-a-f.md#speaker-290)
 
-Прямая страница организации не подтверждена.  
 Подтверждения: [Источник](https://www.adfw.com/event/2026/full-agenda) · [Источник](https://www.adfw.com/event/2026/speakers)
 
 <a id="org-ajeej-capital"></a>
