@@ -1391,7 +1391,9 @@ Organisations: [CPI](organisations-a-f.md#org-cpi)
 
 Related events: [Making Water Investable](programme-10.md#session-154) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Senior Director for Global Programs at Climate Policy Initiative, an analysis and advisory organisation for climate investment. The ADFW agenda places her in the discussion on making water investable alongside Water.org. This is complementary analysis, not a confirmed water project investment.
+
+Individual and professional sources: [Climate Policy Initiative biography](https://www.climatepolicyinitiative.org/people/bella-tonkonogy/) · [Yale professional profile](https://cbey.yale.edu/our-community/bella-tonkonogy)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-404"></a>
@@ -2692,7 +2694,9 @@ Organisations: [UAE Space Agency](organisations-s-z.md#org-uae-space-agency)
 
 Related events: [Sustainable View from Space](programme-10.md#session-163) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Director General of the UAE Space Agency since September 2021, according to its executive biography. His programme credit on sustainability from space provides the public-agency perspective alongside Marlan Space and Space42. The joint listing does not establish a procurement or a regulatory decision.
+
+Individual and professional sources: [UAE Space Agency biography](https://www.space.gov.ae/en/about-us/director-general) · [National Experts Program profile](https://uaenep.ae/en/mentor/h-e-eng-salem-butti-salem-al-qubaisi)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-609"></a>

@@ -496,7 +496,9 @@ Environment Agency Abu Dhabi
 
 Связанные события: [Nature on the Balance Sheet](programme-10.md#session-155) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Генеральный секретарь Environment Agency–Abu Dhabi. В биографии ведомства отмечен путь от наземных исследований до руководства направлением наземного и морского биоразнообразия, включая особо охраняемые территории и сохранение видов. Запись об ADFW не подтверждает введение нового экологического стандарта.
+
+Персональные и профессиональные источники: [Персональная биография природоохранного ведомства](https://ead.gov.ae/en/About-Us/Our-Leadership/Secretary/Shaikha-Salem-Al-Dhaheri)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-009"></a>
@@ -1280,7 +1282,9 @@ Astronaut & Chief Human Exploration Officer, Voyager Technologies
 
 Связанные события: [The Final Frontier: An Astronauts Journey](programme-10.md#session-162) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Руководитель направления пилотируемых исследований Voyager Technologies и бывший астронавт NASA. NASA указывает его работу бортинженером экспедиций 20 и 46 и командиром экспедиции 47 на МКС. На ADFW он указан от Voyager, а не от NASA.
+
+Персональные и профессиональные источники: [Биография Voyager](https://voyagertechnologies.com/team/tim-kopra/) · [Запись NASA](https://www.nasa.gov/news-release/astronaut-tim-kopra-leaves-nasa/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-354"></a>

@@ -10,15 +10,21 @@
 
 | Группа | Карточек | Есть индивидуальная ссылка |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 54 |
-| [G-L](people-g-l.md) | 167 | 54 |
-| [M-R](people-m-r.md) | 240 | 56 |
-| [S-Z](people-s-z.md) | 141 | 32 |
+| [A-F](people-a-f.md) | 239 | 56 |
+| [G-L](people-g-l.md) | 167 | 57 |
+| [M-R](people-m-r.md) | 240 | 60 |
+| [S-Z](people-s-z.md) | 141 | 34 |
 
 
-**196** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **89** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
+**207** карточек имеют индивидуальные ссылки, включая **119** опубликованных карточек Milken и **100** редакционно проверенных справок (категории пересекаются). Если отдельную биографию не нашли, это указано отдельно; общий список ADFW не считается индивидуальным профилем.
 
 [Поисковый индекс CSV](../data/people-search.csv) · [Связи людей, организаций и событий](../data/entity-relations.csv)
+
+## Новые справки: космос, вода и климатические финансы
+
+[Tim Kopra](people-s-z.md#speaker-084) · [Hasan Al Hosani](people-g-l.md#speaker-097) · [H.E. Eng. Salem Butti Salem Al Qubaisi](people-a-f.md#speaker-151) · [Dr. Hamdullah Mohib](people-g-l.md#speaker-299) · [Mazin Khan](people-m-r.md#speaker-289) · [Mafalda Duarte](people-m-r.md#speaker-523) · [Nawal Al Hosany](people-m-r.md#speaker-567) · [Nadia Humphreys](people-m-r.md#speaker-566) · [H.E. Dr Shaikha Salem Al Dhaheri](people-s-z.md#speaker-652) · [Bella Tonkonogy](people-a-f.md#speaker-671) · [Ibrahim N. Al Zubi](people-g-l.md#speaker-180)
+
+Для практического исследования полезно отличать [панель о космических данных](programme-10.md#session-163) от отдельного [меморандума Space42 с Департаментом энергетики Абу-Даби](https://www.doe.gov.ae/Media-Centre/News/The-Abu-Dhabi-Department-of-Energy-and-Space42-Sign) по геоданным и ИИ для воды и энергии. На панели показаны роли агентства, оператора и коммерческой космической компании; меморандум отдельно указывает предмет сотрудничества, но не подтверждает развёртывание.
 
 ## Новые справки: стартапы и инвесторы Growth Stage
 

@@ -10,15 +10,21 @@ Find a name in its alphabetical range. Every linked name opens its own card; ali
 
 | Range | Cards | Has individual link |
 | --- | --- | --- |
-| [A-F](people-a-f.md) | 239 | 54 |
-| [G-L](people-g-l.md) | 167 | 54 |
-| [M-R](people-m-r.md) | 240 | 56 |
-| [S-Z](people-s-z.md) | 141 | 32 |
+| [A-F](people-a-f.md) | 239 | 56 |
+| [G-L](people-g-l.md) | 167 | 57 |
+| [M-R](people-m-r.md) | 240 | 60 |
+| [S-Z](people-s-z.md) | 141 | 34 |
 
 
-**196** cards link to individual pages, including **119** Milken-listed profiles and **89** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
+**207** cards link to individual pages, including **119** Milken-listed profiles and **100** editorially researched biographies (overlap possible). Cards lacking a verified individual page say so; the collective ADFW roster is not counted as a personal profile.
 
 [Searchable index CSV](../data/people-search.csv) · [Person–organisation–event relations](../data/entity-relations.csv)
+
+## New research: space, water and climate finance
+
+[Tim Kopra](people-s-z.md#speaker-084) · [Hasan Al Hosani](people-g-l.md#speaker-097) · [H.E. Eng. Salem Butti Salem Al Qubaisi](people-a-f.md#speaker-151) · [Dr. Hamdullah Mohib](people-g-l.md#speaker-299) · [Mazin Khan](people-m-r.md#speaker-289) · [Mafalda Duarte](people-m-r.md#speaker-523) · [Nawal Al Hosany](people-m-r.md#speaker-567) · [Nadia Humphreys](people-m-r.md#speaker-566) · [H.E. Dr Shaikha Salem Al Dhaheri](people-s-z.md#speaker-652) · [Bella Tonkonogy](people-a-f.md#speaker-671) · [Ibrahim N. Al Zubi](people-g-l.md#speaker-180)
+
+For practical research, distinguish the [space data panel](programme-10.md#session-163) from the separately documented [Space42 and Abu Dhabi Department of Energy MoU](https://www.doe.gov.ae/Media-Centre/News/The-Abu-Dhabi-Department-of-Energy-and-Space42-Sign) on using geospatial data and AI for water and energy. The panel groups agency and commercial perspectives; the MoU identifies a cooperation area, not proof of deployment.
 
 ## New research: Growth Stage founders and investors
 

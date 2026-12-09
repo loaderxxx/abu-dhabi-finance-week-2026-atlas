@@ -496,7 +496,9 @@ Organisations: [Environment Agency Abu Dhabi](organisations-a-f.md#org-environme
 
 Related events: [Nature on the Balance Sheet](programme-10.md#session-155) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Secretary General of the Environment Agency–Abu Dhabi. Its biography traces her career from terrestrial research to leading the agency's terrestrial and marine biodiversity work, including protected areas and species conservation. The ADFW nature-finance agenda is not evidence of a new environmental standard.
+
+Individual and professional sources: [Environment Agency individual biography](https://ead.gov.ae/en/About-Us/Our-Leadership/Secretary/Shaikha-Salem-Al-Dhaheri)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-009"></a>
@@ -1280,7 +1282,9 @@ Organisations: [Voyager Technologies](organisations-s-z.md#org-voyager-technolog
 
 Related events: [The Final Frontier: An Astronauts Journey](programme-10.md#session-162) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Chief Human Exploration Officer at Voyager Technologies and a former NASA astronaut. NASA records his work as a flight engineer on Expeditions 20 and 46 and commander of Expedition 47 aboard the International Space Station. His ADFW credit is a Voyager role, distinct from his former NASA role.
+
+Individual and professional sources: [Voyager biography](https://voyagertechnologies.com/team/tim-kopra/) · [NASA astronaut record](https://www.nasa.gov/news-release/astronaut-tim-kopra-leaves-nasa/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-354"></a>

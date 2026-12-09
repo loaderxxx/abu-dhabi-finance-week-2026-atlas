@@ -467,7 +467,9 @@ CEO, Marlan Space
 
 Связанные события: [Sustainable View from Space](programme-10.md#session-163) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Мохиб указан в материалах руководства Marlan Space и Orbitworks. Marlan описывает Orbitworks как совместное предприятие с Loft Orbital по созданию и выводу на орбиту спутников дистанционного зондирования. Это отдельно задокументированная связь, а не совместное предприятие с другими участниками панели ADFW.
+
+Персональные и профессиональные источники: [Руководство Marlan Space](https://www.marlan.space/about) · [Руководство Orbitworks](https://orbitworks.space/about/our-team/) · [Описание проекта Marlan](https://www.marlan.space/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-544"></a>
@@ -572,7 +574,9 @@ CEO Smart Solutions, Space42
 
 Связанные события: [Sustainable View from Space](programme-10.md#session-163) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Возглавляет Smart Solutions в Space42, где сбор и обработку геоданных сочетают с аналитикой. Департамент энергетики Абу-Даби отдельно сообщил о меморандуме с Space42 по применению геоданных и ИИ для управления водой и энергией. Это более конкретный ориентир, чем запись об ADFW, но не подтверждение внедрения.
+
+Персональные и профессиональные источники: [Биография Space42](https://space42.ai/en/about-us/leadership-team/hasan-al-hosani/) · [Сообщение департамента о меморандуме](https://www.doe.gov.ae/Media-Centre/News/The-Abu-Dhabi-Department-of-Energy-and-Space42-Sign)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-173"></a>
@@ -806,7 +810,9 @@ SVP Sustainability and Climate, ADNOC
 
 Связанные события: [Energy Security and Resilience: A UAE View](programme-10.md#session-159) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Профессиональные биографии связывают Аль-Зуби со стратегией устойчивого развития и отчётностью ESG ADNOC. Профиль ADIPEC также указывает его прежнюю должность директора по устойчивому развитию в Majid Al Futtaim. В программе ADFW он представляет ADNOC; прежний работодатель к этому событию не относится.
+
+Персональные и профессиональные источники: [Профессиональный профиль WEF](https://www.weforum.org/people/ibrahim-al-zubi) · [Биография организатора ADIPEC](https://www.adipec.com/speaker-root-2025/global-strategy-programme/ibrahim-al-zu-bi/)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-307"></a>

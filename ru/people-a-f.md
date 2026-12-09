@@ -1391,7 +1391,9 @@ CPI
 
 Связанные события: [Making Water Investable](programme-10.md#session-154) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Старший директор по глобальным программам Climate Policy Initiative, работающей с аналитикой и консультациями по климатическим инвестициям. В программе ADFW Тонконоги указана в дискуссии об инвестициях в водный сектор вместе с Water.org. Это аналитическая перспектива, а не подтверждённое вложение в водный проект.
+
+Персональные и профессиональные источники: [Биография Climate Policy Initiative](https://www.climatepolicyinitiative.org/people/bella-tonkonogy/) · [Профессиональный профиль Yale](https://cbey.yale.edu/our-community/bella-tonkonogy)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-404"></a>
@@ -2692,7 +2694,9 @@ Director General, UAE Space Agency
 
 Связанные события: [Sustainable View from Space](programme-10.md#session-163) (В программе на момент среза)
 
-Индивидуальная страница не подтверждена.  
+**Справка.** Генеральный директор Космического агентства ОАЭ с сентября 2021 года, по его официальной биографии. В панели о космических данных и устойчивом развитии он указан от государственного агентства, отдельно от Marlan Space и Space42. Совместное присутствие в афише не означает закупку или регуляторное решение.
+
+Персональные и профессиональные источники: [Биография Космического агентства ОАЭ](https://www.space.gov.ae/en/about-us/director-general) · [Профиль National Experts Program](https://uaenep.ae/en/mentor/h-e-eng-salem-butti-salem-al-qubaisi)  
 Источники роли / события: [Каталог ADFW](https://www.adfw.com/event/2026/speakers) · [Программа ADFW](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-609"></a>

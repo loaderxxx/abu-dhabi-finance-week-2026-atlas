@@ -259,7 +259,9 @@ Organisations: [Green Climate Fund](organisations-g-l.md#org-green-climate-fund)
 
 Related events: [In Conversation - Deploying Capital at Scale](programme-10.md#session-157) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Executive Director of the Green Climate Fund since August 2023, after leading the Climate Investment Funds. The GCF Board separately published a decision reappointing her for four years effective August 2027. The December capital-deployment panel is not evidence of a GCF funding decision for any participant.
+
+Individual and professional sources: [GCF appointment](https://www.greenclimate.fund/about/news-and-updates/green-climate-fund-names-mafalda-duarte-new-executive-director) · [GCF board decision](https://www.greenclimate.fund/decision/b46-11) · [World Bank individual biography](https://blogs.worldbank.org/en/team/m/mafalda-duarte)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-629"></a>
@@ -867,7 +869,9 @@ Organisations: [Masdar](organisations-m-r.md#org-masdar)
 
 Related events: [Energy Security and Resilience: A UAE View](programme-10.md#session-159) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Masdar's chief financial officer, with a remit including corporate and project finance. Masdar describes previous senior finance work at TAQA, PwC Canada and Ernst & Young Middle East. The ADFW energy-resilience listing identifies the financial perspective of a renewable-energy developer, not approval of any financing facility.
+
+Individual and professional sources: [Masdar individual biography](https://masdar.ae/en/our-management/executive-team/mazin-khan)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-385"></a>
@@ -1590,7 +1594,9 @@ Organisations: [Global Head of Sustainable Finance Data Solutions](organisations
 
 Related events: [The Final Frontier: An Astronauts Journey](programme-10.md#session-162) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Bloomberg identifies Humphreys with its sustainable finance data work. Her published pieces deal with missing corporate disclosures and how EU Taxonomy data separates alignment in revenue, capital spending and operating expenses. Her ADFW listing is in the astronaut session; the agenda alone does not establish that she represents a space operator.
+
+Individual and professional sources: [Bloomberg taxonomy article and author credit](https://professional.content.cirrus.bloomberg.com/professional2023/insights/sustainable-finance/what-e1-trillion-in-eu-taxonomy-data-reveals-about-europes-transition/) · [Bloomberg disclosure article and author credit](https://professional.content.cirrus.bloomberg.com/professional2023/insights/sustainable-finance/how-investors-can-navigate-the-sustainable-data-disclosure-gap/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-420"></a>
@@ -1719,7 +1725,9 @@ Organisations: [Permanent Representative of the UAE to IRENA](organisations-m-r.
 
 Related events: [Energy Security and Resilience: A UAE View](programme-10.md#session-159) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Permanent representative of the UAE to IRENA, a posting IRENA dates to April 2018. Her seat on the energy-resilience panel represents the UAE's diplomatic engagement with the agency; it is not the same as a mandate to speak for IRENA or approve financing.
+
+Individual and professional sources: [IRENA individual biography](https://www.irena.org/-/media/Files/IRENA/GGA/Speakers/Dr-NawalEngBio22.pdf?hash=706AEA2FBDD7A3BEEAF89C249F5D9AA889699C65&la=en#page=1) · [UNFCCC profile](https://unfccc.int/climate-action/momentum-for-change/advisory-panel-members/nawal-al-hosany)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-541"></a>

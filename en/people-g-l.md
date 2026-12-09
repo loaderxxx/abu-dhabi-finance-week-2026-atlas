@@ -467,7 +467,9 @@ Organisations: [Marlan Space](organisations-m-r.md#org-marlan-space)
 
 Related events: [Sustainable View from Space](programme-10.md#session-163) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Marlan Space and Orbitworks identify Mohib in their leadership materials. Marlan describes Orbitworks as its joint venture with Loft Orbital, building and delivering remote-sensing satellites. That ownership relationship is separately documented; the ADFW session does not establish a joint venture with the other listed participants.
+
+Individual and professional sources: [Marlan Space leadership](https://www.marlan.space/about) · [Orbitworks leadership](https://orbitworks.space/about/our-team/) · [Marlan project overview](https://www.marlan.space/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-544"></a>
@@ -572,7 +574,9 @@ Organisations: [Space42](organisations-s-z.md#org-space42)
 
 Related events: [Sustainable View from Space](programme-10.md#session-163) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Leads Space42's Smart Solutions unit, which combines geospatial data collection and processing with analytics. Abu Dhabi’s Department of Energy separately records an MoU with Space42 on geospatial and AI applications for water and energy management. The MoU is a more specific lead than the ADFW listing, but is not evidence that a system was delivered.
+
+Individual and professional sources: [Space42 executive biography](https://space42.ai/en/about-us/leadership-team/hasan-al-hosani/) · [Department of Energy MoU announcement](https://www.doe.gov.ae/Media-Centre/News/The-Abu-Dhabi-Department-of-Energy-and-Space42-Sign)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-173"></a>
@@ -806,7 +810,9 @@ Organisations: [ADNOC](organisations-a-f.md#org-adnoc)
 
 Related events: [Energy Security and Resilience: A UAE View](programme-10.md#session-159) (Scheduled at cutoff)
 
-No individual page verified.  
+**Profile.** Public professional biographies associate Al Zubi with ADNOC's sustainability strategy and ESG reporting. ADIPEC also documents his previous role as chief sustainability officer at Majid Al Futtaim. The ADFW listing credits him for ADNOC; the previous employer is not part of this event record.
+
+Individual and professional sources: [WEF professional profile](https://www.weforum.org/people/ibrahim-al-zubi) · [ADIPEC organiser biography](https://www.adipec.com/speaker-root-2025/global-strategy-programme/ibrahim-al-zu-bi/)  
 Role and event evidence: [ADFW roster](https://www.adfw.com/event/2026/speakers) · [ADFW programme](https://www.adfw.com/event/2026/full-agenda)
 
 <a id="speaker-307"></a>
