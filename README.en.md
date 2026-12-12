@@ -1,5 +1,7 @@
 # Abu Dhabi Finance Week 2026 — event atlas
 
+[7–10 December post-event record](en/post-event-2026-12-12.md)
+
 [Русская версия](README.ru.md) · [Start page](README.md)
 
 **7–10 December 2026 · ADGM / Al Maryah Island, Abu Dhabi. Snapshot: 8 December.** Times are GST (UTC+4). Milken’s Middle East and Africa Summit on 7–8 December was a partner event, not the whole Finance Week.

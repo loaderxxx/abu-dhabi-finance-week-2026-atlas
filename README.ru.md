@@ -1,5 +1,7 @@
 # Abu Dhabi Finance Week 2026 — атлас
 
+[Итоги ADFW 7–10 декабря](ru/post-event-2026-12-12.md)
+
 [English edition](README.en.md) · [Главная](README.md)
 
 **7–10 декабря 2026 · ADGM / Al Maryah Island, Абу-Даби. Срез на 8 декабря.** Время — GST (UTC+4), на час позже Москвы. Milken Middle East and Africa Summit 7–8 декабря — партнёрское мероприятие, не вся Finance Week.

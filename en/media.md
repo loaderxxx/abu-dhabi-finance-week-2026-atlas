@@ -1,5 +1,7 @@
 # Replays, clips and interviews
 
+[7–10 December post-event record](post-event-2026-12-12.md)
+
 [Atlas](../README.en.md) · [По-русски](../ru/media.md)
 
 **9 Milken replay entries** in this snapshot: these cover a set of sessions from the partner Middle East and Africa Summit (7–8 December), not all of Abu Dhabi Finance Week. All nine entries in this extract are dated 8 December. Names are from the programme or player metadata, not frame-by-frame verification. No video files are hosted here.

@@ -1,5 +1,7 @@
 # News, announcements and timeline
 
+[7–10 December post-event record](post-event-2026-12-12.md)
+
 [Atlas](../README.en.md) · [По-русски](../ru/news.md)
 
 Cutoff: 8 December 2026. Announcements, evidenced appearances, published interviews and programme entries carry different levels of evidence. Times are GST (UTC+4).
@@ -478,4 +480,3 @@ Sonia Ben Jaafar · Abdulla Al Ghurair Foundation
 [Source timeline CSV](../data/timeline.en.csv) · [Link index](../data/links.csv)
 
 People in the atlas: [Dr. Sonia Ben Jaafar](people-s-z.md#speaker-537)
-

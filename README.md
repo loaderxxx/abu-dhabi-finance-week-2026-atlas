@@ -1,5 +1,7 @@
 # Abu Dhabi Finance Week 2026 | Атлас
 
+[Итоги ADFW 7–10 декабря](ru/post-event-2026-12-12.md) · [7–10 December post-event record](en/post-event-2026-12-12.md)
+
 **Abu Dhabi, UAE • 7–10 December 2026 · Snapshot / Срез: 8 December 2026**
 
 [Русская версия](README.ru.md) · [English edition](README.en.md)
